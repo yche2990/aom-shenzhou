@@ -1,0 +1,93 @@
+// Skeleton transformation of Death Valley: Shenzhou archers and Houyi become skeleton hook archers, Juling Shen, Xingtian and Chiyou become bone colossi
+{
+	"aom-shenzhou:aomChiFireArcher": {
+		"abilities": {
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "deathvalley:boneHook",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiFireArcherDivine": {
+		"abilities": {
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "deathvalley:boneHook",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiRepeater": {
+		"abilities": {
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "deathvalley:boneHook",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiZhugeCrossbow": {
+		"abilities": {
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "deathvalley:boneHook",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiHouyi": {
+		"abilities": {
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "deathvalley:boneHook",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiJulingshen": {
+		"abilities": {
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "deathvalley:bonegolem",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiXingtian": {
+		"abilities": {
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "deathvalley:bonegolem",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiChiyouTitan": {
+		"abilities": {
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "deathvalley:bonegolem",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiChiyouBoss": {
+		"abilities": {
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "deathvalley:bonegolem",
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiXingtianDance": {
+		"abilities": {
+			"skeletonTarget": {
+				"type": "SKELETON_TRANSFORMER_TARGET",
+				"subtype": "deathvalley:bonegolem",
+				"hidden": true
+			}
+		}
+	}
+}

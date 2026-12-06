@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/rl/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomRlTornado_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomRlTornado_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomRlTornado_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomRlTornado_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomRlTornado_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomRlTornado_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomRlTornado_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomRlTornado_7.png"
+		}
+	]
+}

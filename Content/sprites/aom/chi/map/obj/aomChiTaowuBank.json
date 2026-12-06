@@ -1,0 +1,9 @@
+{
+	"basepath": "aom/chi/map/obj/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomChiTaowuBank.png"
+		}
+	]
+}

@@ -1,0 +1,330 @@
+{
+	"core:creatureGeneratorCommon": {
+		"types": {
+			"aomChiDwell1": {
+				"name": "Swordsmen Camp",
+				"creatures": [
+					[
+						"aomChiSwordsman"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-shenzhou/aomChiDwell1",
+				"sounds": {
+					"ambient": [
+						"LOOPPIKE"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/chi/map/aomChiDwell1.def",
+						"mask": [
+							"VVV",
+							"VVV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomChiDwell2": {
+				"name": "Fire Archery Range",
+				"creatures": [
+					[
+						"aomChiFireArcher"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-shenzhou/aomChiDwell2",
+				"sounds": {
+					"ambient": [
+						"LOOPARCH"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/chi/map/aomChiDwell2.def",
+						"mask": [
+							"VVV",
+							"VVB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomChiDwell3": {
+				"name": "Fei Den",
+				"creatures": [
+					[
+						"aomChiFei"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-shenzhou/aomChiDwell3",
+				"sounds": {
+					"ambient": [
+						"LOOPCAVE"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/chi/map/aomChiDwell3.def",
+						"mask": [
+							"VVV",
+							"VBV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomChiDwell4": {
+				"name": "Pixiu Treasury",
+				"creatures": [
+					[
+						"aomChiPixiu"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-shenzhou/aomChiDwell4",
+				"sounds": {
+					"ambient": [
+						"LOOPSTAR"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/chi/map/aomChiDwell4.def",
+						"mask": [
+							"VVV",
+							"VVB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomChiDwell5": {
+				"name": "Chiwen Ridge",
+				"creatures": [
+					[
+						"aomChiChiwen"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-shenzhou/aomChiDwell5",
+				"sounds": {
+					"ambient": [
+						"LOOPSTAR"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/chi/map/aomChiDwell5.def",
+						"mask": [
+							"VVV",
+							"VBV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomChiDwell6": {
+				"name": "Qilin Terrace",
+				"creatures": [
+					[
+						"aomChiQilin"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-shenzhou/aomChiDwell6",
+				"sounds": {
+					"ambient": [
+						"LOOPSTAR"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/chi/map/aomChiDwell6.def",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomChiDwell7": {
+				"name": "Yazi Cliff",
+				"creatures": [
+					[
+						"aomChiYazi"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-shenzhou/aomChiDwell7",
+				"sounds": {
+					"ambient": [
+						"LOOPCAVE"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/chi/map/aomChiDwell7.def",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomChiDwell8": {
+				"name": "Yinglong Pool",
+				"creatures": [
+					[
+						"aomChiYinglong"
+					]
+				],
+				"guards": true,
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-shenzhou/aomChiDwell8",
+				"sounds": {
+					"ambient": [
+						"LOOPFIRE"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/chi/map/aomChiDwell8.def",
+						"mask": [
+							"VVV",
+							"VBV",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			},
+			"aomChiSixiangDwell": {
+				"name": "Palace of the Four Symbols",
+				"aiValue": 220000,
+				"rmg": {
+					"value": 300000,
+					"rarity": 50,
+					"zoneLimit": 1
+				},
+				"bannedForRandomDwelling": true,
+				"creatures": [
+					[
+						"aomChiTrueQinglong",
+						"aomChiTrueBaihu",
+						"aomChiTrueZhuque",
+						"aomChiTrueXuanwu"
+					]
+				],
+				"guards": [
+					{
+						"amount": 8,
+						"type": "aomChiQinglong"
+					},
+					{
+						"amount": 8,
+						"type": "aomChiBaihu"
+					},
+					{
+						"amount": 8,
+						"type": "aomChiZhuque"
+					},
+					{
+						"amount": 8,
+						"type": "aomChiXuanwu"
+					}
+				],
+				"kingdomOverviewImage": "icons/kingdomOverview/aom-shenzhou/aomChiSixiangDwell",
+				"sounds": {
+					"ambient": [
+						"LOOPSTAR"
+					],
+					"visit": [
+						"MILITARY"
+					]
+				},
+				"templates": {
+					"default": {
+						"animation": "aom/chi/map/aomChiSixiangDwell.def",
+						"mask": [
+							"VVV",
+							"VBB",
+							"VAB"
+						],
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						]
+					}
+				}
+			}
+		}
+	}
+}

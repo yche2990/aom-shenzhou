@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/rl/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomRlArchimedes_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomRlArchimedes_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomRlArchimedes_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomRlArchimedes_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomRlArchimedes_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomRlArchimedes_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomRlArchimedes_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomRlArchimedes_7.png"
+		}
+	]
+}

@@ -1,0 +1,494 @@
+{
+	"aomRlDwarfRule": {
+		"text": {
+			"name": "Dwarven Rule",
+			"description": "{Dwarven Rule}\n\nYour war machines health +50%.\n\nPart of the Siege Manual.",
+			"event": "A bronze rule covered in runes; no machine measured by the dwarven smiths ever falls apart."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4000,
+		"bonuses": {
+			"hp": {
+				"type": "STACK_HEALTH",
+				"val": 50,
+				"valueType": "PERCENT_TO_BASE",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "SIEGE_WEAPON"
+					}
+				]
+			}
+		},
+		"graphics": {
+			"image": "aom/rl/artifacts/backpack/aomRlDwarfRule.png",
+			"map": "aom/rl/artifacts/map/aomRlDwarfRule.json",
+			"scenarioBonus": "aom/rl/artifacts/bonus/aomRlDwarfRule.png"
+		}
+	},
+	"aomRlArchimedes": {
+		"text": {
+			"name": "Archimedes' Ledger",
+			"description": "{Archimedes' Ledger}\n\nYour catapult shoots once more each round.\n\nPart of the Siege Manual.",
+			"event": "A parchment ledger full of lever and trajectory sums. When Archimedes defended Syracuse, his machines lifted whole Roman ships out of the sea."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MAJOR",
+		"value": 6000,
+		"bonuses": {
+			"archi": {
+				"type": "AOM_RL_ARCHI",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"image": "aom/rl/artifacts/backpack/aomRlArchimedes.png",
+			"map": "aom/rl/artifacts/map/aomRlArchimedes.json",
+			"scenarioBonus": "aom/rl/artifacts/bonus/aomRlArchimedes.png"
+		}
+	},
+	"aomRlDiamondTile": {
+		"text": {
+			"name": "Diamond Tile",
+			"description": "{Diamond Tile}\n\nWhen defending a town, the first siege shot to hit each wall section does no damage.\n\nPart of the Siege Manual.",
+			"event": "A roof tile with a cold gleam, so hard that a hammer leaves no mark."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4500,
+		"bonuses": {
+			"tile": {
+				"type": "AOM_RL_TILE",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"image": "aom/rl/artifacts/backpack/aomRlDiamondTile.png",
+			"map": "aom/rl/artifacts/map/aomRlDiamondTile.json",
+			"scenarioBonus": "aom/rl/artifacts/bonus/aomRlDiamondTile.png"
+		}
+	},
+	"aomRlZoeCarpet": {
+		"text": {
+			"name": "Carpet of Empress Zoe",
+			"description": "{Carpet of Empress Zoe}\n\nWhen defending a town, your units Defense +3.\n\nPart of the Siege Manual.",
+			"event": "A purple tapestry woven with golden eagles that hung on the palace walls of Constantinople. While Empress Zoe reigned, the walls never fell."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4500,
+		"bonuses": {
+			"zoe": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomRlRelic",
+				"val": 3,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomRlRelic_zoe",
+				"addInfo": {
+					"mode": "zoe"
+				}
+			}
+		},
+		"graphics": {
+			"image": "aom/rl/artifacts/backpack/aomRlZoeCarpet.png",
+			"map": "aom/rl/artifacts/map/aomRlZoeCarpet.json",
+			"scenarioBonus": "aom/rl/artifacts/bonus/aomRlZoeCarpet.png"
+		}
+	},
+	"aomRlTrojanHinge": {
+		"text": {
+			"name": "Trojan Gate Hinge",
+			"description": "{Trojan Gate Hinge}\n\nWhen besieging, the gate falls as soon as a siege shot hits it.\n\nPart of the Siege Manual.",
+			"event": "A bronze hinge fallen from the gate of Troy, green with rust. On the night of the wooden horse, this door opened first."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4000,
+		"bonuses": {
+			"hinge": {
+				"type": "AOM_RL_HINGE",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"image": "aom/rl/artifacts/backpack/aomRlTrojanHinge.png",
+			"map": "aom/rl/artifacts/map/aomRlTrojanHinge.json",
+			"scenarioBonus": "aom/rl/artifacts/bonus/aomRlTrojanHinge.png"
+		}
+	},
+	"aomRlBlueCrystal": {
+		"text": {
+			"name": "Blue Crystal Shard",
+			"description": "{Blue Crystal Shard}\n\n+1 crystal per day.\n\nPart of the Siege Manual.",
+			"event": "A clear blue crystal; new crystals slowly grow from its broken edge."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4000,
+		"bonuses": {
+			"crystal": {
+				"type": "GENERATE_RESOURCE",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"subtype": "crystal"
+			}
+		},
+		"graphics": {
+			"image": "aom/rl/artifacts/backpack/aomRlBlueCrystal.png",
+			"map": "aom/rl/artifacts/map/aomRlBlueCrystal.json",
+			"scenarioBonus": "aom/rl/artifacts/bonus/aomRlBlueCrystal.png"
+		}
+	},
+	"aomRlProsperity": {
+		"text": {
+			"name": "Relic of Prosperity",
+			"description": "{Relic of Prosperity}\n\nCan cast Shrine Prosperity (Golden Prosperity), once per day, no spellbook, no mana.\n\nPart of the Pantheon Shrine.",
+			"event": "A golden scarab engraved with the image of Isis. Keep it at home and the treasury is never empty."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4500,
+		"bonuses": {
+			"gp": {
+				"type": "SPELL",
+				"subtype": "aomRlGpProsper",
+				"val": 0,
+				"valueType": "BASE_NUMBER",
+				"addInfo": true
+			}
+		},
+		"graphics": {
+			"image": "aom/rl/artifacts/backpack/aomRlProsperity.png",
+			"map": "aom/rl/artifacts/map/aomRlProsperity.json",
+			"scenarioBonus": "aom/rl/artifacts/bonus/aomRlProsperity.png"
+		}
+	},
+	"aomRlBronze": {
+		"text": {
+			"name": "Relic of Bronze",
+			"description": "{Relic of Bronze}\n\nCan cast Shrine Bronze (Bronze Skin), once per battle, no spellbook, no mana.\n\nPart of the Pantheon Shrine.",
+			"event": "A piece of a bronze breastplate engraved with the thunderbolt of Zeus."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4500,
+		"bonuses": {
+			"gp": {
+				"type": "SPELL",
+				"subtype": "aomRlGpBronze",
+				"val": 0,
+				"valueType": "BASE_NUMBER",
+				"addInfo": true
+			}
+		},
+		"graphics": {
+			"image": "aom/rl/artifacts/backpack/aomRlBronze.png",
+			"map": "aom/rl/artifacts/map/aomRlBronze.json",
+			"scenarioBonus": "aom/rl/artifacts/bonus/aomRlBronze.png"
+		}
+	},
+	"aomRlEarthquake": {
+		"text": {
+			"name": "Relic of the Earthquake",
+			"description": "{Relic of the Earthquake}\n\nCan cast Shrine Quake (Earthquake), once per battle, no spellbook, no mana.\n\nPart of the Pantheon Shrine.",
+			"event": "A tip broken from Poseidon's trident; held in the hand, it makes the ground tremble."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4500,
+		"bonuses": {
+			"gp": {
+				"type": "SPELL",
+				"subtype": "aomRlGpQuake",
+				"val": 0,
+				"valueType": "BASE_NUMBER",
+				"addInfo": true
+			}
+		},
+		"graphics": {
+			"image": "aom/rl/artifacts/backpack/aomRlEarthquake.png",
+			"map": "aom/rl/artifacts/map/aomRlEarthquake.json",
+			"scenarioBonus": "aom/rl/artifacts/bonus/aomRlEarthquake.png"
+		}
+	},
+	"aomRlAncestors": {
+		"text": {
+			"name": "Relic of the Ancestors",
+			"description": "{Relic of the Ancestors}\n\nCan cast Shrine Ancestors (Spirits of the Ancestors), once per battle, no spellbook, no mana.\n\nPart of the Pantheon Shrine.",
+			"event": "A painted canopic jar with a jackal-headed lid. The souls of the ancestors still keep watch inside."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4500,
+		"bonuses": {
+			"gp": {
+				"type": "SPELL",
+				"subtype": "aomRlGpAncestors",
+				"val": 0,
+				"valueType": "BASE_NUMBER",
+				"addInfo": true
+			}
+		},
+		"graphics": {
+			"image": "aom/rl/artifacts/backpack/aomRlAncestors.png",
+			"map": "aom/rl/artifacts/map/aomRlAncestors.json",
+			"scenarioBonus": "aom/rl/artifacts/bonus/aomRlAncestors.png"
+		}
+	},
+	"aomRlTornado": {
+		"text": {
+			"name": "Relic of the Tornado",
+			"description": "{Relic of the Tornado}\n\nCan cast Shrine Tornado (Horus Tornado), once per battle, no spellbook, no mana.\n\nPart of the Pantheon Shrine.",
+			"event": "A feather of the falcon of Horus; let go of it and it spins by itself, whirling up sand."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "MINOR",
+		"value": 4500,
+		"bonuses": {
+			"gp": {
+				"type": "SPELL",
+				"subtype": "aomRlGpTornado",
+				"val": 0,
+				"valueType": "BASE_NUMBER",
+				"addInfo": true
+			}
+		},
+		"graphics": {
+			"image": "aom/rl/artifacts/backpack/aomRlTornado.png",
+			"map": "aom/rl/artifacts/map/aomRlTornado.json",
+			"scenarioBonus": "aom/rl/artifacts/bonus/aomRlTornado.png"
+		}
+	},
+	"aomRlSiegeManual": {
+		"text": {
+			"name": "Siege Manual",
+			"description": "{Siege Manual}\n\nYour war machines health +50%; your catapult shoots once more each round; when defending a town, the first siege shot to hit each wall section does no damage; when defending a town, your units Defense +3; when besieging, the gate falls as soon as a siege shot hits it; +1 crystal per day.\n{#C5FFA5|Art of Siege}: when defending, each intact wall section reduces the damage your units take by 5% (up to 20%); when besieging, each fallen enemy wall section gives your units Attack +2 (up to +8). Counted from the walls at each round start.\n\nCombined from the Dwarven Rule, Archimedes' Ledger, Diamond Tile, Carpet of Empress Zoe, Trojan Gate Hinge and Blue Crystal Shard.\n(The parts are consumed when combined.)",
+			"event": "Six siege relics join before you into a war manual: the first half on taking towns, the second on holding them."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "RELIC",
+		"value": 30000,
+		"bonuses": {
+			"DwarfRule_hp": {
+				"type": "STACK_HEALTH",
+				"val": 50,
+				"valueType": "PERCENT_TO_BASE",
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "SIEGE_WEAPON"
+					}
+				]
+			},
+			"Archimedes_archi": {
+				"type": "AOM_RL_ARCHI",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true
+			},
+			"DiamondTile_tile": {
+				"type": "AOM_RL_TILE",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true
+			},
+			"ZoeCarpet_zoe": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomRlRelic",
+				"val": 3,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomRlRelic_zoe",
+				"addInfo": {
+					"mode": "zoe"
+				}
+			},
+			"TrojanHinge_hinge": {
+				"type": "AOM_RL_HINGE",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true
+			},
+			"BlueCrystal_crystal": {
+				"type": "GENERATE_RESOURCE",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"subtype": "crystal"
+			},
+			"way": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomRlRelic",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomRlRelic_siegeway",
+				"addInfo": {
+					"mode": "siegeway"
+				}
+			}
+		},
+		"graphics": {
+			"image": "aom/rl/artifacts/backpack/aomRlSiegeManual.png",
+			"map": "aom/rl/artifacts/map/aomRlSiegeManual.json",
+			"scenarioBonus": "aom/rl/artifacts/bonus/aomRlSiegeManual.png"
+		},
+		"components": [
+			"aomRlDwarfRule",
+			"aomRlArchimedes",
+			"aomRlDiamondTile",
+			"aomRlZoeCarpet",
+			"aomRlTrojanHinge",
+			"aomRlBlueCrystal"
+		],
+		"fusedComponents": true
+	},
+	"aomRlPantheonShrine": {
+		"text": {
+			"name": "Pantheon Shrine",
+			"description": "{Pantheon Shrine}\n\nCan cast Shrine Prosperity (Golden Prosperity), once per day, no spellbook, no mana; can cast Shrine Bronze (Bronze Skin), Shrine Quake (Earthquake), Shrine Ancestors (Spirits of the Ancestors) and Shrine Tornado (Horus Tornado), each once per battle, no spellbook, no mana.\n{#C5FFA5|Divine Resonance}: each shrine battle power you cast blesses your army by that pantheon until the end of the battle: Greek powers Attack +2, Egyptian powers Defense +2, cumulative.\n\nCombined from the Relics of Prosperity, Bronze, the Earthquake, the Ancestors and the Tornado.\n(The parts are consumed when combined.)",
+			"event": "The five relics join into a small shrine where the gods of Greece and Egypt sit side by side."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "RELIC",
+		"value": 30000,
+		"bonuses": {
+			"Prosperity_gp": {
+				"type": "SPELL",
+				"subtype": "aomRlGpProsper",
+				"val": 0,
+				"valueType": "BASE_NUMBER",
+				"addInfo": true
+			},
+			"Bronze_gp": {
+				"type": "SPELL",
+				"subtype": "aomRlGpBronze",
+				"val": 0,
+				"valueType": "BASE_NUMBER",
+				"addInfo": true
+			},
+			"Earthquake_gp": {
+				"type": "SPELL",
+				"subtype": "aomRlGpQuake",
+				"val": 0,
+				"valueType": "BASE_NUMBER",
+				"addInfo": true
+			},
+			"Ancestors_gp": {
+				"type": "SPELL",
+				"subtype": "aomRlGpAncestors",
+				"val": 0,
+				"valueType": "BASE_NUMBER",
+				"addInfo": true
+			},
+			"Tornado_gp": {
+				"type": "SPELL",
+				"subtype": "aomRlGpTornado",
+				"val": 0,
+				"valueType": "BASE_NUMBER",
+				"addInfo": true
+			},
+			"res": {
+				"type": "AOM_RL_RESONANCE",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true
+			}
+		},
+		"graphics": {
+			"image": "aom/rl/artifacts/backpack/aomRlPantheonShrine.png",
+			"map": "aom/rl/artifacts/map/aomRlPantheonShrine.json",
+			"scenarioBonus": "aom/rl/artifacts/bonus/aomRlPantheonShrine.png"
+		},
+		"components": [
+			"aomRlProsperity",
+			"aomRlBronze",
+			"aomRlEarthquake",
+			"aomRlAncestors",
+			"aomRlTornado"
+		],
+		"fusedComponents": true
+	},
+	"aomRlHourglass": {
+		"text": {
+			"name": "Cartographer's Hourglass",
+			"description": "{Cartographer's Hourglass}\n\nScouting range -2; -200 gold per day; before battle you may redeploy within your first 2 columns (Tactics). Cannot be sold.",
+			"event": "An hourglass whose sand never runs out, reflecting an ever-changing map. The cartographers say those who look too long forget where they are."
+		},
+		"type": [
+			"HERO"
+		],
+		"slot": "MISC",
+		"class": "TREASURE",
+		"value": 3000,
+		"bonuses": {
+			"sight": {
+				"type": "SIGHT_RADIUS",
+				"val": -2,
+				"valueType": "BASE_NUMBER"
+			},
+			"gold": {
+				"type": "GENERATE_RESOURCE",
+				"val": -200,
+				"valueType": "BASE_NUMBER",
+				"subtype": "gold"
+			},
+			"tactics": {
+				"type": "BEFORE_BATTLE_REPOSITION",
+				"val": 2,
+				"valueType": "BASE_NUMBER"
+			}
+		},
+		"graphics": {
+			"image": "aom/rl/artifacts/backpack/aomRlHourglass.png",
+			"map": "aom/rl/artifacts/map/aomRlHourglass.json",
+			"scenarioBonus": "aom/rl/artifacts/bonus/aomRlHourglass.png"
+		}
+	}
+}

@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/chi/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomChiPanguBanner_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomChiPanguBanner_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomChiPanguBanner_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomChiPanguBanner_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomChiPanguBanner_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomChiPanguBanner_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomChiPanguBanner_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomChiPanguBanner_7.png"
+		}
+	]
+}

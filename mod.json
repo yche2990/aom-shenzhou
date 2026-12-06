@@ -1,0 +1,74 @@
+{
+	"language": "english",
+	"name": "Age of Mythology: Shenzhou",
+	"description": "The Shenzhou town of Age of Mythology: Retold, set in a primordial world of the Classic of Mountains and Seas: 8 dwellings (Chiwen and Qilin share level 5) with 24 unit forms, 3 hero classes (one each for the Three Sovereigns Fuxi, Nuwa and Shennong) and 36 heroes. Two faction skills: the Way of the Three Sovereigns (Fuxi's yin-yang trigrams and hexagrams, Nuwa's 28 mansions and Four Symbols, Shennong's healing herbs) and Heaven-Human Resonance; 12 god powers, 15 god ultimates and 12 named hexagrams with their own full-screen animations. The town grows through four Ages and has the Age Stele, the Academy (veterans descend as hero units with their own myth plots), the Qinghai Lake Shrine, the Terracotta Pit, the Engine Works (Axe Cart, Siege Crossbow) and the Central Pillar of Heaven grail. Also: the commander Sage and the Pioneers who fly his sky lanterns, outside units and their dwellings, the Palace of the Four Symbols with the True Symbols, the banks of Xingtian and the Four Fiends with the True Fiends, the Zhuolu Battlefield, the Celestial Raft (an airship), and the combined artifacts Seal of the Fiends, Relics of the Three Sovereigns and Classic of Mountains and Seas. The native terrain is Highlands, from the Highlands terrain submod of Horn of the Abyss (hota), which is required. Optional submods: Shenzhou Wiki Page (a page explaining the mechanics in the in-game wiki), English images (pictures with text, used in English), Age of Mythology relics (49 more relics of other pantheons and their two fused sets; needs Greek and Egyptian), and compatibility submods that load only when Atlantis, Norse, Aztec, Greek, Egyptian, Death Valley, Tears of Ashan or lmods (Ten Ancient Artifacts, with the Pangu Banner) is enabled.\n\nCredits: the models, textures and animations of creatures, heroes, buildings and effects, as well as sounds and music, come from Age of Mythology: Retold (© Microsoft / World's Edge) and were rendered for VCMI by the author; the town screen, buildings, portraits and icons were repainted with AI (OpenArt) on top of those renders. This is a non-commercial fan-made mod, not affiliated with or endorsed by Microsoft or World's Edge.",
+	"chinese": {
+		"name": "神话时代：神州",
+		"description": "《神话时代：重述版》里的神州城镇，立在山海经的洪荒世界里：8座巢穴（螭吻和麒麟同为5级）、24种兵种形态，3个英雄职业（三皇伏羲、女娲、神农各一）、36位英雄。种族技能三皇之道（伏羲的阴阳八卦与重卦、女娲的二十八宿与四象、神农的百草救死）和天人感应；12个神力法术、15个神的大招，12个名卦各有专属的全屏动画。城镇经历四个时代，有时代碑亭、太学（老兵降神为英雄单位，各有神话情节）、青海湖神祠、兵马俑坑、机关坊（铁斧战车、床弩）和圣杯中央天柱。另有指挥官圣贤和他召来乘天灯的工兵、城外兵和它们的巢穴、四象天宫和真·四象、刑天和四凶的宝屋和真·四凶、涿鹿古战场、仙槎（飞艇），以及组合宝物镇凶玺、三皇遗珍、山海经。本土地形是高地，来自深渊号角（hota）的高地地形子模组，需要另行安装。子模组：神州百科（游戏百科里的机制讲解页）、英文图片（带字的图片，英文时使用）、神话时代圣物（其他神系的49件圣物和两套融合宝物，需要希腊和埃及），以及几个兼容子模组：启用大西洲、北欧、阿兹特克、希腊、埃及、死亡谷、亚山之泪或 lmods（上古十大神器，含盘古幡）时才加载。\n\n素材来源：兵种、英雄、建筑和特效的模型、贴图、动作，以及音效和音乐，取自《神话时代：重述版》（Age of Mythology: Retold，© Microsoft / World's Edge），由作者渲染转换到 VCMI；城镇画面、建筑、头像和图标在这些渲染图的基础上用 AI（OpenArt）重绘。本 mod 是非商业的同人作品，与 Microsoft、World's Edge 无关，也未获其认可。",
+		"translations": [
+			"config/translations/chinese.json"
+		]
+	},
+	"version": "0.1.0",
+	"author": "yche2990",
+	"contact": "https://github.com/yche2990/aom-shenzhou",
+	"modType": "Expansion",
+	"compatibility": {
+		"min": "1.8.0"
+	},
+	"changelog": {
+		"0.1.0": [
+			"First public release"
+		]
+	},
+	"depends": [
+		"hota.highlandsterrain"
+	],
+	"translations": [
+		"config/translations/english.json"
+	],
+	"creatures": [
+		"config/creatures.json"
+	],
+	"scripts": [
+		"config/scripts.json"
+	],
+	"bonuses": [
+		"config/bonuses.json"
+	],
+	"spells": [
+		"config/spells.json"
+	],
+	"battleActions": [
+		"config/battleActions.json"
+	],
+	"heroClasses": [
+		"config/heroClasses.json"
+	],
+	"heroes": [
+		"config/heroes.json"
+	],
+	"spellSchools": [
+		"config/spellSchools.json"
+	],
+	"skills": [
+		"config/skills.json",
+		"config/artillery.json"
+	],
+	"factions": [
+		"config/faction.json"
+	],
+	"objects": [
+		"config/boats.json",
+		"config/dwellings.json",
+		"config/banks.json",
+		"config/mapobjects.json"
+	],
+	"artifacts": [
+		"config/artifacts.json"
+	],
+	"rumors": [
+		"config/rumors/aomChineseRumors.json",
+		"config/rumors.json"
+	]
+}

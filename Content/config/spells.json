@@ -1,0 +1,1752 @@
+{
+	"aomChiZhenTrigger": {
+		"targetType": "CREATURE",
+		"type": "combat",
+		"name": "Ten Deadly Arrays",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 10,
+		"gainChance": {},
+		"animation": {
+			"hit": [
+				"C09SPF3"
+			]
+		},
+		"sounds": {
+			"cast": ""
+		},
+		"levels": {
+			"base": {
+				"power": 10,
+				"range": "0",
+				"description": "",
+				"cost": 0,
+				"battleEffects": {
+					"directDamage": {
+						"type": "damage"
+					}
+				},
+				"targetModifier": {
+					"smart": false
+				}
+			},
+			"none": {
+				"power": 10
+			},
+			"basic": {
+				"power": 10
+			},
+			"advanced": {
+				"power": 10
+			},
+			"expert": {
+				"power": 10
+			}
+		},
+		"flags": {
+			"damage": true,
+			"negative": true,
+			"special": true
+		},
+		"targetCondition": {}
+	},
+	"aomChiZhenTrap": {
+		"targetType": "NO_TARGET",
+		"type": "combat",
+		"name": "Ten Deadly Arrays",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 0,
+		"power": 0,
+		"gainChance": {},
+		"animation": {},
+		"sounds": {
+			"cast": ""
+		},
+		"levels": {
+			"base": {
+				"power": 0,
+				"range": "X",
+				"description": "",
+				"cost": 0
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		},
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"targetCondition": {}
+	},
+	"aomChiHud": {
+		"targetType": "NO_TARGET",
+		"type": "ability",
+		"name": "Trigram Altar",
+		"school": {},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"animation": {},
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"graphics": {
+			"iconEffect": "aom/chi/abicons/taiji.png"
+		},
+		"levels": {
+			"base": {
+				"description": "{Trigram Altar}\n\nShows the progress of the Way of the Three Sovereigns next to the hero (trigrams, lines, yin and yang, the 28 mansions, the hundred herbs). Display only; can't be cast.",
+				"power": 0,
+				"cost": 0,
+				"range": "0"
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		}
+	},
+	"aomChiFlash": {
+		"targetType": "NO_TARGET",
+		"type": "ability",
+		"name": "Flash Strike",
+		"school": {},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"animation": {},
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"damage": true,
+			"negative": true
+		},
+		"targetCondition": {},
+		"graphics": {
+			"iconEffect": "aom/chi/abicons/flash.png"
+		},
+		"levels": {
+			"base": {
+				"description": "{Flash Strike}\n\nThe Yazi blinks to the densest enemies and strikes every enemy around it (90% damage), cooldown 3 rounds.",
+				"battleEffects": {
+					"flash": {
+						"type": "aomChiFlash",
+						"pct": 90,
+						"cd": 3,
+						"rage": false
+					}
+				},
+				"power": 0,
+				"cost": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				}
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		}
+	},
+	"aomChiFlashGlare": {
+		"targetType": "NO_TARGET",
+		"type": "ability",
+		"name": "Flash Strike",
+		"school": {},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"animation": {},
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"damage": true,
+			"negative": true
+		},
+		"targetCondition": {},
+		"graphics": {
+			"iconEffect": "aom/chi/abicons/flash.png"
+		},
+		"levels": {
+			"base": {
+				"description": "{Flash Strike}\n\nThe Yazi blinks to the densest enemies and strikes every enemy around it (150% damage), cooldown 3 rounds.",
+				"battleEffects": {
+					"flash": {
+						"type": "aomChiFlash",
+						"pct": 150,
+						"cd": 3,
+						"rage": false
+					}
+				},
+				"power": 0,
+				"cost": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				}
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		}
+	},
+	"aomChiFlashRage": {
+		"targetType": "NO_TARGET",
+		"type": "ability",
+		"name": "Flash Strike",
+		"school": {},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"animation": {},
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"damage": true,
+			"negative": true
+		},
+		"targetCondition": {},
+		"graphics": {
+			"iconEffect": "aom/chi/abicons/flash.png"
+		},
+		"levels": {
+			"base": {
+				"description": "{Flash Strike}\n\nThe Yazi blinks to the densest enemies and strikes every enemy around it (80% damage), cooldown 3 rounds. Wiping out a stack resets the cooldown.",
+				"battleEffects": {
+					"flash": {
+						"type": "aomChiFlash",
+						"pct": 80,
+						"cd": 3,
+						"rage": true
+					}
+				},
+				"power": 0,
+				"cost": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				}
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		}
+	},
+	"aomChiThunder": {
+		"targetType": "NO_TARGET",
+		"type": "ability",
+		"name": "Thunder Wrath",
+		"school": {},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"animation": {},
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"damage": true,
+			"negative": true
+		},
+		"targetCondition": {},
+		"graphics": {
+			"iconEffect": "aom/chi/abicons/thunder.png"
+		},
+		"levels": {
+			"base": {
+				"description": "{Thunder Wrath}\n\nTwo bolts strike the two densest enemy spots, each hitting a ring of enemies (50% damage), cooldown 3 rounds.",
+				"battleEffects": {
+					"thunder": {
+						"type": "aomChiThunder",
+						"pct": 50,
+						"cd": 3
+					}
+				},
+				"power": 0,
+				"cost": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				}
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		}
+	},
+	"aomChiThunderStrong": {
+		"targetType": "NO_TARGET",
+		"type": "ability",
+		"name": "Thunder Wrath",
+		"school": {},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"animation": {},
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"damage": true,
+			"negative": true
+		},
+		"targetCondition": {},
+		"graphics": {
+			"iconEffect": "aom/chi/abicons/thunder.png"
+		},
+		"levels": {
+			"base": {
+				"description": "{Thunder Wrath}\n\nTwo bolts strike the two densest enemy spots, each hitting a ring of enemies (70% damage), cooldown 3 rounds.",
+				"battleEffects": {
+					"thunder": {
+						"type": "aomChiThunder",
+						"pct": 70,
+						"cd": 3
+					}
+				},
+				"power": 0,
+				"cost": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				}
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		}
+	},
+	"aomChiSkyLantern": {
+		"targetType": "NO_TARGET",
+		"type": "ability",
+		"name": "Sky Lanterns",
+		"school": {},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"animation": {},
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"positive": true
+		},
+		"targetCondition": {},
+		"graphics": {
+			"iconEffect": "aom/chi/abicons/lantern.png"
+		},
+		"levels": {
+			"base": {
+				"description": "{Sky Lanterns}\n\nReleases sky lanterns, one per two pioneers. A lantern lights up the enemies around it (Defense -3); shot down, it falls as sky fire.",
+				"battleEffects": {
+					"summon": {
+						"type": "aomChiSummon",
+						"id": "aom-shenzhou:aomChiSkyLantern",
+						"per": 0.5,
+						"once": true,
+						"permanent": false,
+						"exclusive": false
+					}
+				},
+				"power": 0,
+				"cost": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				}
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		}
+	},
+	"aomChiFlashBlade": {
+		"targetType": "NO_TARGET",
+		"type": "ability",
+		"name": "Flash Strike",
+		"school": {},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"animation": {},
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"damage": true,
+			"negative": true
+		},
+		"targetCondition": {},
+		"graphics": {
+			"iconEffect": "aom/chi/abicons/flash.png"
+		},
+		"levels": {
+			"base": {
+				"description": "{Flash Strike}\n\nThe Yazi blinks to the densest enemies and strikes every enemy around it (80% damage), cooldown 3 rounds.",
+				"battleEffects": {
+					"flash": {
+						"type": "aomChiFlash",
+						"pct": 80,
+						"cd": 3,
+						"rage": false
+					}
+				},
+				"power": 0,
+				"cost": 0,
+				"range": "0",
+				"targetModifier": {
+					"smart": false
+				}
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		}
+	},
+	"aomChiGpPeach": {
+		"type": "combat",
+		"name": "Peach Blossom Land",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false,
+			"aomChiShenli": true
+		},
+		"level": 2,
+		"power": 3,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/chi/sp_aomChiGpPeach.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/chi/spells/aomChiGpPeach_book",
+			"iconScroll": "aom/chi/spells/aomChiGpPeach_scroll",
+			"iconScenarioBonus": "aom/chi/spells/aomChiGpPeach_bonus",
+			"iconEffect": "aom/chi/spells/aomChiGpPeach_effect",
+			"iconImmune": "aom/chi/spells/aomChiGpPeach_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"grove": {
+						"type": "aomChiGpZoneEffect",
+						"kind": "peach",
+						"turns": 3,
+						"gods": [
+							1
+						],
+						"radius": 1,
+						"trap": true,
+						"anim": "aom/chi/fx/obPeach.json",
+						"appear": "aom/chi/fx/obPeachIn.json",
+						"animation": "aom/chi/fx/spPeach.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Peach Blossom Land}\n\nFuxi opens a peach grove at the target (that hex and the ring around it) for 3 rounds: your units in it get Morale +2 and heal (Power x3 + 10) when cast and at each round start. Ground units that walk into the grove lose their way and stop for the turn.\n{God Affinity}: cast by a hero whose patron is Fuxi: effect +25%, one more round.",
+				"cost": 10,
+				"power": 10
+			},
+			"basic": {
+				"description": "{Basic Peach Blossom Land}\n\nFuxi opens a peach grove at the target (that hex and the ring around it) for 3 rounds: your units in it get Morale +2 and heal (Power x3 + 10) when cast and at each round start. Ground units that walk into the grove lose their way and stop for the turn.\n{God Affinity}: cast by a hero whose patron is Fuxi: effect +25%, one more round.",
+				"cost": 8,
+				"power": 10
+			},
+			"advanced": {
+				"description": "{Advanced Peach Blossom Land}\n\nFuxi opens a peach grove at the target (that hex and the ring around it) for 3 rounds: your units in it get Morale +2 and heal (Power x3 + 15) when cast and at each round start. Ground units that walk into the grove lose their way and stop for the turn.\n{God Affinity}: cast by a hero whose patron is Fuxi: effect +25%, one more round.",
+				"cost": 7,
+				"power": 15
+			},
+			"expert": {
+				"battleEffects": {
+					"grove": {
+						"radius": 2,
+						"anim": "aom/chi/fx/obPeachR2.json"
+					}
+				},
+				"description": "{Expert Peach Blossom Land}\n\nFuxi opens a peach grove at the target (that hex and two rings around it) for 3 rounds: your units in it get Morale +2 and heal (Power x3 + 20) when cast and at each round start. Ground units that walk into the grove lose their way and stop for the turn.\n{God Affinity}: cast by a hero whose patron is Fuxi: effect +25%, one more round.",
+				"cost": 6,
+				"power": 20
+			}
+		}
+	},
+	"aomChiGpClay": {
+		"type": "combat",
+		"name": "Shaping Clay",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false,
+			"aomChiShenli": true
+		},
+		"level": 2,
+		"power": 3,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/chi/sp_aomChiGpClay.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/chi/spells/aomChiGpClay_book",
+			"iconScroll": "aom/chi/spells/aomChiGpClay_scroll",
+			"iconScenarioBonus": "aom/chi/spells/aomChiGpClay_bonus",
+			"iconEffect": "aom/chi/spells/aomChiGpClay_effect",
+			"iconImmune": "aom/chi/spells/aomChiGpClay_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"clay": {
+						"type": "aomChiGpSummon",
+						"id": "aom-shenzhou:aomChiClayMan",
+						"permanent": false,
+						"exclusive": false,
+						"summonByHealth": false,
+						"gods": [
+							2
+						],
+						"leave": 3,
+						"lost": 0.5,
+						"animation": "aom/chi/fx/spClay.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Shaping Clay}\n\nNuwa shapes people from yellow earth: summons (Power x3 + 6) Clay Figures to fight for you; they crumble after 3 rounds. Half as many more if one of your stacks has already been wiped out this battle.\n{God Affinity}: cast by a hero whose patron is Nuwa: effect +25%.",
+				"cost": 10,
+				"power": 6
+			},
+			"basic": {
+				"description": "{Basic Shaping Clay}\n\nNuwa shapes people from yellow earth: summons (Power x3 + 6) Clay Figures to fight for you; they crumble after 3 rounds. Half as many more if one of your stacks has already been wiped out this battle.\n{God Affinity}: cast by a hero whose patron is Nuwa: effect +25%.",
+				"cost": 8,
+				"power": 6
+			},
+			"advanced": {
+				"description": "{Advanced Shaping Clay}\n\nNuwa shapes people from yellow earth: summons (Power x3 + 10) Clay Figures to fight for you; they crumble after 3 rounds. Half as many more if one of your stacks has already been wiped out this battle.\n{God Affinity}: cast by a hero whose patron is Nuwa: effect +25%.",
+				"cost": 7,
+				"power": 10
+			},
+			"expert": {
+				"description": "{Expert Shaping Clay}\n\nNuwa shapes people from yellow earth: summons (Power x3 + 14) Clay Figures to fight for you; they crumble after 3 rounds. Half as many more if one of your stacks has already been wiped out this battle.\n{God Affinity}: cast by a hero whose patron is Nuwa: effect +25%.",
+				"cost": 6,
+				"power": 14
+			}
+		}
+	},
+	"aomChiGpField": {
+		"type": "combat",
+		"name": "Blessed Field",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false,
+			"aomChiShenli": true
+		},
+		"level": 2,
+		"power": 4,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/chi/sp_aomChiGpField.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/chi/spells/aomChiGpField_book",
+			"iconScroll": "aom/chi/spells/aomChiGpField_scroll",
+			"iconScenarioBonus": "aom/chi/spells/aomChiGpField_bonus",
+			"iconEffect": "aom/chi/spells/aomChiGpField_effect",
+			"iconImmune": "aom/chi/spells/aomChiGpField_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"field": {
+						"type": "aomChiGpZoneEffect",
+						"kind": "field",
+						"turns": 3,
+						"gods": [
+							3
+						],
+						"anim": "aom/chi/fx/obField.json",
+						"appear": "aom/chi/fx/obFieldIn.json",
+						"animation": "aom/chi/fx/spField.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Blessed Field}\n\nShennong plants a blessed field on the target hex and one beside it for 3 rounds: your units standing on it heal (Power x4 + 10) when cast and at each round start, and ignore ranged damage that round.\n{God Affinity}: cast by a hero whose patron is Shennong: effect +25%, one more round.",
+				"cost": 10,
+				"power": 10
+			},
+			"basic": {
+				"description": "{Basic Blessed Field}\n\nShennong plants a blessed field on the target hex and one beside it for 3 rounds: your units standing on it heal (Power x4 + 10) when cast and at each round start, and ignore ranged damage that round.\n{God Affinity}: cast by a hero whose patron is Shennong: effect +25%, one more round.",
+				"cost": 8,
+				"power": 10
+			},
+			"advanced": {
+				"description": "{Advanced Blessed Field}\n\nShennong plants a blessed field on the target hex and one beside it for 3 rounds: your units standing on it heal (Power x4 + 15) when cast and at each round start, and ignore ranged damage that round.\n{God Affinity}: cast by a hero whose patron is Shennong: effect +25%, one more round.",
+				"cost": 7,
+				"power": 15
+			},
+			"expert": {
+				"battleEffects": {
+					"field": {
+						"turns": 4
+					}
+				},
+				"description": "{Expert Blessed Field}\n\nShennong plants a blessed field on the target hex and one beside it for 4 rounds: your units standing on it heal (Power x4 + 20) when cast and at each round start, and ignore ranged damage that round.\n{God Affinity}: cast by a hero whose patron is Shennong: effect +25%, one more round.",
+				"cost": 6,
+				"power": 20
+			}
+		}
+	},
+	"aomChiGpThunder": {
+		"type": "combat",
+		"name": "Thunder Blades",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": true,
+			"earth": false,
+			"fire": false,
+			"water": false,
+			"aomChiShenli": true
+		},
+		"level": 3,
+		"power": 2,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/chi/sp_aomChiGpThunder.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/chi/spells/aomChiGpThunder_book",
+			"iconScroll": "aom/chi/spells/aomChiGpThunder_scroll",
+			"iconScenarioBonus": "aom/chi/spells/aomChiGpThunder_bonus",
+			"iconEffect": "aom/chi/spells/aomChiGpThunder_effect",
+			"iconImmune": "aom/chi/spells/aomChiGpThunder_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"bolt": {
+						"type": "aomChiGpTimed",
+						"bonus": {
+							"bolt": {
+								"type": "BATTLE_EVENT_TRIGGER",
+								"val": 1,
+								"duration": "N_TURNS",
+								"subtype": "aomChiGpThunder",
+								"turns": 3,
+								"stacking": "aomChiGpThunder",
+								"hidden": true
+							},
+							"mark": {
+								"type": "AOM_CHI_GP_THUNDER",
+								"val": 1,
+								"duration": "N_TURNS",
+								"turns": 3,
+								"stacking": "aomChiGpThunderMark"
+							}
+						},
+						"gods": [
+							3
+						],
+						"mass": "own",
+						"filter": "human",
+						"noScale": true,
+						"powerVal": {
+							"bolt": 1,
+							"mark": 1
+						}
+					}
+				}
+			},
+			"none": {
+				"description": "{Thunder Blades}\n\nChiyou charges the weapons of your human units with lightning for 3 rounds: each enemy stack they hit takes (Power x2 + 0) more lightning damage, with a 20% chance to be stunned for a round.\n{God Affinity}: cast by a hero whose patron is Shennong: effect +25%, one more round.",
+				"cost": 15,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Thunder Blades}\n\nChiyou charges the weapons of your human units with lightning for 3 rounds: each enemy stack they hit takes (Power x2 + 0) more lightning damage, with a 20% chance to be stunned for a round.\n{God Affinity}: cast by a hero whose patron is Shennong: effect +25%, one more round.",
+				"cost": 12,
+				"power": 0
+			},
+			"advanced": {
+				"description": "{Advanced Thunder Blades}\n\nChiyou charges the weapons of your human units with lightning for 3 rounds: each enemy stack they hit takes (Power x2 + 3) more lightning damage, with a 20% chance to be stunned for a round.\n{God Affinity}: cast by a hero whose patron is Shennong: effect +25%, one more round.",
+				"cost": 11,
+				"power": 3
+			},
+			"expert": {
+				"battleEffects": {
+					"bolt": {
+						"bonus": {
+							"bolt": {
+								"type": "BATTLE_EVENT_TRIGGER",
+								"val": 1,
+								"duration": "N_TURNS",
+								"subtype": "aomChiGpThunder",
+								"turns": 4,
+								"stacking": "aomChiGpThunder",
+								"hidden": true
+							},
+							"mark": {
+								"type": "AOM_CHI_GP_THUNDER",
+								"val": 1,
+								"duration": "N_TURNS",
+								"turns": 4,
+								"stacking": "aomChiGpThunderMark"
+							}
+						}
+					}
+				},
+				"description": "{Expert Thunder Blades}\n\nChiyou charges the weapons of your human units with lightning for 4 rounds: each enemy stack they hit takes (Power x2 + 6) more lightning damage, with a 20% chance to be stunned for a round.\n{God Affinity}: cast by a hero whose patron is Shennong: effect +25%, one more round.",
+				"cost": 9,
+				"power": 6
+			}
+		}
+	},
+	"aomChiGpEarthWall": {
+		"type": "combat",
+		"name": "Earthen Wall",
+		"targetType": "CREATURE",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false,
+			"aomChiShenli": true
+		},
+		"level": 3,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/chi/sp_aomChiGpEarthWall.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/chi/spells/aomChiGpEarthWall_book",
+			"iconScroll": "aom/chi/spells/aomChiGpEarthWall_scroll",
+			"iconScenarioBonus": "aom/chi/spells/aomChiGpEarthWall_bonus",
+			"iconEffect": "aom/chi/spells/aomChiGpEarthWall_effect",
+			"iconImmune": "aom/chi/spells/aomChiGpEarthWall_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"wall": {
+						"type": "aomChiGpZoneEffect",
+						"kind": "wall",
+						"turns": 2,
+						"gods": [
+							2
+						],
+						"anim": "aom/chi/fx/obEarthWall.json",
+						"appear": "aom/chi/fx/obEarthWallIn.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Earthen Wall}\n\nHoutu raises earth walls on the empty hexes around an allied stack for 2 rounds: enemy melee can't reach it (nor can it get out).\n{God Affinity}: cast by a hero whose patron is Nuwa: one more round.",
+				"cost": 15,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Earthen Wall}\n\nHoutu raises earth walls on the empty hexes around an allied stack for 2 rounds: enemy melee can't reach it (nor can it get out).\n{God Affinity}: cast by a hero whose patron is Nuwa: one more round.",
+				"cost": 12,
+				"power": 0
+			},
+			"advanced": {
+				"battleEffects": {
+					"wall": {
+						"turns": 3
+					}
+				},
+				"description": "{Advanced Earthen Wall}\n\nHoutu raises earth walls on the empty hexes around an allied stack for 3 rounds: enemy melee can't reach it (nor can it get out).\n{God Affinity}: cast by a hero whose patron is Nuwa: one more round.",
+				"cost": 11,
+				"power": 0
+			},
+			"expert": {
+				"battleEffects": {
+					"wall": {
+						"turns": 3
+					}
+				},
+				"description": "{Expert Earthen Wall}\n\nHoutu raises earth walls on the empty hexes around an allied stack for 3 rounds: enemy melee can't reach it (nor can it get out).\n{God Affinity}: cast by a hero whose patron is Nuwa: one more round.",
+				"cost": 9,
+				"power": 0
+			}
+		}
+	},
+	"aomChiGpVanish": {
+		"type": "combat",
+		"name": "Vanishing Art",
+		"targetType": "CREATURE",
+		"school": {
+			"air": true,
+			"earth": false,
+			"fire": false,
+			"water": false,
+			"aomChiShenli": true
+		},
+		"level": 3,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/chi/fx/spVanish"
+			]
+		},
+		"sounds": {
+			"cast": "aom/chi/sp_aomChiGpVanish.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/chi/spells/aomChiGpVanish_book",
+			"iconScroll": "aom/chi/spells/aomChiGpVanish_scroll",
+			"iconScenarioBonus": "aom/chi/spells/aomChiGpVanish_bonus",
+			"iconEffect": "aom/chi/spells/aomChiGpVanish_effect",
+			"iconImmune": "aom/chi/spells/aomChiGpVanish_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"targetModifier": {
+					"smart": true
+				},
+				"battleEffects": {
+					"hide": {
+						"type": "aomChiGpTimed",
+						"bonus": {
+							"ranged": {
+								"type": "GENERAL_DAMAGE_REDUCTION",
+								"val": 100,
+								"duration": "N_TURNS",
+								"subtype": "damageTypeRanged",
+								"turns": 2,
+								"stacking": "aomChiGpVanish"
+							},
+							"spell": {
+								"type": "SPELL_DAMAGE_REDUCTION",
+								"val": 100,
+								"duration": "N_TURNS",
+								"subtype": "any",
+								"turns": 2,
+								"stacking": "aomChiGpVanish"
+							},
+							"neg": {
+								"type": "NEGATIVE_EFFECTS_IMMUNITY",
+								"val": 0,
+								"duration": "N_TURNS",
+								"subtype": "any",
+								"turns": 2,
+								"stacking": "aomChiGpVanish"
+							},
+							"out": {
+								"type": "BATTLE_EVENT_TRIGGER",
+								"val": 1,
+								"duration": "N_TURNS",
+								"subtype": "aomChiGpVanish",
+								"turns": 2,
+								"stacking": "aomChiGpVanish",
+								"hidden": true
+							},
+							"mark": {
+								"type": "AOM_CHI_GP_VANISH",
+								"val": 1,
+								"duration": "N_TURNS",
+								"turns": 2,
+								"stacking": "aomChiGpVanish"
+							}
+						},
+						"gods": [
+							1
+						],
+						"noScale": true
+					}
+				}
+			},
+			"none": {
+				"description": "{Vanishing Art}\n\nXuannu hides an allied stack for 2 rounds: ranged attacks and spells can't hit it (no damage, negative spells fail). It shows itself when it attacks.\n{God Affinity}: cast by a hero whose patron is Fuxi: one more round.",
+				"cost": 15,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Vanishing Art}\n\nXuannu hides an allied stack for 2 rounds: ranged attacks and spells can't hit it (no damage, negative spells fail). It shows itself when it attacks.\n{God Affinity}: cast by a hero whose patron is Fuxi: one more round.",
+				"cost": 12,
+				"power": 0
+			},
+			"advanced": {
+				"description": "{Advanced Vanishing Art}\n\nXuannu hides an allied stack for 2 rounds: ranged attacks and spells can't hit it (no damage, negative spells fail). It shows itself when it attacks.\n{God Affinity}: cast by a hero whose patron is Fuxi: one more round.",
+				"cost": 11,
+				"power": 0
+			},
+			"expert": {
+				"battleEffects": {
+					"hide": {
+						"second": true
+					}
+				},
+				"description": "{Expert Vanishing Art}\n\nXuannu hides an allied stack and your largest other stack for 2 rounds: ranged attacks and spells can't hit it (no damage, negative spells fail). It shows itself when it attacks.\n{God Affinity}: cast by a hero whose patron is Fuxi: one more round.",
+				"cost": 9,
+				"power": 0
+			}
+		}
+	},
+	"aomChiGpForest": {
+		"type": "combat",
+		"name": "Forest Shelter",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false,
+			"aomChiShenli": true
+		},
+		"level": 4,
+		"power": 5,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/chi/sp_aomChiGpForest.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/chi/spells/aomChiGpForest_book",
+			"iconScroll": "aom/chi/spells/aomChiGpForest_scroll",
+			"iconScenarioBonus": "aom/chi/spells/aomChiGpForest_bonus",
+			"iconEffect": "aom/chi/spells/aomChiGpForest_effect",
+			"iconImmune": "aom/chi/spells/aomChiGpForest_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"wood": {
+						"type": "aomChiGpZoneEffect",
+						"kind": "forest",
+						"turns": 2,
+						"gods": [
+							1
+						],
+						"radius": 2,
+						"anim": "aom/chi/fx/obForest.json",
+						"appear": "aom/chi/fx/obForestIn.json",
+						"animation": "aom/chi/fx/spForest.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Forest Shelter}\n\nGoumang grows a forest within 2 hexes of the target for 2 rounds: enemy ground units in it are bound by vines and can't move; your units in it heal (Power x5 + 20) when cast and at each round start.\n{God Affinity}: cast by a hero whose patron is Fuxi: effect +25%, one more round.",
+				"cost": 20,
+				"power": 20
+			},
+			"basic": {
+				"description": "{Basic Forest Shelter}\n\nGoumang grows a forest within 2 hexes of the target for 2 rounds: enemy ground units in it are bound by vines and can't move; your units in it heal (Power x5 + 20) when cast and at each round start.\n{God Affinity}: cast by a hero whose patron is Fuxi: effect +25%, one more round.",
+				"cost": 16,
+				"power": 20
+			},
+			"advanced": {
+				"description": "{Advanced Forest Shelter}\n\nGoumang grows a forest within 2 hexes of the target for 2 rounds: enemy ground units in it are bound by vines and can't move; your units in it heal (Power x5 + 30) when cast and at each round start.\n{God Affinity}: cast by a hero whose patron is Fuxi: effect +25%, one more round.",
+				"cost": 14,
+				"power": 30
+			},
+			"expert": {
+				"battleEffects": {
+					"wood": {
+						"turns": 3
+					}
+				},
+				"description": "{Expert Forest Shelter}\n\nGoumang grows a forest within 2 hexes of the target for 3 rounds: enemy ground units in it are bound by vines and can't move; your units in it heal (Power x5 + 40) when cast and at each round start.\n{God Affinity}: cast by a hero whose patron is Fuxi: effect +25%, one more round.",
+				"cost": 12,
+				"power": 40
+			}
+		}
+	},
+	"aomChiGpDrought": {
+		"type": "combat",
+		"name": "Drought Demon",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": true,
+			"water": false,
+			"aomChiShenli": true
+		},
+		"level": 4,
+		"power": 3,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"indifferent": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/chi/sp_aomChiGpDrought.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/chi/spells/aomChiGpDrought_book",
+			"iconScroll": "aom/chi/spells/aomChiGpDrought_scroll",
+			"iconScenarioBonus": "aom/chi/spells/aomChiGpDrought_bonus",
+			"iconEffect": "aom/chi/spells/aomChiGpDrought_effect",
+			"iconImmune": "aom/chi/spells/aomChiGpDrought_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"dry": {
+						"type": "aomChiGpZoneEffect",
+						"kind": "drought",
+						"turns": 3,
+						"gods": [
+							3
+						],
+						"radius": 2,
+						"def": 2,
+						"anim": "aom/chi/fx/obDrought.json",
+						"appear": "aom/chi/fx/obDroughtIn.json",
+						"animation": "aom/chi/fx/spDrought.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Drought Demon}\n\nNuba turns the ground within 2 hexes of the target into cracked earth for 3 rounds: enemies on it get Defense -(Power / 2 + 2), can't heal or be resurrected, and take (Power x3 + 0) fire damage when cast and at each round start.\n{God Affinity}: cast by a hero whose patron is Shennong: effect +25%, one more round.",
+				"cost": 20,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Drought Demon}\n\nNuba turns the ground within 2 hexes of the target into cracked earth for 3 rounds: enemies on it get Defense -(Power / 2 + 2), can't heal or be resurrected, and take (Power x3 + 0) fire damage when cast and at each round start.\n{God Affinity}: cast by a hero whose patron is Shennong: effect +25%, one more round.",
+				"cost": 16,
+				"power": 0
+			},
+			"advanced": {
+				"description": "{Advanced Drought Demon}\n\nNuba turns the ground within 2 hexes of the target into cracked earth for 3 rounds: enemies on it get Defense -(Power / 2 + 2), can't heal or be resurrected, and take (Power x3 + 5) fire damage when cast and at each round start.\n{God Affinity}: cast by a hero whose patron is Shennong: effect +25%, one more round.",
+				"cost": 14,
+				"power": 5
+			},
+			"expert": {
+				"description": "{Expert Drought Demon}\n\nNuba turns the ground within 2 hexes of the target into cracked earth for 3 rounds: enemies on it get Defense -(Power / 2 + 2), can't heal or be resurrected, and take (Power x3 + 10) fire damage when cast and at each round start.\n{God Affinity}: cast by a hero whose patron is Shennong: effect +25%, one more round.",
+				"cost": 12,
+				"power": 10
+			}
+		}
+	},
+	"aomChiGpFei": {
+		"type": "combat",
+		"name": "Plague Fei Unleashed",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": true,
+			"earth": false,
+			"fire": false,
+			"water": false,
+			"aomChiShenli": true
+		},
+		"level": 4,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/chi/sp_aomChiGpFei.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/chi/spells/aomChiGpFei_book",
+			"iconScroll": "aom/chi/spells/aomChiGpFei_scroll",
+			"iconScenarioBonus": "aom/chi/spells/aomChiGpFei_bonus",
+			"iconEffect": "aom/chi/spells/aomChiGpFei_effect",
+			"iconImmune": "aom/chi/spells/aomChiGpFei_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"fei": {
+						"type": "aomChiGpSummon",
+						"id": "aom-shenzhou:aomChiFeiPlague",
+						"permanent": false,
+						"exclusive": false,
+						"summonByHealth": false,
+						"gods": [
+							2
+						],
+						"div": 2,
+						"animation": "aom/chi/fx/spFei.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Plague Fei Unleashed}\n\nRushou lets loose the beasts of plague: summons (Power / 2 + 2) Plague Fei to fight for you; they vanish after the battle.\n{God Affinity}: cast by a hero whose patron is Nuwa: effect +25%.",
+				"cost": 20,
+				"power": 2
+			},
+			"basic": {
+				"description": "{Basic Plague Fei Unleashed}\n\nRushou lets loose the beasts of plague: summons (Power / 2 + 2) Plague Fei to fight for you; they vanish after the battle.\n{God Affinity}: cast by a hero whose patron is Nuwa: effect +25%.",
+				"cost": 16,
+				"power": 2
+			},
+			"advanced": {
+				"description": "{Advanced Plague Fei Unleashed}\n\nRushou lets loose the beasts of plague: summons (Power / 2 + 3) Plague Fei to fight for you; they vanish after the battle.\n{God Affinity}: cast by a hero whose patron is Nuwa: effect +25%.",
+				"cost": 14,
+				"power": 3
+			},
+			"expert": {
+				"description": "{Expert Plague Fei Unleashed}\n\nRushou lets loose the beasts of plague: summons (Power / 2 + 4) Plague Fei to fight for you; they vanish after the battle.\n{God Affinity}: cast by a hero whose patron is Nuwa: effect +25%.",
+				"cost": 12,
+				"power": 4
+			}
+		}
+	},
+	"aomChiGpFlood": {
+		"type": "combat",
+		"name": "Great Flood",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": false,
+			"water": true,
+			"aomChiShenli": true
+		},
+		"level": 5,
+		"power": 15,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"negative": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/chi/fx/spFlood"
+			]
+		},
+		"sounds": {
+			"cast": "aom/chi/sp_aomChiGpFlood.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/chi/spells/aomChiGpFlood_book",
+			"iconScroll": "aom/chi/spells/aomChiGpFlood_scroll",
+			"iconScenarioBonus": "aom/chi/spells/aomChiGpFlood_bonus",
+			"iconEffect": "aom/chi/spells/aomChiGpFlood_effect",
+			"iconImmune": "aom/chi/spells/aomChiGpFlood_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"flood": {
+						"type": "aomChiGpFlood",
+						"push": 2
+					}
+				}
+			},
+			"none": {
+				"description": "{Great Flood}\n\nGonggong brings a great flood down the chosen row: each enemy stack in it takes (Power x15 + 40) damage, surviving one-hex enemies are pushed back 2 hexes, and obstacles in the row are washed away.\n{God Affinity}: cast by a hero whose patron is Fuxi: effect +25%.",
+				"cost": 25,
+				"power": 40
+			},
+			"basic": {
+				"description": "{Basic Great Flood}\n\nGonggong brings a great flood down the chosen row: each enemy stack in it takes (Power x15 + 40) damage, surviving one-hex enemies are pushed back 2 hexes, and obstacles in the row are washed away.\n{God Affinity}: cast by a hero whose patron is Fuxi: effect +25%.",
+				"cost": 20,
+				"power": 40
+			},
+			"advanced": {
+				"description": "{Advanced Great Flood}\n\nGonggong brings a great flood down the chosen row: each enemy stack in it takes (Power x15 + 60) damage, surviving one-hex enemies are pushed back 2 hexes, and obstacles in the row are washed away.\n{God Affinity}: cast by a hero whose patron is Fuxi: effect +25%.",
+				"cost": 18,
+				"power": 60
+			},
+			"expert": {
+				"battleEffects": {
+					"flood": {
+						"push": 3
+					}
+				},
+				"description": "{Expert Great Flood}\n\nGonggong brings a great flood down the chosen row: each enemy stack in it takes (Power x15 + 80) damage, surviving one-hex enemies are pushed back 3 hexes, and obstacles in the row are washed away.\n{God Affinity}: cast by a hero whose patron is Fuxi: effect +25%.",
+				"cost": 15,
+				"power": 80
+			}
+		}
+	},
+	"aomChiGpPrairie": {
+		"type": "combat",
+		"name": "Wildfire",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": false,
+			"fire": true,
+			"water": false,
+			"aomChiShenli": true
+		},
+		"level": 5,
+		"power": 10,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"indifferent": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/chi/sp_aomChiGpPrairie.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/chi/spells/aomChiGpPrairie_book",
+			"iconScroll": "aom/chi/spells/aomChiGpPrairie_scroll",
+			"iconScenarioBonus": "aom/chi/spells/aomChiGpPrairie_bonus",
+			"iconEffect": "aom/chi/spells/aomChiGpPrairie_effect",
+			"iconImmune": "aom/chi/spells/aomChiGpPrairie_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"fire": {
+						"type": "aomChiGpZoneEffect",
+						"kind": "prairie",
+						"turns": 3,
+						"gods": [
+							2
+						],
+						"anim": "aom/chi/fx/obPrairie.json",
+						"appear": "aom/chi/fx/obPrairieIn.json",
+						"ground": "aom/chi/fx/obPrairieR0.json",
+						"animation": "aom/chi/fx/spPrairie.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Wildfire}\n\nZhurong starts a wildfire at the target for 3 rounds: it burns that hex and the ring around it when cast and spreads one ring further at each round start; enemies in the fire take (Power x10 + 30) fire damage each time.\n{God Affinity}: cast by a hero whose patron is Nuwa: effect +25%, one more round.",
+				"cost": 25,
+				"power": 30
+			},
+			"basic": {
+				"description": "{Basic Wildfire}\n\nZhurong starts a wildfire at the target for 3 rounds: it burns that hex and the ring around it when cast and spreads one ring further at each round start; enemies in the fire take (Power x10 + 30) fire damage each time.\n{God Affinity}: cast by a hero whose patron is Nuwa: effect +25%, one more round.",
+				"cost": 20,
+				"power": 30
+			},
+			"advanced": {
+				"description": "{Advanced Wildfire}\n\nZhurong starts a wildfire at the target for 3 rounds: it burns that hex and the ring around it when cast and spreads one ring further at each round start; enemies in the fire take (Power x10 + 45) fire damage each time.\n{God Affinity}: cast by a hero whose patron is Nuwa: effect +25%, one more round.",
+				"cost": 18,
+				"power": 45
+			},
+			"expert": {
+				"description": "{Expert Wildfire}\n\nZhurong starts a wildfire at the target for 3 rounds: it burns that hex and the ring around it when cast and spreads one ring further at each round start; enemies in the fire take (Power x10 + 60) fire damage each time.\n{God Affinity}: cast by a hero whose patron is Nuwa: effect +25%, one more round.",
+				"cost": 15,
+				"power": 60
+			}
+		}
+	},
+	"aomChiGpYinglong": {
+		"type": "combat",
+		"name": "Yinglong's Wrath",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": true,
+			"earth": false,
+			"fire": false,
+			"water": false,
+			"aomChiShenli": true
+		},
+		"level": 5,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/chi/sp_aomChiGpYinglong.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/chi/spells/aomChiGpYinglong_book",
+			"iconScroll": "aom/chi/spells/aomChiGpYinglong_scroll",
+			"iconScenarioBonus": "aom/chi/spells/aomChiGpYinglong_bonus",
+			"iconEffect": "aom/chi/spells/aomChiGpYinglong_effect",
+			"iconImmune": "aom/chi/spells/aomChiGpYinglong_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"dragon": {
+						"type": "aomChiGpSummon",
+						"id": "aom-shenzhou:aomChiYinglong",
+						"permanent": false,
+						"exclusive": false,
+						"summonByHealth": false,
+						"gods": [
+							3
+						],
+						"div": 8,
+						"extraType": "AOM_CHI_TR_AIR",
+						"animation": "aom/chi/fx/spYinglong.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Yinglong's Wrath}\n\nXuanyuan calls the Yinglong to battle: summons (Power / 8 + 1) Yinglong to fight for you; they leave after the battle.\n{God Affinity}: cast by a hero whose patron is Shennong: effect +25%.",
+				"cost": 25,
+				"power": 1
+			},
+			"basic": {
+				"description": "{Basic Yinglong's Wrath}\n\nXuanyuan calls the Yinglong to battle: summons (Power / 8 + 1) Yinglong to fight for you; they leave after the battle.\n{God Affinity}: cast by a hero whose patron is Shennong: effect +25%.",
+				"cost": 20,
+				"power": 1
+			},
+			"advanced": {
+				"description": "{Advanced Yinglong's Wrath}\n\nXuanyuan calls the Yinglong to battle: summons (Power / 8 + 1) Yinglong to fight for you; they leave after the battle.\n{God Affinity}: cast by a hero whose patron is Shennong: effect +25%.",
+				"cost": 18,
+				"power": 1
+			},
+			"expert": {
+				"description": "{Expert Yinglong's Wrath}\n\nXuanyuan calls the Yinglong to battle: summons (Power / 8 + 2) Yinglong to fight for you; they leave after the battle.\n{God Affinity}: cast by a hero whose patron is Shennong: effect +25%.",
+				"cost": 15,
+				"power": 2
+			}
+		}
+	},
+	"aomChiRamStrike": {
+		"targetType": "NO_TARGET",
+		"type": "ability",
+		"name": "Siege Ram",
+		"school": {},
+		"level": 0,
+		"power": 0,
+		"defaultGainChance": 0,
+		"animation": {},
+		"targetCondition": {},
+		"gainChance": {},
+		"graphics": {
+			"iconEffect": "aom/chi/abicons/axe.png"
+		},
+		"sounds": {
+			"cast": "WALLHIT"
+		},
+		"levels": {
+			"base": {
+				"description": "{Siege Ram}\n\nIn a siege, standing next to the walls, it batters the wall beside it (gate first).",
+				"power": 0,
+				"cost": 0,
+				"range": "X",
+				"battleEffects": {
+					"ram": {
+						"type": "aomChiRam"
+					}
+				}
+			},
+			"none": {},
+			"basic": {
+				"description": "{Basic Siege Ram}\n\nIn a siege, standing next to the walls, it batters the gate or wall beside it (gate first).",
+				"battleEffects": {
+					"ram": {
+						"type": "aomChiRam",
+						"canAttackGate": true
+					}
+				}
+			},
+			"advanced": {
+				"description": "{Advanced Siege Ram}\n\nIn a siege, standing next to the walls, it batters the gate, wall or tower beside it (gate first).",
+				"battleEffects": {
+					"ram": {
+						"type": "aomChiRam",
+						"canAttackGate": true,
+						"canAttackTowers": true
+					}
+				}
+			},
+			"expert": {
+				"description": "{Expert Siege Ram}\n\nIn a siege, standing next to the walls, it batters the gate, wall, tower or keep beside it (gate first).",
+				"battleEffects": {
+					"ram": {
+						"type": "aomChiRam",
+						"canAttackGate": true,
+						"canAttackTowers": true,
+						"canAttackKeep": true
+					}
+				}
+			}
+		},
+		"flags": {
+			"nonMagical": true,
+			"indifferent": true,
+			"special": true
+		}
+	},
+	"aomChiTianzhu": {
+		"type": "combat",
+		"name": "Pillar of Heaven",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": true,
+			"earth": true,
+			"fire": true,
+			"water": true
+		},
+		"level": 5,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true,
+			"special": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "QUIKSAND"
+		},
+		"graphics": {
+			"iconBook": "aom/chi/spells/aomChiTianzhu_book",
+			"iconScroll": "aom/chi/spells/aomChiTianzhu_scroll",
+			"iconScenarioBonus": "aom/chi/spells/aomChiTianzhu_bonus",
+			"iconEffect": "aom/chi/spells/aomChiTianzhu_effect",
+			"iconImmune": "aom/chi/spells/aomChiTianzhu_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"tianzhu": {
+						"type": "aomChiTianzhu",
+						"screen": "aom/chi/fx/fxTianzhuScreen.json"
+					}
+				}
+			},
+			"none": {
+				"description": "{Pillar of Heaven}\n\nThe pillar of Mount Buzhou that Gonggong knocked down falls from the sky into the middle of the field and splits the earth: a column of earth pillars rises down the middle, impassable for three rounds; enemy flyers Speed -4 for two rounds; each of your stacks \"takes its stand\" for two rounds and cannot be knocked back, washed away or teleported. Once per battle, no spellbook needed.",
+				"cost": 30,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Pillar of Heaven}\n\nThe pillar of Mount Buzhou that Gonggong knocked down falls from the sky into the middle of the field and splits the earth: a column of earth pillars rises down the middle, impassable for three rounds; enemy flyers Speed -4 for two rounds; each of your stacks \"takes its stand\" for two rounds and cannot be knocked back, washed away or teleported. Once per battle, no spellbook needed.",
+				"cost": 25,
+				"power": 0
+			},
+			"advanced": {
+				"description": "{Advanced Pillar of Heaven}\n\nThe pillar of Mount Buzhou that Gonggong knocked down falls from the sky into the middle of the field and splits the earth: a column of earth pillars rises down the middle, impassable for three rounds; enemy flyers Speed -4 for two rounds; each of your stacks \"takes its stand\" for two rounds and cannot be knocked back, washed away or teleported. Once per battle, no spellbook needed.",
+				"cost": 25,
+				"power": 0
+			},
+			"expert": {
+				"description": "{Expert Pillar of Heaven}\n\nThe pillar of Mount Buzhou that Gonggong knocked down falls from the sky into the middle of the field and splits the earth: a column of earth pillars rises down the middle, impassable for three rounds; enemy flyers Speed -4 for two rounds; each of your stacks \"takes its stand\" for two rounds and cannot be knocked back, washed away or teleported. Once per battle, no spellbook needed.",
+				"cost": 25,
+				"power": 0
+			}
+		}
+	},
+	"aomChiFsLei": {
+		"targetType": "NO_TARGET",
+		"type": "adventure",
+		"name": "Thunder Ministry",
+		"school": {},
+		"level": 1,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"graphics": {
+			"iconBook": "aom/chi/spells/aomChiFsLei_book",
+			"iconScroll": "aom/chi/spells/aomChiFsLei_scroll",
+			"iconScenarioBonus": "aom/chi/spells/aomChiFsLei_bonus",
+			"iconEffect": "aom/chi/spells/aomChiFsLei_effect",
+			"iconImmune": "aom/chi/spells/aomChiFsLei_effect"
+		},
+		"levels": {
+			"base": {
+				"description": "{Thunder Ministry}\n\nA post on the List of Gods: Attack +2 this week. Shown only when invested; not in the spellbook.",
+				"power": 0,
+				"cost": 0,
+				"range": "0"
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		}
+	},
+	"aomChiFsHuo": {
+		"targetType": "NO_TARGET",
+		"type": "adventure",
+		"name": "Fire Ministry",
+		"school": {},
+		"level": 1,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"graphics": {
+			"iconBook": "aom/chi/spells/aomChiFsHuo_book",
+			"iconScroll": "aom/chi/spells/aomChiFsHuo_scroll",
+			"iconScenarioBonus": "aom/chi/spells/aomChiFsHuo_bonus",
+			"iconEffect": "aom/chi/spells/aomChiFsHuo_effect",
+			"iconImmune": "aom/chi/spells/aomChiFsHuo_effect"
+		},
+		"levels": {
+			"base": {
+				"description": "{Fire Ministry}\n\nA post on the List of Gods: Spell Power +2 this week. Shown only when invested; not in the spellbook.",
+				"power": 0,
+				"cost": 0,
+				"range": "0"
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		}
+	},
+	"aomChiFsDou": {
+		"targetType": "NO_TARGET",
+		"type": "adventure",
+		"name": "Dipper Ministry",
+		"school": {},
+		"level": 1,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"graphics": {
+			"iconBook": "aom/chi/spells/aomChiFsDou_book",
+			"iconScroll": "aom/chi/spells/aomChiFsDou_scroll",
+			"iconScenarioBonus": "aom/chi/spells/aomChiFsDou_bonus",
+			"iconEffect": "aom/chi/spells/aomChiFsDou_effect",
+			"iconImmune": "aom/chi/spells/aomChiFsDou_effect"
+		},
+		"levels": {
+			"base": {
+				"description": "{Dipper Ministry}\n\nA post on the List of Gods: Morale +1, Luck +1 this week. Shown only when invested; not in the spellbook.",
+				"power": 0,
+				"cost": 0,
+				"range": "0"
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		}
+	},
+	"aomChiFsWen": {
+		"targetType": "NO_TARGET",
+		"type": "adventure",
+		"name": "Plague Ministry",
+		"school": {},
+		"level": 1,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"special": true,
+			"indifferent": true
+		},
+		"targetCondition": {},
+		"graphics": {
+			"iconBook": "aom/chi/spells/aomChiFsWen_book",
+			"iconScroll": "aom/chi/spells/aomChiFsWen_scroll",
+			"iconScenarioBonus": "aom/chi/spells/aomChiFsWen_bonus",
+			"iconEffect": "aom/chi/spells/aomChiFsWen_effect",
+			"iconImmune": "aom/chi/spells/aomChiFsWen_effect"
+		},
+		"levels": {
+			"base": {
+				"description": "{Plague Ministry}\n\nA post on the List of Gods: in battle enemy units lose 5% health each round. Shown only when invested; not in the spellbook.",
+				"power": 0,
+				"cost": 0,
+				"range": "0"
+			},
+			"none": {},
+			"basic": {},
+			"advanced": {},
+			"expert": {}
+		}
+	},
+	"aomChiSixiong": {
+		"type": "combat",
+		"name": "Command the Four Fiends",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": true,
+			"earth": true,
+			"fire": true,
+			"water": true
+		},
+		"level": 5,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true,
+			"special": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/chi/sp_aomChiGpFei.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/chi/spells/aomChiSixiong_book",
+			"iconScroll": "aom/chi/spells/aomChiSixiong_scroll",
+			"iconScenarioBonus": "aom/chi/spells/aomChiSixiong_bonus",
+			"iconEffect": "aom/chi/spells/aomChiSixiong_effect",
+			"iconImmune": "aom/chi/spells/aomChiSixiong_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"sixiong": {
+						"type": "aomChiGpSummon",
+						"id": "aom-shenzhou:aomChiQiongqi",
+						"ids": [
+							"aom-shenzhou:aomChiQiongqi",
+							"aom-shenzhou:aomChiTaowu",
+							"aom-shenzhou:aomChiTaotie",
+							"aom-shenzhou:aomChiHundun"
+						],
+						"fixed": 1,
+						"leave": 3,
+						"once": "AOM_CHI_SIXIONG_DONE",
+						"screen": "Sixiong",
+						"permanent": false,
+						"exclusive": false,
+						"summonByHealth": false
+					}
+				}
+			},
+			"none": {
+				"description": "{Command the Four Fiends}\n\nWhen all Fiend Seals have been freed at the Temple of the Sovereigns, the Three Sovereigns teach you to command the Four Fiends: one freed fiend (Qiongqi, Taowu, Paoxiao or Dijiang, at random) fights for you and leaves after 3 rounds. Once per battle, no spellbook needed.",
+				"cost": 30,
+				"power": 1
+			},
+			"basic": {
+				"description": "{Basic Command the Four Fiends}\n\nWhen all Fiend Seals have been freed at the Temple of the Sovereigns, the Three Sovereigns teach you to command the Four Fiends: one freed fiend (Qiongqi, Taowu, Paoxiao or Dijiang, at random) fights for you and leaves after 3 rounds. Once per battle, no spellbook needed.",
+				"cost": 25,
+				"power": 1
+			},
+			"advanced": {
+				"description": "{Advanced Command the Four Fiends}\n\nWhen all Fiend Seals have been freed at the Temple of the Sovereigns, the Three Sovereigns teach you to command the Four Fiends: one freed fiend (Qiongqi, Taowu, Paoxiao or Dijiang, at random) fights for you and leaves after 3 rounds. Once per battle, no spellbook needed.",
+				"cost": 25,
+				"power": 1
+			},
+			"expert": {
+				"description": "{Expert Command the Four Fiends}\n\nWhen all Fiend Seals have been freed at the Temple of the Sovereigns, the Three Sovereigns teach you to command the Four Fiends: one freed fiend (Qiongqi, Taowu, Paoxiao or Dijiang, at random) fights for you and leaves after 3 rounds. Once per battle, no spellbook needed.",
+				"cost": 25,
+				"power": 1
+			}
+		}
+	}
+}

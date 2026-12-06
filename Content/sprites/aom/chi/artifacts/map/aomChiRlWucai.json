@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/chi/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomChiRlWucai_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomChiRlWucai_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomChiRlWucai_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomChiRlWucai_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomChiRlWucai_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomChiRlWucai_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomChiRlWucai_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomChiRlWucai_7.png"
+		}
+	]
+}

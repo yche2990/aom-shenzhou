@@ -1,0 +1,33 @@
+{
+	"core:boat": {
+		"types": {
+			"boatAomChinese": {
+				"name": "Tower Ship",
+				"actualAnimation": "aom/chi/boat/aomChiBoat.def",
+				"overlayAnimation": "ABM01_.def",
+				"flagAnimations": [
+					"aom/chi/boat/aomChiBoatFL",
+					"aom/chi/boat/aomChiBoatFG",
+					"aom/chi/boat/aomChiBoatFR",
+					"aom/chi/boat/aomChiBoatFD",
+					"aom/chi/boat/aomChiBoatFB",
+					"aom/chi/boat/aomChiBoatFP",
+					"aom/chi/boat/aomChiBoatFW",
+					"aom/chi/boat/aomChiBoatFK"
+				],
+				"templates": {
+					"default": {
+						"animation": "aom/chi/boat/aomChiBoatMap",
+						"mask": [
+							"VVV",
+							"VAV"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					}
+				}
+			}
+		}
+	}
+}

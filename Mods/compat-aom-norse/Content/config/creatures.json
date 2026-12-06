@@ -1,0 +1,259 @@
+// Shenzhou: the Norse myth units also count as myth units (AOM_CHI_MYTH), so Shenzhou abilities against myth units work on them.
+{
+	"aom-norse:aomNorBattleBoar": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorDraugr": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorEinheri": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorFafnir": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorFafnirFlame": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorFafnirVenom": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorFireGiant": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorFrostGiant": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorGullinbursti": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorJormunElver": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorKraken": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorKrakenAbyss": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorKrakenStorm": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorMountainGiant": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorNidhogg": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorRockGiant": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorTitan": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorTitanGap": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorTitanYmir": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorTroll": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorTrollCave": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorTrollStone": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorValkyrie": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorValkyrieChooser": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorValkyrieShield": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorWalkingWoods": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorWolf": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorWolfFenrir": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorWolfFenrirFire": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorWolfFire": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorWolfPack": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-norse:aomNorWolfPackFire": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}

@@ -1,0 +1,283 @@
+// Shenzhou: the Greek myth units also count as myth units (AOM_CHI_MYTH), so Shenzhou abilities against myth units work on them.
+{
+	"aom-greek:aomGreCarcinos": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreCentaur": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreCerberus": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreCerberusFire": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreCerberusGate": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreChimera": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreColossus": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreCyclops": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreCyclopsBoss": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreDryad": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreDryadLaurel": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreDryadOak": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreHarpy": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreHippocampus": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreHydra": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreHydraBoss": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreLion": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreLionGold": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreLionRoar": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreLykaon": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreManticore": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreMedusa": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreMedusaBoss": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreMinotaur": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreMinotaurBoss": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGrePegasus": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGrePegasusBridle": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGrePegasusMessenger": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreScylla": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreScyllaReef": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreScyllaSix": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreShade": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreSiren": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreSirenFang": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-greek:aomGreSirenSong": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}

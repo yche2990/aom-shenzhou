@@ -1,0 +1,1565 @@
+{
+	"AOM_CHI_MYTH": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_LOG": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"900": "Kun",
+			"901": "Zhen",
+			"902": "Kan",
+			"903": "Dui",
+			"904": "Gen",
+			"905": "Li",
+			"906": "Xun",
+			"907": "Qian",
+			"911": "Azure Dragon",
+			"912": "Black Tortoise",
+			"913": "White Tiger",
+			"914": "Vermilion Bird",
+			"920": "Metal",
+			"921": "Wood",
+			"922": "Water",
+			"923": "Fire",
+			"924": "Earth",
+			"925": "—",
+			"1": "%s's Xuanyuan Blood stirs: this blow +%d%.",
+			"2": "%s blocks with the shield: this blow is halved.",
+			"3": "%s's Ridge Guard stops %d% of the damage.",
+			"4": "%s is on fire (%d per round, %d rounds).",
+			"5": "%s burns for %d damage.",
+			"6": "%s's Venom Path poisons %d enemy stacks.",
+			"7": "%s's Scorched Path sets %d enemy stacks on fire.",
+			"8": "%s swallows gold and heals %d.",
+			"9": "%s swoops, hitting %d enemy stacks for %d damage.",
+			"10": "%s brings good omens, healing %d allied stacks for %d.",
+			"11": "Sweet rain falls: %d allied stacks heal %d.",
+			"12": "%s flash strikes: %d enemy stacks take %d damage.",
+			"13": "%s's bloodlust surges: Flash Strike is ready again.",
+			"14": "%s's Thunder Wrath hits %d enemy stacks for %d damage.",
+			"16": "%d %s fight on foot.",
+			"17": "%s's clay body cracks: %d health lost.",
+			"19": "The lantern falls; sky fire hits %d enemy stacks for %d damage.",
+			"20": "%s's water leaps to %d enemy stacks for %d damage.",
+			"21": "%s is pounced on by the White Tiger and loses its next turn.",
+			"22": "%s heals %d in the flames.",
+			"23": "%s rams %s back one hex.",
+			"24": "%s devours humans and heals %d.",
+			"25": "%s fights on headless, raging alone for a round!",
+			"26": "%s's Thunder Whip adds %d damage.",
+			"27": "%s is trapped in the golden pagoda and loses its next turn.",
+			"28": "The Howling Dog bites %s for %d more damage.",
+			"30": "List of Gods: the soul of %s enters the list; %s gains one of its skills.",
+			"31": "Juelong Ridge: %s is reborn as god of thunder!",
+			"32": "Ten Deadly Arrays: %d array eyes are laid on the field.",
+			"33": "Lotus Rebirth: %s rises from the lotus (%d).",
+			"34": "Golden Pagoda: %s is trapped under the pagoda for two rounds.",
+			"35": "Stirring the Sea: the Eastern Sea boils; %d enemy stacks can't act in round 1.",
+			"36": "Splitting the Mountain: %s survives with %d.",
+			"37": "Splitting Mountains: %s splits the walls!",
+			"38": "Splitting Mountains: %s clears %d obstacles.",
+			"39": "Battle of Huaguo: %s opens his heavenly eye; the dog leaps out (%d times).",
+			"40": "The Howling Dog deals %d damage in all.",
+			"41": "%s's bloodlust is not spent: it acts again this turn.",
+			"42": "The Heaven-Overturning Seal crushes %s for %d damage.",
+			"43": "%s chases the sun and runs faster.",
+			"44": "Nine arrows fly: %d damage in all.",
+			"45": "%s crumbles into earth.",
+			"46": "Earth walls rise around %s: %d sections for %d rounds.",
+			"47": "%d allied stacks in the peach grove: Morale +2, each heals %d.",
+			"48": "%d allied stacks on the blessed field heal %d each; ranged damage ignored.",
+			"49": "Vines bind %d enemy stacks; %d allied stacks in the forest heal %d each.",
+			"50": "%d enemy stacks on the scorched earth take %d fire damage.",
+			"51": "The wildfire reaches %d enemy stacks for %d damage.",
+			"52": "The flood pushes back %d enemy stacks and washes away %d obstacles.",
+			"53": "%s's weapons crackle: %d more damage, %d stacks stunned.",
+			"54": "%s shows itself.",
+			"55": "Yang turns to yin: your army retaliates once more this round.",
+			"56": "Yin turns to yang: your army heals.",
+			"57": "Changing line: the last line flips.",
+			"58": "Pure trigram \"%s\": affects the whole field for two rounds.",
+			"59": "Hexagram: lower %s, upper %s; stronger, two rounds.",
+			"60": "Three lines make a trigram: %s.",
+			"61": "%s comes to help (%d) and leaves after 3 rounds.",
+			"62": "A mansion lights up in the %s quarter (%d there, %d/%d this battle).",
+			"63": "Hundred Herbs: %d allied stacks heal %d each; %d plants trampled by the enemy.",
+			"64": "Shennong plants %d herbs on your half of the field.",
+			"65": "The soul seed grows into a herb: %s brings back %d.",
+			"66": "The Three Sovereigns descend! %s returns, the Symbols join, herbs everywhere.",
+			"67": "%s falls and leaves a soul seed.",
+			"68": "Nuwa shapes the earth: %d Clay Figures.",
+			"89": "Peace (Earth over Heaven): your Morale and Defense rise, Luck +1; buffs on %d stacks last %d more rounds.",
+			"90": "Standstill (Heaven over Earth): buffs on %d enemy stacks are cleared.",
+			"91": "After Completion: your side heals and revives %d.",
+			"92": "Before Completion: the next hexagram is doubled.",
+			"93": "Standstill: no enemy buffs to clear; enemy Attack -%d for two rounds.",
+			"70": "Eight Gates: Death %d, Harm %d, Fright %d, Block %d, View %d; ours: Life %d, Open %d.",
+			"71": "Nuwa mends the sky! Your army heals %d.",
+			"72": "Xuannu's Ninth Heaven Tactics: no retaliation to your attacks this round, and your army is hidden.",
+			"73": "Goumang's Spring Revival: vines bind %d enemy stacks; your army heals %d each.",
+			"74": "Gonggong butts Mount Buzhou! A great wave hits %d enemy stacks for %d damage and pushes back %d.",
+			"75": "Houtu's Earth Bears All: %d earth walls rise.",
+			"76": "Rushou's Autumn Execution slays %d broken stacks, %d in all.",
+			"77": "Southern Fire Rain, wave %d: %d enemy stacks burn for %d damage.",
+			"78": "Chiyou's thunder: your army's weapons crackle, each attack +%d damage.",
+			"79": "Nuba's Scorched Land: enemy army Defense -%d, Morale -1; no healing or resurrection for three rounds.",
+			"80": "Xuanyuan's Battle of Zhuolu: %d Yinglong burst through the clouds; your army Morale +2.",
+			"81": "Shennong tastes the herbs: poison turns to medicine for your side.",
+			"82": "The magpie bridge forms; %s flies across in round 1.",
+			"83": "Jingwei drops %d stones before the enemy lines.",
+			"84": "Fuxi lays out the Eight Gates.",
+			"85": "Zhurong calls down the Southern Fire Rain.",
+			"86": "%s comes back as plant puppets (%d).",
+			"87": "Heaven's Protection: %s keeps its last one.",
+			"88": "Wings of Wind and Thunder: lightning hits %s for %d damage.",
+			"94": "%d %s ride out of the Terracotta Pit to defend the town.",
+			"95": "God of Plague: the enemy army falls sick, losing %d% health, %d in all.",
+			"96": "Demon-Refining Pot: the shadow of %s fights for a round.",
+			"97": "The bolt pierces and hits %s behind for %d damage.",
+			"98": "Arrow Supply: %d arrows restored to the shooters.",
+			"99": "Arrow Supply: %s's wounds are treated.",
+			"100": "Benevolence: the Sage treats %s and allies beside it, %d health in all.",
+			"101": "The Jade Rabbit pounds medicine: %s's wounds are better.",
+			"102": "Where the Fei walks plague follows: %s is infected.",
+			"103": "Pillar of Heaven! %d earth pillars rise in the middle; %d enemy flying stacks are pressed down.",
+			"104": "Fuxi and Nuwa as one: the Symbols appear, Fuxi sends Qian; your army Morale +1.",
+			"105": "Shennong makes tools from trigrams: Fuxi sends %s; one more herb.",
+			"106": "Nuba and Xuanyuan as one: the rain stops! Your units are safe from enemy water curses for four rounds.",
+			"107": "Saving His Father: %s revives %s with an elixir; %d stand up again.",
+			"108": "Ghosts Wail: as the script is made, %s wails in terror and can't retaliate this round.",
+			"109": "Nine Dragon Fire Cover: the cover falls over %s; nine fire dragons burn it for two rounds.",
+			"110": "Capturing Chiyou: %s is pinned for a round by Limu's crossbow.",
+			"111": "Shooting the Suns: %s looses nine arrows (%d).",
+			"112": "Lord of War: %s is routed and raises fog; %d of your stacks take half ranged damage for two rounds.",
+			"113": "Felling the Osmanthus: %s heals %d.",
+			"114": "Titan Form: %s falls and rises as Titan Chiyou!",
+			"120": "Protection of the Sovereigns: Fuxi shields %s.",
+			"121": "Protection of the Sovereigns: Fuxi shields %s, Nuwa shields %s.",
+			"122": "Protection of the Sovereigns: Fuxi shields %s, Nuwa shields %s, Shennong shields %s.",
+			"123": "Omen: the Dangkang appears; a great harvest - your army's wounds are better.",
+			"124": "Omen: the Fei crosses the field; a great plague - the enemy army is infected.",
+			"125": "Omen: the Bifang flies over; strange fires - an enemy stack catches fire.",
+			"126": "Omen: the Kui roars like thunder; the enemy army loses heart.",
+			"127": "Omen: Jingwei drops stones in the sea; an enemy stack slows down.",
+			"130": "Two Pangu Banners unfurl at once; chaos holds, and sky and earth cannot part.",
+			"131": "Pangu splits the sky! One axe stroke splits chaos; in %d rounds the enemy returns to chaos.",
+			"132": "%s and %s come to help. Sky and earth part in %d rounds.",
+			"133": "Sky and earth are about to part: the other %d myth heroes descend together!",
+			"134": "Sky and earth have parted: %d enemy stacks return to chaos.",
+			"135": "Five Elements resonate: %d stacks of matching element get another dose of %s.",
+			"136": "The herb under %s grows into a peach tree: Morale +1.",
+			"137": "%s is undead or reborn and leaves no soul seed.",
+			"138": "Paoxiao's hunger: %s is of the Feydom and takes more damage.",
+			"139": "Tasting the Herbs: %d stacks taste out %d poisons and curses, turned into Attack and Defense.",
+			"140": "Afterglow of Fusang: %s shoots another round.",
+			"141": "Five Elements and Eight Trigrams: the five Blights gather; %d enemy stacks get Blights by trigram, %d of your stacks get every Generation.",
+			"142": "Turning of the Elements: %s rules this round (%d rounds left).",
+			"143": "The Five Elements show: %d stacks reveal their element.",
+			"144": "Trigram meets element: %s gives %s a %s Blight.",
+			"145": "Qian, Heaven: unceasing strength; your army Attack +%d for two rounds.",
+			"146": "Kun, Earth: virtue that bears all; your army takes %d% less damage for two rounds.",
+			"147": "Zhen, Thunder: a shock for a hundred miles; %d enemy stacks are stunned for a round.",
+			"148": "Xun, Wind: rising with the wind; your army can fly for two rounds.",
+			"149": "Kan, Water: danger upon danger; enemy army Defense -%d for two rounds.",
+			"150": "Li, Fire: brightness doubled; curses on %d stacks are dispelled, army Luck +1.",
+			"151": "Gen, Mountain: keeping still; the enemy army can't retaliate for %d rounds.",
+			"152": "Dui, Lake: joined lakes nourish; %d health revived on your side.",
+			"153": "Three Teachings in One: under the pillar the teachings are one; the Nuwa line borrows a trigram of Fuxi.",
+			"154": "Three Teachings in One: under the pillar the teachings are one; the Shennong line borrows a mansion of Nuwa.",
+			"155": "Three Teachings in One: under the pillar the teachings are one; the Fuxi line borrows the rescue of Shennong, and this stack leaves a soul seed.",
+			"160": "Azure Rain: %s calls down a thunderstorm; the enemy army takes %d damage in all and your army heals.",
+			"161": "White Tiger Roar: %s roars; the enemy army takes %d damage in all and loses heart.",
+			"162": "Southern Fire: %s rains down fire; the enemy army takes %d damage in all and catches fire.",
+			"163": "Sea Tide: %s stills the four seas; the enemy army takes %d damage in all and slows, and your army's Defense rises.",
+			"164": "Punishing the Good: %s raises an evil wind; the enemy army takes %d damage in all and loses its buffs.",
+			"165": "Rampage: %s charges through; the enemy army takes %d damage in all and the two strongest stacks are stunned.",
+			"166": "Devouring Heaven: %s opens its jaws to the sky; the enemy army takes %d damage in all, and it heals half.",
+			"167": "Faceless Chaos: %s becomes chaos; the enemy army takes %d damage in all and its Attack drops.",
+			"168": "%s falls and rises as %s!"
+		}
+	},
+	"AOM_CHI_GUARD_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_PAGODA_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SHIJUE_MARK": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SHIJUE_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_JUELONG_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_JUELONG_PENDING": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_LOTUS_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_HUAGUO_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_PISHAN": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_THUNDERGOD": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{God of Thunder}\nAttacks add 50% lightning",
+		"graphics": {
+			"icon": "aom/chi/abicons/thunderGod.png"
+		}
+	},
+	"AOM_CHI_LEAP_MOVED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_EXTRA_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_STUN_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_VALOR_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"KAD_MOUNTED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_BURNING": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Burning}\n${val} fire damage at each\nround start",
+		"graphics": {
+			"icon": "aom/chi/abicons/burning.png"
+		}
+	},
+	"AOM_CHI_STUNNED": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Held}\nLoses its next turn",
+		"graphics": {
+			"icon": "aom/chi/abicons/stunned.png"
+		}
+	},
+	"AOM_CHI_VALOR": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Undying Will}\nHeadless, +100% damage;\nfalls at next round start",
+		"graphics": {
+			"icon": "aom/chi/abicons/valor.png"
+		}
+	},
+	"AOM_CHI_WALLGUARD": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Firewarden}\n${val} more rounds of walls\nsiege shots can't break",
+		"graphics": {
+			"icon": "aom/chi/abicons/wallGuard.png"
+		},
+		"valueDescriptions": {
+			"100001": "%s guards the wall; this shot of %s fails to break it.",
+			"100002": "%s guards against fire: the walls can't be broken for the first %d rounds."
+		}
+	},
+	"AOM_CHI_CD": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Cooldown}\n${val} rounds until it can\nbe cast again",
+		"graphics": {
+			"icon": "aom/chi/abicons/cooldown.png"
+		}
+	},
+	"AOM_CHI_FLASH_RAGE": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Killing Rage}\nFlash 80%, cooldown 3; acts\nagain after wiping a stack",
+		"graphics": {
+			"icon": "aom/chi/abicons/flash.png"
+		}
+	},
+	"AOM_CHI_KNOCK": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SKIRMISH": {
+		"hidden": true,
+		"creatureNature": false,
+		"description": "Already shot this turn; can only move.",
+		"valueDescriptions": {
+			"1": "Already shot this turn; can only move."
+		}
+	},
+	"AOM_CHI_SHOT_DONE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_GOD_FUXI": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_GOD_NUWA": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_GOD_SHENNONG": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_HEROLV": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SUIREN_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_GODN": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_TR_AIR": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_GP_LEAVE": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Summoned}\nLeaves in ${val} rounds",
+		"graphics": {
+			"icon": "aom/chi/abicons/brittle.png"
+		}
+	},
+	"AOM_CHI_GP_THUNDER": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Thunder Blades}\n+${val} lightning damage,\n20% chance to stun",
+		"graphics": {
+			"icon": "aom/chi/abicons/thunder.png"
+		}
+	},
+	"AOM_CHI_NOHEAL": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Scorched}\nCan't heal or be resurrected",
+		"graphics": {
+			"icon": "aom/chi/abicons/crack.png"
+		}
+	},
+	"AOM_CHI_GP_VANISH": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Vanishing Art}\nRanged and spells miss;\nshows itself when attacking",
+		"graphics": {
+			"icon": "aom/chi/abicons/vanish.png"
+		}
+	},
+	"AOM_CHI_SH_SHOW": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Three Sovereigns}\nYour trigram and mansion\nprogress",
+		"graphics": {
+			"icon": "aom/chi/abicons/taiji.png"
+		}
+	},
+	"AOM_CHI_SH_LV": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SH_YY": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SH_YAO": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SH_LAST": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SH_CHONG": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SH_FLIP": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SH_GUA": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SH_WIS": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SH_AID": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SH_DEED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SH_LIT": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SH_CLAY": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SH_SOUL": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SH_SAVED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SH_SOULHP": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_UL_PUPHP": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SH_DESC": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SH_HERB_PLUS": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_ROUND3": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_TR": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SH_DOUBLE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SH_TEST": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_UL_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_UL_RD": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_UL_HP0": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_UL_SKYUSED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_UL_SKY": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Heaven's Protection}\nComes back with 1 the first\ntime it is wiped out",
+		"graphics": {
+			"icon": "aom/chi/abicons/revive.png"
+		}
+	},
+	"AOM_CHI_PIT_DONE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_NODRAIN": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_ZHIJI": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_ZHINU": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_PLAGUE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_TQ_FXQ": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_TQ_NWS": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_TQ_SND": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_TQ_XYJ": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_TQ_KTY": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_TQ_HTT": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_TQ_PGF": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_TQ_DHZ": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_TQ_KLJ": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_HU_QIONGQI": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_HU_TAOWU": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_HU_PAOXIAO": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_HU_DIJIANG": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_RL_WUCAI": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_GANQI": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_UL_LASTRD": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_RAM": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Siege Ram}\nBatters gate, wall, tower or\nkeep beside it, 2-3 damage",
+		"graphics": {
+			"icon": "aom/chi/abicons/ram.png"
+		},
+		"valueDescriptions": {
+			"1": "%s rams the wall for %d damage."
+		}
+	},
+	"AOM_CHI_SHOTS_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_AMMO_N": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_CARAVAN_TRACK": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SANJIAO": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SH_SOULGIVEN": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_TIANZHU_DONE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_LIJI": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Taking a Stand}\nHeld by the pillar: can't be\npushed, swept, teleported",
+		"graphics": {
+			"icon": "aom/chi/abicons/wallGuard.png"
+		}
+	},
+	"AOM_CHI_KIN_C1": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_KIN_C2": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_KIN_SHENNONG": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_KIN_XUANYUAN": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_KIN_XUANNU": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_KIN_GONGGONG": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_KIN_CHIYOU": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_KIN_HOUTU": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_KIN_GOUMANG": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_UL_SCR": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_JIULONG_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_JIULONG_MARK": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_BINGZHU_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_GUIYEKU_SHOWN": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_RC": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_TITANIZE_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_TRUE_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_QINYOU": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_JIUFU_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SH_SHENNONG": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_PANGU": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_PANGU_RD": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_PANGU_OFF": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_PANGU_HERO": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_PANGU_DOOM": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Sky and Earth Parting}\nReturns to chaos in ${val}\nrounds",
+		"graphics": {
+			"icon": "aom/chi/abicons/panguDoom.png"
+		}
+	},
+	"AOM_CHI_PANGU_BEAST": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SHERI_PLUS": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_WUXING_ON": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_WXBG_USED": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_WXBG_LEFT": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_SIXIONG_DONE": {"hidden": true},
+	"AOM_CHI_DOU": {"hidden": true},
+	"AOM_CHI_UNSEAL_QIONGQI": {"hidden": true},
+	"AOM_CHI_UNSEAL_TAOWU": {"hidden": true},
+	"AOM_CHI_UNSEAL_PAOXIAO": {"hidden": true},
+	"AOM_CHI_UNSEAL_DIJIANG": {"hidden": true},
+	"AOM_CHI_TEMPLE_HERE": {"hidden": true},
+	"AOM_CHI_FX_DREAD_MORDN": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Bane Beast}\nMorale -${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/valor.png"
+		}
+	},
+	"AOM_CHI_FX_GUIYEKU_MORDN": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Ghosts Wail}\nMorale -${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/dread.png"
+		}
+	},
+	"AOM_CHI_FX_BINGZHU_RNGRED": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Fog of the Lord of War}\nRanged damage taken -${val}%",
+		"graphics": {
+			"icon": "aom/chi/abicons/block.png"
+		}
+	},
+	"AOM_CHI_FX_LIT_DEFDN": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Lit by Sky Lanterns}\nDefense -${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/lantern.png"
+		}
+	},
+	"AOM_CHI_FX_FENGSHEN_ATKUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{List of Gods}\nAttack +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/plotFengshen.png"
+		}
+	},
+	"AOM_CHI_FX_LOTUS_MIND": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Lotus Rebirth}\nImmune to mind spells",
+		"graphics": {
+			"icon": "aom/chi/abicons/plotLotus.png"
+		}
+	},
+	"AOM_CHI_FX_HUAGUO_ATKUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Battle of Huaguo}\nAttack +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/plotHuaguo.png"
+		}
+	},
+	"AOM_CHI_FX_SHFUXI_ATKUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Legacy of Fuxi}\nAttack +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/axe.png"
+		}
+	},
+	"AOM_CHI_FX_SHFUXISPD_SPDUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Legacy of Fuxi}\nSpeed +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/pounce.png"
+		}
+	},
+	"AOM_CHI_FX_SHNVWA_ALLRED": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Legacy of Nuwa}\nDamage taken -${val}%",
+		"graphics": {
+			"icon": "aom/chi/abicons/block.png"
+		}
+	},
+	"AOM_CHI_FX_SHKUI_MORDN": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Kui Drum}\nMorale -${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/valor.png"
+		}
+	},
+	"AOM_CHI_FX_AURA_ATKUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Stratagem}\nAttack +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/stratagem.png"
+		}
+	},
+	"AOM_CHI_FX_BAMEN_ALLVUL": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Eight Gates Array}\nDamage taken +${val}%",
+		"graphics": {
+			"icon": "aom/chi/abicons/bagua.png"
+		}
+	},
+	"AOM_CHI_FX_BAMEN_MORDN": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Eight Gates Array}\nMorale -${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/bagua.png"
+		}
+	},
+	"AOM_CHI_FX_BAMEN_SPDDN": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Eight Gates Array}\nSpeed -${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/bagua.png"
+		}
+	},
+	"AOM_CHI_FX_BAMEN_RNGVUL": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Eight Gates Array}\nRanged damage taken +${val}%",
+		"graphics": {
+			"icon": "aom/chi/abicons/bagua.png"
+		}
+	},
+	"AOM_CHI_FX_BAMEN_ATK2": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Eight Gates Array}\nAttacks one more time",
+		"graphics": {
+			"icon": "aom/chi/abicons/bagua.png"
+		}
+	},
+	"AOM_CHI_FX_JIUTIAN_BLOCK": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Ninth Heaven Tactics}\nAttacks are not retaliated",
+		"graphics": {
+			"icon": "aom/chi/abicons/vanish.png"
+		}
+	},
+	"AOM_CHI_FX_GPVANISH_RNGRED": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Vanishing Art}\nRanged damage taken -${val}%",
+		"graphics": {
+			"icon": "aom/chi/abicons/block.png"
+		}
+	},
+	"AOM_CHI_FX_GPVANISH_SPLRED": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Vanishing Art}\nSpell damage taken -${val}%",
+		"graphics": {
+			"icon": "aom/chi/abicons/bixie.png"
+		}
+	},
+	"AOM_CHI_FX_CHUNMU_BIND": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Spring Revival}\nEntangled, cannot move",
+		"graphics": {
+			"icon": "aom/chi/abicons/spine.png"
+		}
+	},
+	"AOM_CHI_FX_HOUTU_DEFUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Earth Bears All}\nDefense +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/block.png"
+		}
+	},
+	"AOM_CHI_FX_CHIDI_DEFDN": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Scorched Land}\nDefense -${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/crack.png"
+		}
+	},
+	"AOM_CHI_FX_CHIDI_MORDN": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Scorched Land}\nMorale -${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/crack.png"
+		}
+	},
+	"AOM_CHI_FX_ZHIYU_NEGIMM": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Nuba Stops the Rain}\nImmune to negative spells",
+		"graphics": {
+			"icon": "aom/chi/abicons/bixie.png"
+		}
+	},
+	"AOM_CHI_FX_ZHUOLU_MORUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Battle of Zhuolu}\nMorale +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/longwei.png"
+		}
+	},
+	"AOM_CHI_FX_QUEQIAO_FLY": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Magpie Bridge}\nFlying",
+		"graphics": {
+			"icon": "aom/chi/abicons/auspice.png"
+		}
+	},
+	"AOM_CHI_FX_QUEQIAO_SPDUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Magpie Bridge}\nSpeed +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/auspice.png"
+		}
+	},
+	"AOM_CHI_FX_TASTE_ATKUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Tasting the Herbs}\nAttack +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/revive.png"
+		}
+	},
+	"AOM_CHI_FX_TASTE_DEFUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Tasting the Herbs}\nDefense +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/revive.png"
+		}
+	},
+	"AOM_CHI_FX_YY_ATKUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Yin and Yang}\nAttack +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/taiji.png"
+		}
+	},
+	"AOM_CHI_FX_YY_DEFDN": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Yin and Yang}\nDefense -${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/taiji.png"
+		}
+	},
+	"AOM_CHI_FX_YY_DEFUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Yin and Yang}\nDefense +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/taiji.png"
+		}
+	},
+	"AOM_CHI_FX_YY_SPDDN": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Yin and Yang}\nSpeed -${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/taiji.png"
+		}
+	},
+	"AOM_CHI_FX_TAI_LUCKUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Peace}\nLuck +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/hex.png"
+		}
+	},
+	"AOM_CHI_FX_PI_ATKDN": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Standstill}\nAttack -${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/hex.png"
+		}
+	},
+	"AOM_CHI_FX_YYBURST_RETAL": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Extremes Reverse}\n+${val} retaliations a round",
+		"graphics": {
+			"icon": "aom/chi/abicons/taiji.png"
+		}
+	},
+	"AOM_CHI_FX_HERB_RNGRED": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Shelter of Herbs}\nRanged damage taken -${val}%",
+		"graphics": {
+			"icon": "aom/chi/abicons/rain.png"
+		}
+	},
+	"AOM_CHI_FX_PEACH_MORUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Herbs into Peaches}\nMorale +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/renshou.png"
+		}
+	},
+	"AOM_CHI_FX_XIHE_SPDUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Xihe Drives the Sun}\nSpeed +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/pounce.png"
+		}
+	},
+	"AOM_CHI_FX_RONGCHENG_SPDUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Rongcheng's Calendar}\nSpeed +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/pounce.png"
+		}
+	},
+	"AOM_CHI_FX_TUSHAN_LUCKUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Waiting Song}\nLuck +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/auspice.png"
+		}
+	},
+	"AOM_CHI_FX_TUSHAN_MORUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Waiting Song}\nMorale +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/valor.png"
+		}
+	},
+	"AOM_CHI_FX_KUAFU_SPDUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Kuafu Chases the Sun}\nSpeed +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/pounce.png"
+		}
+	},
+	"AOM_CHI_FX_TRUEBAIHU_MORDN": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{White Tiger Roar}\nMorale -${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/valor.png"
+		}
+	},
+	"AOM_CHI_FX_TRUEXUANWU_SPDDN": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Sea Tide}\nSpeed -${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/cooldown.png"
+		}
+	},
+	"AOM_CHI_FX_TRUEXUANWU_DEFUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Sea Tide}\nDefense +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/block.png"
+		}
+	},
+	"AOM_CHI_FX_TRUEDIJIANG_ATKDN": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Faceless Chaos}\nAttack -${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/axe.png"
+		}
+	},
+	"AOM_CHI_FX_TIANZHUFALL_SPDDN": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Pillar of Heaven}\nThe pillar holds the sky:\nflying troops Speed -${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/cooldown.png"
+		}
+	},
+	"AOM_CHI_FX_GPPEACH_MORUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Peach Blossom Land}\nMorale +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/valor.png"
+		}
+	},
+	"AOM_CHI_FX_GPFIELD_RNGRED": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Blessed Field}\nRanged damage taken -${val}%",
+		"graphics": {
+			"icon": "aom/chi/abicons/block.png"
+		}
+	},
+	"AOM_CHI_FX_GPFOREST_BIND": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Forest Shelter}\nEntangled, cannot move",
+		"graphics": {
+			"icon": "aom/chi/abicons/spine.png"
+		}
+	},
+	"AOM_CHI_FX_GPDROUGHT_DEFDN": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Drought Demon}\nDefense -${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/block.png"
+		}
+	},
+	"AOM_CHI_FX_GUA7_MORUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Qian Trigram}\nMorale +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua7.png"
+		}
+	},
+	"AOM_CHI_FX_GUAF7_MORUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Qian Trigram, Whole Field}\nMorale +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua7.png"
+		}
+	},
+	"AOM_CHI_FX_GUAWX7_MORUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Qian: Five Elements}\nMorale +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua7.png"
+		}
+	},
+	"AOM_CHI_FX_GUA0_DEFUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Kun Trigram}\nDefense +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua0.png"
+		}
+	},
+	"AOM_CHI_FX_GUAF0_DEFUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Kun Trigram, Whole Field}\nDefense +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua0.png"
+		}
+	},
+	"AOM_CHI_FX_GUAWX0_DEFUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Kun: Five Elements}\nDefense +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua0.png"
+		}
+	},
+	"AOM_CHI_FX_GUAWX1_ATKUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Zhen: Five Elements}\nAttack +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua1.png"
+		}
+	},
+	"AOM_CHI_FX_GUA6_SPDUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Xun Trigram}\nSpeed +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua6.png"
+		}
+	},
+	"AOM_CHI_FX_GUAF6_SPDUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Xun Trigram, Whole Field}\nSpeed +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua6.png"
+		}
+	},
+	"AOM_CHI_FX_GUAWX6_SPDUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Xun: Five Elements}\nSpeed +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua6.png"
+		}
+	},
+	"AOM_CHI_FX_GUA2_SPDDN": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Kan Trigram}\nSpeed -${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua2.png"
+		}
+	},
+	"AOM_CHI_FX_GUAF2_SPDDN": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Kan Trigram, Whole Field}\nSpeed -${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua2.png"
+		}
+	},
+	"AOM_CHI_FX_GUAWX2_ATKUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Kan: Five Elements}\nAttack +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua2.png"
+		}
+	},
+	"AOM_CHI_FX_GUAWX5_ATKUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Li: Five Elements}\nAttack +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua5.png"
+		}
+	},
+	"AOM_CHI_FX_GUA4_ALLRED": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Gen Trigram}\nDamage taken -${val}%",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua4.png"
+		}
+	},
+	"AOM_CHI_FX_GUAF4_ALLRED": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Gen Trigram, Whole Field}\nDamage taken -${val}%",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua4.png"
+		}
+	},
+	"AOM_CHI_FX_GUAWX4_ALLRED": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Gen: Five Elements}\nDamage taken -${val}%",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua4.png"
+		}
+	},
+	"AOM_CHI_FX_GUAWX3_ATKUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Dui: Five Elements}\nAttack +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua3.png"
+		}
+	},
+	"AOM_CHI_FX_PURE7_ATKUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Qian, Heaven}\nAttack +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua7.png"
+		}
+	},
+	"AOM_CHI_FX_PURE0_ALLRED": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Kun, Earth}\nDamage taken -${val}%",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua0.png"
+		}
+	},
+	"AOM_CHI_FX_PURE6_FLY": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Xun, Wind}\nFlying",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua6.png"
+		}
+	},
+	"AOM_CHI_FX_PURE6_SPDUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Xun, Wind}\nSpeed +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua6.png"
+		}
+	},
+	"AOM_CHI_FX_PURE2_DEFDN": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Kan, Water}\nDefense -${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua2.png"
+		}
+	},
+	"AOM_CHI_FX_PURE5_LUCKUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Li, Fire}\nLuck +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua5.png"
+		}
+	},
+	"AOM_CHI_FX_PURE4_NORET": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Gen, Mountain}\nCannot retaliate",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua4.png"
+		}
+	},
+	"AOM_CHI_SHOW_YY": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Yin and Yang}\nYin +6 (Yin Ascendant)",
+		"valueDescriptions": {
+			"1": "{Yin and Yang}\nYin +6 (Yin Ascendant)",
+			"2": "{Yin and Yang}\nYin +5 (Yin Ascendant)",
+			"3": "{Yin and Yang}\nYin +4 (Yin Ascendant)",
+			"4": "{Yin and Yang}\nYin +3 (Yin Ascendant)",
+			"5": "{Yin and Yang}\nYin +2 (Balance)",
+			"6": "{Yin and Yang}\nYin +1 (Balance)",
+			"7": "{Yin and Yang}\nEven (Balance)",
+			"8": "{Yin and Yang}\nYang +1 (Balance)",
+			"9": "{Yin and Yang}\nYang +2 (Balance)",
+			"10": "{Yin and Yang}\nYang +3 (Yang Ascendant)",
+			"11": "{Yin and Yang}\nYang +4 (Yang Ascendant)",
+			"12": "{Yin and Yang}\nYang +5 (Yang Ascendant)",
+			"13": "{Yin and Yang}\nYang +6 (Yang Ascendant)"
+		},
+		"graphics": {
+			"icon": "aom/chi/abicons/taiji.png"
+		}
+	},
+	"AOM_CHI_SHOW_STAR": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Twenty-Eight Mansions}\n${val} mansions lit\nthis battle",
+		"graphics": {
+			"icon": "aom/chi/abicons/stars.png"
+		}
+	},
+	"AOM_CHI_SHOW_HERB": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Hundred Herbs}\n${val} herbs left on the field",
+		"graphics": {
+			"icon": "aom/chi/abicons/revive.png"
+		}
+	},
+	"AOM_CHI_SHOW_SOUL": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Soul Seeds}\n${val} stacks to be saved\nnext round",
+		"graphics": {
+			"icon": "aom/chi/abicons/revive.png"
+		}
+	},
+	"AOM_CHI_SHOW_YAO": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Trigram}\n0 lines",
+		"valueDescriptions": {
+			"1": "{Trigram}\n0 lines",
+			"2": "{Trigram}\n0 lines\nLast trigram: Kun",
+			"3": "{Trigram}\n0 lines\nLast trigram: Zhen",
+			"4": "{Trigram}\n0 lines\nLast trigram: Kan",
+			"5": "{Trigram}\n0 lines\nLast trigram: Dui",
+			"6": "{Trigram}\n0 lines\nLast trigram: Gen",
+			"7": "{Trigram}\n0 lines\nLast trigram: Li",
+			"8": "{Trigram}\n0 lines\nLast trigram: Xun",
+			"9": "{Trigram}\n0 lines\nLast trigram: Qian",
+			"81": "{Trigram}\n1 line: yin",
+			"82": "{Trigram}\n1 line: yin\nLast trigram: Kun",
+			"83": "{Trigram}\n1 line: yin\nLast trigram: Zhen",
+			"84": "{Trigram}\n1 line: yin\nLast trigram: Kan",
+			"85": "{Trigram}\n1 line: yin\nLast trigram: Dui",
+			"86": "{Trigram}\n1 line: yin\nLast trigram: Gen",
+			"87": "{Trigram}\n1 line: yin\nLast trigram: Li",
+			"88": "{Trigram}\n1 line: yin\nLast trigram: Xun",
+			"89": "{Trigram}\n1 line: yin\nLast trigram: Qian",
+			"91": "{Trigram}\n1 line: yang",
+			"92": "{Trigram}\n1 line: yang\nLast trigram: Kun",
+			"93": "{Trigram}\n1 line: yang\nLast trigram: Zhen",
+			"94": "{Trigram}\n1 line: yang\nLast trigram: Kan",
+			"95": "{Trigram}\n1 line: yang\nLast trigram: Dui",
+			"96": "{Trigram}\n1 line: yang\nLast trigram: Gen",
+			"97": "{Trigram}\n1 line: yang\nLast trigram: Li",
+			"98": "{Trigram}\n1 line: yang\nLast trigram: Xun",
+			"99": "{Trigram}\n1 line: yang\nLast trigram: Qian",
+			"161": "{Trigram}\n2 lines: yin, yin",
+			"162": "{Trigram}\n2 lines: yin, yin\nLast trigram: Kun",
+			"163": "{Trigram}\n2 lines: yin, yin\nLast trigram: Zhen",
+			"164": "{Trigram}\n2 lines: yin, yin\nLast trigram: Kan",
+			"165": "{Trigram}\n2 lines: yin, yin\nLast trigram: Dui",
+			"166": "{Trigram}\n2 lines: yin, yin\nLast trigram: Gen",
+			"167": "{Trigram}\n2 lines: yin, yin\nLast trigram: Li",
+			"168": "{Trigram}\n2 lines: yin, yin\nLast trigram: Xun",
+			"169": "{Trigram}\n2 lines: yin, yin\nLast trigram: Qian",
+			"171": "{Trigram}\n2 lines: yang, yin",
+			"172": "{Trigram}\n2 lines: yang, yin\nLast trigram: Kun",
+			"173": "{Trigram}\n2 lines: yang, yin\nLast trigram: Zhen",
+			"174": "{Trigram}\n2 lines: yang, yin\nLast trigram: Kan",
+			"175": "{Trigram}\n2 lines: yang, yin\nLast trigram: Dui",
+			"176": "{Trigram}\n2 lines: yang, yin\nLast trigram: Gen",
+			"177": "{Trigram}\n2 lines: yang, yin\nLast trigram: Li",
+			"178": "{Trigram}\n2 lines: yang, yin\nLast trigram: Xun",
+			"179": "{Trigram}\n2 lines: yang, yin\nLast trigram: Qian",
+			"181": "{Trigram}\n2 lines: yin, yang",
+			"182": "{Trigram}\n2 lines: yin, yang\nLast trigram: Kun",
+			"183": "{Trigram}\n2 lines: yin, yang\nLast trigram: Zhen",
+			"184": "{Trigram}\n2 lines: yin, yang\nLast trigram: Kan",
+			"185": "{Trigram}\n2 lines: yin, yang\nLast trigram: Dui",
+			"186": "{Trigram}\n2 lines: yin, yang\nLast trigram: Gen",
+			"187": "{Trigram}\n2 lines: yin, yang\nLast trigram: Li",
+			"188": "{Trigram}\n2 lines: yin, yang\nLast trigram: Xun",
+			"189": "{Trigram}\n2 lines: yin, yang\nLast trigram: Qian",
+			"191": "{Trigram}\n2 lines: yang, yang",
+			"192": "{Trigram}\n2 lines: yang, yang\nLast trigram: Kun",
+			"193": "{Trigram}\n2 lines: yang, yang\nLast trigram: Zhen",
+			"194": "{Trigram}\n2 lines: yang, yang\nLast trigram: Kan",
+			"195": "{Trigram}\n2 lines: yang, yang\nLast trigram: Dui",
+			"196": "{Trigram}\n2 lines: yang, yang\nLast trigram: Gen",
+			"197": "{Trigram}\n2 lines: yang, yang\nLast trigram: Li",
+			"198": "{Trigram}\n2 lines: yang, yang\nLast trigram: Xun",
+			"199": "{Trigram}\n2 lines: yang, yang\nLast trigram: Qian"
+		},
+		"graphics": {
+			"icon": "aom/chi/abicons/taiji.png"
+		}
+	},
+	"AOM_CHI_SH_CLAYPEND": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_CHI_FX_YY_ATKUP_DEFDN": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Yin and Yang}\nAttack +${val}, Defense -1",
+		"graphics": {
+			"icon": "aom/chi/abicons/taiji.png"
+		}
+	},
+	"AOM_CHI_FX_YY_DEFUP_SPDDN": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Yin and Yang}\nDefense +${val}, Speed -1",
+		"graphics": {
+			"icon": "aom/chi/abicons/taiji.png"
+		}
+	},
+	"AOM_CHI_FX_CHIDI_DEFDN_MORDN": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Scorched Land}\nDefense -${val}, Morale -1",
+		"graphics": {
+			"icon": "aom/chi/abicons/crack.png"
+		}
+	},
+	"AOM_CHI_FX_GPVANISH_RNGRED_SPLRED": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Vanishing Art}\nRanged damage taken -${val}%\nSpell damage taken -100%",
+		"graphics": {
+			"icon": "aom/chi/abicons/bixie.png"
+		}
+	},
+	"AOM_CHI_FX_QUEQIAO_FLY_SPDUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Magpie Bridge}\nFlying, Speed +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/auspice.png"
+		}
+	},
+	"AOM_CHI_FX_TASTE_ATKUP_DEFUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Tasting the Herbs}\nAttack +${val}, Defense +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/revive.png"
+		}
+	},
+	"AOM_CHI_FX_TUSHAN_LUCKUP_MORUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Waiting Song}\nLuck +${val}, Morale +1",
+		"graphics": {
+			"icon": "aom/chi/abicons/valor.png"
+		}
+	},
+	"AOM_CHI_FX_PURE6_FLY_SPDUP": {
+		"hidden": false,
+		"creatureNature": false,
+		"description": "{Xun, Wind}\nFlying, Speed +${val}",
+		"graphics": {
+			"icon": "aom/chi/abicons/gua6.png"
+		}
+	}
+}

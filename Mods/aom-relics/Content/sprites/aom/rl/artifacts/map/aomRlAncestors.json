@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/rl/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomRlAncestors_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomRlAncestors_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomRlAncestors_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomRlAncestors_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomRlAncestors_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomRlAncestors_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomRlAncestors_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomRlAncestors_7.png"
+		}
+	]
+}

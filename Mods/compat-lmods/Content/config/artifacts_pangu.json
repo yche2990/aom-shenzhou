@@ -1,0 +1,512 @@
+{
+	"aomChiPanguBanner": {
+		"type": [
+			"HERO"
+		],
+		"class": "RELIC",
+		"slot": "MISC",
+		"value": 421500,
+		"bonuses": {
+			"Zhenxiongxi_b0": {
+				"type": "MIND_IMMUNITY",
+				"val": 0,
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			},
+			"Zhenxiongxi_b1": {
+				"type": "CHARGE_IMMUNITY",
+				"val": 0,
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			},
+			"Zhenxiongxi_b2": {
+				"type": "AOM_CHI_NODRAIN",
+				"val": 1,
+				"hidden": true
+			},
+			"Zhenxiongxi_b3": {
+				"type": "FEARFUL",
+				"val": 0,
+				"valueType": "AT_MOST",
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			},
+			"Zhenxiongxi_b4": {
+				"type": "SPELL_IMMUNITY",
+				"val": 0,
+				"subtype": "berserk",
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			},
+			"Zhenxiongxi_b5": {
+				"type": "MORALE",
+				"val": -2,
+				"propagator": "BATTLE_WIDE",
+				"limiters": [
+					"OPPOSITE_SIDE",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "AOM_CHI_MYTH"
+					}
+				]
+			},
+			"SanhuangSet_aomChiRlWucai_b0": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"subtype": "defence"
+			},
+			"SanhuangSet_aomChiRlWucai_b1": {
+				"type": "AOM_CHI_RL_WUCAI",
+				"val": 1,
+				"hidden": true
+			},
+			"SanhuangSet_aomChiRlZhebian_b0": {
+				"type": "SPELL_IMMUNITY",
+				"val": 0,
+				"subtype": "poison",
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			},
+			"SanhuangSet_aomChiRlZhebian_b1": {
+				"type": "AOM_CHI_SH_HERB_PLUS",
+				"val": 1,
+				"hidden": true
+			},
+			"SanhuangSet_aomChiRlJiuding_b0": {
+				"type": "GENERATE_RESOURCE",
+				"val": 750,
+				"subtype": "gold"
+			},
+			"SanhuangSet_aomChiRlJiagu_b0": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"subtype": "knowledge"
+			},
+			"SanhuangSet_aomChiRlJiagu_b1": {
+				"type": "CHANGES_SPELL_COST_FOR_ENEMY",
+				"val": 2
+			},
+			"SanhuangSet_aomChiXirang_b0": {
+				"type": "GENERATE_RESOURCE",
+				"val": 1,
+				"subtype": "ore"
+			},
+			"SanhuangSet_aomChiXirang_b1": {
+				"type": "GENERATE_RESOURCE",
+				"val": 1,
+				"subtype": "wood"
+			},
+			"SanhuangSet_aomChiRlWuhao_b0": {
+				"type": "NO_DISTANCE_PENALTY",
+				"val": 0,
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			},
+			"SanhuangSet_set0": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aom-shenzhou:aomChiRelic",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomChiRelic_sanhuang",
+				"addInfo": {
+					"mode": "sanhuang"
+				}
+			},
+			"ShanhaiSet_aomChiRlYutu_b0": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aom-shenzhou:aomChiRelic",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomChiRelic_yutu",
+				"addInfo": {
+					"mode": "yutu"
+				}
+			},
+			"ShanhaiSet_aomChiRlJingwei_b0": {
+				"type": "MOVEMENT",
+				"val": 500,
+				"subtype": "heroMovementSea"
+			},
+			"ShanhaiSet_aomChiRlFeiwei_b0": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aom-shenzhou:aomChiRelic",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomChiRelic_feiwei",
+				"addInfo": {
+					"mode": "feiwei"
+				}
+			},
+			"ShanhaiSet_aomChiRlBifang_b0": {
+				"type": "SPELL_DAMAGE",
+				"val": 15,
+				"subtype": "fire"
+			},
+			"ShanhaiSet_aomChiRlBoyi_b0": {
+				"type": "FEARFUL",
+				"val": 0,
+				"valueType": "AT_MOST",
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			},
+			"ShanhaiSet_aomChiRlKuigu_b0": {
+				"type": "MORALE",
+				"val": -1,
+				"propagator": "BATTLE_WIDE",
+				"limiters": [
+					"OPPOSITE_SIDE",
+					"CREATURES_ONLY"
+				]
+			},
+			"ShanhaiSet_aomChiRlKuigu_b1": {
+				"type": "STACKS_SPEED",
+				"val": 1,
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			},
+			"ShanhaiSet_set0": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aom-shenzhou:aomChiRelic",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomChiRelic_shanhai",
+				"addInfo": {
+					"mode": "shanhai"
+				}
+			},
+			"Tianshu_ahdtsAttack": {
+				"type": "PRIMARY_SKILL",
+				"subtype": "attack",
+				"val": 12,
+				"valueType": "BASE_NUMBER"
+			},
+			"Tianshu_ahdtsDefence": {
+				"type": "PRIMARY_SKILL",
+				"subtype": "defence",
+				"val": 12,
+				"valueType": "BASE_NUMBER"
+			},
+			"Tianshu_ahdtsPower": {
+				"type": "PRIMARY_SKILL",
+				"subtype": "spellpower",
+				"val": 12,
+				"valueType": "BASE_NUMBER"
+			},
+			"Tianshu_ahdtsKnowledge": {
+				"type": "PRIMARY_SKILL",
+				"subtype": "knowledge",
+				"val": 12,
+				"valueType": "BASE_NUMBER"
+			},
+			"Tianshu_ahdts_adhz_adhzspellreduc": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "any",
+				"val": 10
+			},
+			"Tianshu_ahdts_adhz_adhzdamagereduc": {
+				"type": "GENERAL_DAMAGE_REDUCTION",
+				"subtype": "damageTypeAll",
+				"val": 10
+			},
+			"Tianshu_ahdts_axyj_1": {
+				"subtype": "spxyj",
+				"type": "OPENING_BATTLE_SPELL",
+				"val": 3
+			},
+			"Tianshu_ahdts_axyj_3": {
+				"type": "UNLIMITED_RETALIATIONS"
+			},
+			"Tianshu_ahdts_axyj_5": {
+				"type": "GENERAL_DAMAGE_PREMY",
+				"val": 25
+			},
+			"Tianshu_ahdts_apgf_apgf2": {
+				"subtype": "damageTypeMelee",
+				"type": "PERCENTAGE_DAMAGE_BOOST",
+				"valueType": "BASE_NUMBER",
+				"val": 20
+			},
+			"Tianshu_ahdts_apgf_apgf4": {
+				"type": "BLOCKS_RETALIATION"
+			},
+			"Tianshu_ahdts_apgf_apgf5": {
+				"type": "JOUSTING",
+				"val": 5
+			},
+			"Tianshu_ahdts_alyh_alyh1": {
+				"type": "OPENING_BATTLE_SPELL",
+				"subtype": "summonhuzhongxian"
+			},
+			"Tianshu_ahdts_alyh_alyh3": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "lifeDrain",
+				"val": 20
+			},
+			"Tianshu_ahdts_ahtt_ahttmorale": {
+				"type": "MORALE",
+				"propagator": "BATTLE_WIDE",
+				"propagationUpdater": "BONUS_OWNER_UPDATER",
+				"limiters": [
+					"OPPOSITE_SIDE"
+				],
+				"val": -2
+			},
+			"Tianshu_ahdts_ahtt_ahttluck": {
+				"type": "LUCK",
+				"val": -2,
+				"propagator": "BATTLE_WIDE",
+				"propagationUpdater": "BONUS_OWNER_UPDATER",
+				"limiters": [
+					"OPPOSITE_SIDE"
+				]
+			},
+			"Tianshu_ahdts_ahtt_ahttspelldamage": {
+				"type": "SPELL_DAMAGE_REDUCTION",
+				"subtype": "any",
+				"val": 20
+			},
+			"Tianshu_ahdts_afxq_afxqspellafterattack": {
+				"type": "SPELL_AFTER_ATTACK",
+				"subtype": "berserk",
+				"val": 10,
+				"addInfo": [
+					1,
+					0
+				]
+			},
+			"Tianshu_ahdts_afxq_afxqimmunetomind": {
+				"type": "MIND_IMMUNITY"
+			},
+			"Tianshu_ahdts_afxq_afxqfearless": {
+				"type": "FEARFUL",
+				"valueType": "AT_MOST",
+				"description": "{Fearless}\nImmune to fear",
+				"val": 0
+			},
+			"Tianshu_ahdts_asnd_asnd2": {
+				"type": "STACK_HEALTH",
+				"val": 25,
+				"valueType": "PERCENT_TO_BASE"
+			},
+			"Tianshu_ahdts_asnd_asnd3": {
+				"type": "HP_REGENERATION",
+				"val": 9999
+			},
+			"Tianshu_ahdts_asnd_asnd4": {
+				"type": "CREATURE_GROWTH_PERCENT",
+				"val": 20,
+				"propagator": "PLAYER"
+			},
+			"Tianshu_ahdts_akty_akty1": {
+				"type": "DOUBLE_DAMAGE_CHANCE",
+				"val": 35
+			},
+			"Tianshu_ahdts_akty_akty2": {
+				"type": "MORALE",
+				"valueType": "BASE_NUMBER",
+				"val": 3
+			},
+			"Tianshu_ahdts_akty_akty3": {
+				"type": "LUCK",
+				"valueType": "BASE_NUMBER",
+				"val": 3
+			},
+			"Tianshu_ahdts_aklj_aklj3": {
+				"type": "MAGIC_RESISTANCE",
+				"val": 0,
+				"valueType": "AT_MOST",
+				"propagator": "BATTLE_WIDE",
+				"propagationUpdater": "BONUS_OWNER_UPDATER",
+				"limiters": [
+					"OPPOSITE_SIDE"
+				]
+			},
+			"Tianshu_ahdts_aklj_aklj1": {
+				"type": "NEGATE_ALL_NATURAL_IMMUNITIES",
+				"subtype": "immunityBattleWide",
+				"val": 0,
+				"valueType": "BASE_NUMBER",
+				"propagator": "BATTLE_WIDE",
+				"propagationUpdater": "BONUS_OWNER_UPDATER",
+				"limiters": [
+					"OPPOSITE_SIDE"
+				]
+			},
+			"Tianshu_ahdts_aklj_aklj2": {
+				"type": "RECEPTIVE"
+			},
+			"Tianshu_ahdts_aklj_aklj4": {
+				"type": "STACKS_SPEED",
+				"val": 1,
+				"valueType": "BASE_NUMBER"
+			},
+			"Tianshu_ahdts_aklj_aklj5": {
+				"type": "MOVEMENT",
+				"subtype": "heroMovementSea",
+				"valueType": "BASE_NUMBER",
+				"val": 1000
+			},
+			"Tianshu_ahdts_aklj_aklj6": {
+				"type": "MOVEMENT",
+				"subtype": "heroMovementLand",
+				"valueType": "BASE_NUMBER",
+				"val": 500
+			},
+			"Tianshu_ahdts_anws_anwsRebirthStackPhoenix": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "rebirth",
+				"val": 40,
+				"limiters": [
+					{
+						"type": "CREATURE_TYPE_LIMITER",
+						"creature": "phoenix",
+						"includeUpgrades": false
+					}
+				]
+			},
+			"Tianshu_ahdts_anws_anws3": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "rebirth",
+				"val": 20
+			},
+			"Tianshu_ahdts_anws_anws6": {
+				"type": "CASTS",
+				"val": 1
+			},
+			"Tianshu_link_afxq_aomChiTq": {
+				"type": "AOM_CHI_TQ_FXQ",
+				"val": 1,
+				"hidden": true
+			},
+			"Tianshu_link_anws_aomChiTq": {
+				"type": "AOM_CHI_TQ_NWS",
+				"val": 1,
+				"hidden": true
+			},
+			"Tianshu_link_asnd_aomChiTq": {
+				"type": "AOM_CHI_TQ_SND",
+				"val": 1,
+				"hidden": true
+			},
+			"Tianshu_link_asnd_aomChiTqHerb": {
+				"type": "AOM_CHI_SH_HERB_PLUS",
+				"val": 2,
+				"hidden": true
+			},
+			"Tianshu_link_axyj_aomChiTq": {
+				"type": "AOM_CHI_TQ_XYJ",
+				"val": 1,
+				"hidden": true
+			},
+			"Tianshu_link_akty_aomChiTq": {
+				"type": "AOM_CHI_TQ_KTY",
+				"val": 1,
+				"hidden": true
+			},
+			"Tianshu_link_ahtt_aomChiTq": {
+				"type": "AOM_CHI_TQ_HTT",
+				"val": 1,
+				"hidden": true
+			},
+			"Tianshu_link_apgf_aomChiTq": {
+				"type": "AOM_CHI_TQ_PGF",
+				"val": 1,
+				"hidden": true
+			},
+			"Tianshu_link_apgf_aomChiTqGanqi": {
+				"type": "BLOCKS_RETALIATION",
+				"val": 0,
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "AOM_CHI_GANQI"
+					},
+					"CREATURES_ONLY"
+				]
+			},
+			"Tianshu_link_alyh_aomChiTq": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aom-shenzhou:aomChiYaohu",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomChiYaohu"
+			},
+			"Tianshu_link_aklj_aomChiTq": {
+				"type": "AOM_CHI_TQ_KLJ",
+				"val": 1,
+				"hidden": true
+			},
+			"Tianshu_link_adhz_aomChiTq": {
+				"type": "AOM_CHI_TQ_DHZ",
+				"val": 1,
+				"hidden": true
+			},
+			"pangu": {
+				"type": "AOM_CHI_PANGU",
+				"val": 1,
+				"hidden": true
+			},
+			"panguTrig": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aom-shenzhou:aomChiPangu",
+				"val": 9,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomChiPangu"
+			}
+		},
+		"components": [
+			"aom-shenzhou:aomChiZhenxiongxi",
+			"aom-shenzhou:aomChiSanhuangSet",
+			"aom-shenzhou:aomChiShanhaiSet",
+			"lmods.xartifacts:ahdts"
+		],
+		"fusedComponents": true,
+		"text": {
+			"name": "Pangu Banner",
+			"description": "{Pangu Banner}\n\nKeeps all effects of its four parts (Seal of the Fiends, Relics of the Three Sovereigns, Classic of Mountains and Seas, Book of Chaos, including the combos of the Book of Chaos and the Ten Ancient Artifacts).\n{#C5FFA5|Pangu Splits the Sky}: at battle start Pangu raises his axe and splits chaos; the whole enemy army is put on \"Sky and Earth Parting\", counting down 9 rounds. At the start of rounds 1-8 a myth hero and a true beast (True Fiend or True Symbol, each with its own field attack) come to help; at the start of round 9 all other myth heroes descend; at the end of round 9 every enemy unit still on the field returns to chaos: no rebirth, no resurrection. Two Pangu Banners cancel each other.\n\nCombined from the Seal of the Fiends, Relics of the Three Sovereigns, Classic of Mountains and Seas and Book of Chaos.\n(The parts are consumed when combined.)\n\nThe treasure of the Primordial Lord of Heaven, said to be made from the very axe with which Pangu split the sky. Unfurl it, and chaos parts into heaven and earth.",
+			"event": "You have assembled the Pangu Banner. The treasure of the Primordial Lord of Heaven, said to be made from the very axe with which Pangu split the sky. Unfurl it, and chaos parts into heaven and earth."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiPanguBanner.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiPanguBanner.png",
+			"map": "aom/chi/artifacts/map/aomChiPanguBanner.json"
+		},
+		"instanceBonuses": {
+			"ShanhaiSet_aomChiRlDangkang_b0": {
+				"type": "CREATURE_GROWTH",
+				"description": "Pangu Banner %+d",
+				"val": 1,
+				"propagator": "PLAYER",
+				"subtype": "creatureLevel1"
+			},
+			"ShanhaiSet_aomChiRlDangkang_b1": {
+				"type": "CREATURE_GROWTH",
+				"description": "Pangu Banner %+d",
+				"val": 1,
+				"propagator": "PLAYER",
+				"subtype": "creatureLevel2"
+			},
+			"ShanhaiSet_aomChiRlDangkang_b2": {
+				"type": "CREATURE_GROWTH",
+				"description": "Pangu Banner %+d",
+				"val": 1,
+				"propagator": "PLAYER",
+				"subtype": "creatureLevel3"
+			}
+		}
+	}
+}

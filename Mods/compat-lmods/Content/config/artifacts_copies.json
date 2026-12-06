@@ -1,0 +1,117 @@
+{
+	"aomChiSealQiongqiCopy": {
+		"type": [
+			"HERO"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 3000,
+		"bonuses": {
+			"b0": {
+				"type": "MIND_IMMUNITY",
+				"val": 0,
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			}
+		},
+		"text": {
+			"name": "Qiongqi Seal (Copy)",
+			"description": "{Qiongqi Seal (Copy)}\n\nYour units are immune to mind spells.\n\nQiongqi helps the wicked and punishes the good; \"when men quarrel it helps the one in the wrong\". One of the seals of the Four Fiends; four of them combine into the {Seal of the Fiends}.\n\nA copy the Book of Chaos took from a Fiend Seal: same effect, but it cannot be combined with other seals into the Seal of the Fiends.",
+			"event": "The pages of the Book flutter and take a copy of the Qiongqi Seal."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiSealQiongqi.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiSealQiongqi.png",
+			"map": "aom/chi/artifacts/map/aomChiSealQiongqi.json"
+		}
+	},
+	"aomChiSealTaowuCopy": {
+		"type": [
+			"HERO"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 3000,
+		"bonuses": {
+			"b0": {
+				"type": "CHARGE_IMMUNITY",
+				"val": 0,
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			}
+		},
+		"text": {
+			"name": "Taowu Seal (Copy)",
+			"description": "{Taowu Seal (Copy)}\n\nEnemy charges (jousting) do not work against your units.\n\nTaowu is proud, fierce and untamable; it \"throws the wilds into turmoil\". One of the seals of the Four Fiends; four of them combine into the {Seal of the Fiends}.\n\nA copy the Book of Chaos took from a Fiend Seal: same effect, but it cannot be combined with other seals into the Seal of the Fiends.",
+			"event": "The pages of the Book flutter and take a copy of the Taowu Seal."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiSealTaowu.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiSealTaowu.png",
+			"map": "aom/chi/artifacts/map/aomChiSealTaowu.json"
+		}
+	},
+	"aomChiSealPaoxiaoCopy": {
+		"type": [
+			"HERO"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 3000,
+		"bonuses": {
+			"b0": {
+				"type": "AOM_CHI_NODRAIN",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"text": {
+			"name": "Paoxiao Seal (Copy)",
+			"description": "{Paoxiao Seal (Copy)}\n\nEnemy life drain does not work on your units.\n\nPaoxiao has a sheep's body and a human face, with eyes under its armpits; \"it eats people\". One of the seals of the Four Fiends; four of them combine into the {Seal of the Fiends}.\n\nA copy the Book of Chaos took from a Fiend Seal: same effect, but it cannot be combined with other seals into the Seal of the Fiends.",
+			"event": "The pages of the Book flutter and take a copy of the Paoxiao Seal."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiSealPaoxiao.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiSealPaoxiao.png",
+			"map": "aom/chi/artifacts/map/aomChiSealPaoxiao.json"
+		}
+	},
+	"aomChiSealDijiangCopy": {
+		"type": [
+			"HERO"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 3000,
+		"bonuses": {
+			"b0": {
+				"type": "FEARFUL",
+				"val": 0,
+				"valueType": "AT_MOST",
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			},
+			"b1": {
+				"type": "SPELL_IMMUNITY",
+				"val": 0,
+				"subtype": "berserk",
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			}
+		},
+		"text": {
+			"name": "Dijiang Seal (Copy)",
+			"description": "{Dijiang Seal (Copy)}\n\nYour units are never afraid and are not affected by Berserk.\n\nDijiang is like a yellow sack with six legs and four wings, faceless chaos, \"yet it knows song and dance\". One of the seals of the Four Fiends; four of them combine into the {Seal of the Fiends}.\n\nA copy the Book of Chaos took from a Fiend Seal: same effect, but it cannot be combined with other seals into the Seal of the Fiends.",
+			"event": "The pages of the Book flutter and take a copy of the Dijiang Seal."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiSealDijiang.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiSealDijiang.png",
+			"map": "aom/chi/artifacts/map/aomChiSealDijiang.json"
+		}
+	}
+}

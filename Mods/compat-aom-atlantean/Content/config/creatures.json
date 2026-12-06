@@ -1,0 +1,243 @@
+// Shenzhou: the Atlantean myth units also count as myth units (AOM_CHI_MYTH), so Shenzhou abilities against myth units work on them.
+{
+	"aom-atlantean:aomArgus": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomAutomaton": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomAutomatonGaia": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomAutomatonKronos": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomBehemoth": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCaladria": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCaladriaGaia": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCaladriaUranus": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCarnivora": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCentimanus": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCentimanusKronos": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomCentimanusUranus": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomDryad": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomLampades": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomLampadesStar": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomManOWar": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomNereid": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomNereidKronos": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomNereidUranus": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomPromethean": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomPrometheanLava": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomPrometheanOffspring": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomSatyr": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomSatyrGold": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomServant": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomStymphalian": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomTartarian": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomTitan": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomTitanGaia": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-atlantean:aomTitanKronos": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}

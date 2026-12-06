@@ -1,0 +1,52 @@
+{
+	"AOM_RL_ARCHI": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_RL_RESONANCE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_RL_TILE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_RL_TILE_HIT": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_RL_HINGE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_RL_GP_BRONZE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_RL_GP_QUAKE": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_RL_GP_ANCESTORS": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_RL_GP_TORNADO": {
+		"hidden": true,
+		"creatureNature": false
+	},
+	"AOM_RL_LOG": {
+		"hidden": true,
+		"creatureNature": false,
+		"valueDescriptions": {
+			"1": "Diamond Tile shields the wall: this hit does no damage.",
+			"2": "Trojan Gate Hinge: the gate falls at once.",
+			"3": "Archimedes' Ledger: the catapult fires a few more shots.",
+			"4": "Carpet of Empress Zoe: %d defending stacks Defense +%d.",
+			"5": "Art of Siege: %d wall sections intact, defenders take %d% less damage.",
+			"6": "Art of Siege: %d enemy wall sections down, your units Attack +%d.",
+			"7": "Divine Resonance: the blessing of the Greek gods descends; your army Attack +2.",
+			"8": "Divine Resonance: the blessing of the Egyptian gods descends; your army Defense +2."
+		}
+	}
+}

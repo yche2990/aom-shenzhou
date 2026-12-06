@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/chi/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomChiZhenxiongxi_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomChiZhenxiongxi_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomChiZhenxiongxi_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomChiZhenxiongxi_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomChiZhenxiongxi_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomChiZhenxiongxi_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomChiZhenxiongxi_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomChiZhenxiongxi_7.png"
+		}
+	]
+}

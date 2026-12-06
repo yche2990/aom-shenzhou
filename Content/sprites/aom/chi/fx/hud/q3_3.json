@@ -1,0 +1,11 @@
+{
+	"basepath": "aom/chi/fx/hud/",
+	"sequences": [
+		{
+			"group": 0,
+			"frames": [
+				"q3_3.png"
+			]
+		}
+	]
+}

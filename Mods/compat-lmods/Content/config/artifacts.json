@@ -1,0 +1,184 @@
+{
+	"lmods.xartifacts:afxq": {
+		"bonuses": {
+			"aomChiTq": {
+				"type": "AOM_CHI_TQ_FXQ",
+				"val": 1,
+				"hidden": true
+			}
+		}
+	},
+	"lmods.xartifacts:anws": {
+		"bonuses": {
+			"aomChiTq": {
+				"type": "AOM_CHI_TQ_NWS",
+				"val": 1,
+				"hidden": true
+			}
+		}
+	},
+	"lmods.xartifacts:asnd": {
+		"bonuses": {
+			"aomChiTq": {
+				"type": "AOM_CHI_TQ_SND",
+				"val": 1,
+				"hidden": true
+			},
+			"aomChiTqHerb": {
+				"type": "AOM_CHI_SH_HERB_PLUS",
+				"val": 2,
+				"hidden": true
+			}
+		}
+	},
+	"lmods.xartifacts:axyj": {
+		"bonuses": {
+			"aomChiTq": {
+				"type": "AOM_CHI_TQ_XYJ",
+				"val": 1,
+				"hidden": true
+			}
+		}
+	},
+	"lmods.xartifacts:akty": {
+		"bonuses": {
+			"aomChiTq": {
+				"type": "AOM_CHI_TQ_KTY",
+				"val": 1,
+				"hidden": true
+			}
+		}
+	},
+	"lmods.xartifacts:ahtt": {
+		"bonuses": {
+			"aomChiTq": {
+				"type": "AOM_CHI_TQ_HTT",
+				"val": 1,
+				"hidden": true
+			}
+		}
+	},
+	"lmods.xartifacts:apgf": {
+		"bonuses": {
+			"aomChiTq": {
+				"type": "AOM_CHI_TQ_PGF",
+				"val": 1,
+				"hidden": true
+			},
+			"aomChiTqGanqi": {
+				"type": "BLOCKS_RETALIATION",
+				"val": 0,
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "AOM_CHI_GANQI"
+					},
+					"CREATURES_ONLY"
+				]
+			}
+		}
+	},
+	"lmods.xartifacts:alyh": {
+		"bonuses": {
+			"aomChiTq": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aom-shenzhou:aomChiYaohu",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomChiYaohu"
+			}
+		}
+	},
+	"lmods.xartifacts:aklj": {
+		"bonuses": {
+			"aomChiTq": {
+				"type": "AOM_CHI_TQ_KLJ",
+				"val": 1,
+				"hidden": true
+			}
+		}
+	},
+	"lmods.xartifacts:adhz": {
+		"bonuses": {
+			"aomChiTq": {
+				"type": "AOM_CHI_TQ_DHZ",
+				"val": 1,
+				"hidden": true
+			}
+		}
+	},
+	"lmods.xartifacts:ahdts": {
+		"bonuses": {
+			"aomChiTq_afxq_aomChiTq": {
+				"type": "AOM_CHI_TQ_FXQ",
+				"val": 1,
+				"hidden": true
+			},
+			"aomChiTq_anws_aomChiTq": {
+				"type": "AOM_CHI_TQ_NWS",
+				"val": 1,
+				"hidden": true
+			},
+			"aomChiTq_asnd_aomChiTq": {
+				"type": "AOM_CHI_TQ_SND",
+				"val": 1,
+				"hidden": true
+			},
+			"aomChiTq_asnd_aomChiTqHerb": {
+				"type": "AOM_CHI_SH_HERB_PLUS",
+				"val": 2,
+				"hidden": true
+			},
+			"aomChiTq_axyj_aomChiTq": {
+				"type": "AOM_CHI_TQ_XYJ",
+				"val": 1,
+				"hidden": true
+			},
+			"aomChiTq_akty_aomChiTq": {
+				"type": "AOM_CHI_TQ_KTY",
+				"val": 1,
+				"hidden": true
+			},
+			"aomChiTq_ahtt_aomChiTq": {
+				"type": "AOM_CHI_TQ_HTT",
+				"val": 1,
+				"hidden": true
+			},
+			"aomChiTq_apgf_aomChiTq": {
+				"type": "AOM_CHI_TQ_PGF",
+				"val": 1,
+				"hidden": true
+			},
+			"aomChiTq_apgf_aomChiTqGanqi": {
+				"type": "BLOCKS_RETALIATION",
+				"val": 0,
+				"limiters": [
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "AOM_CHI_GANQI"
+					},
+					"CREATURES_ONLY"
+				]
+			},
+			"aomChiTq_alyh_aomChiTq": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aom-shenzhou:aomChiYaohu",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomChiYaohu"
+			},
+			"aomChiTq_aklj_aomChiTq": {
+				"type": "AOM_CHI_TQ_KLJ",
+				"val": 1,
+				"hidden": true
+			},
+			"aomChiTq_adhz_aomChiTq": {
+				"type": "AOM_CHI_TQ_DHZ",
+				"val": 1,
+				"hidden": true
+			}
+		}
+	}
+}

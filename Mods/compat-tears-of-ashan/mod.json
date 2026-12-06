@@ -1,0 +1,21 @@
+{
+	"author": "Yu & Claude",
+	"name": "Shenzhou: Tears of Ashan compatibility",
+	"description": "The Pixiu line's Ward Off Evil also works against Tears of Ashan's demons.",
+	"language": "english",
+	"version": "0.0.1",
+	"modType": "Compatibility",
+	"depends": [
+		"tears-of-ashan"
+	],
+	"creatures": [
+		"config/creatures.json"
+	],
+	"chinese": {
+		"name": "神州·亚山之泪联动",
+		"description": "貔貅三形态的辟邪对亚山之泪的恶魔同样有效。"
+	},
+	"compatibility": {
+		"min": "1.8.0"
+	}
+}

@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/rl/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomRlHourglass_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomRlHourglass_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomRlHourglass_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomRlHourglass_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomRlHourglass_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomRlHourglass_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomRlHourglass_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomRlHourglass_7.png"
+		}
+	]
+}

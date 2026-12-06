@@ -1,0 +1,201 @@
+{
+	"basepath": "aom/chi/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "extraTownHall_00.png"
+		},
+		{
+			"frame": 1,
+			"file": "extraTownHall_01.png"
+		},
+		{
+			"frame": 2,
+			"file": "extraTownHall_02.png"
+		},
+		{
+			"frame": 3,
+			"file": "extraTownHall_03.png"
+		},
+		{
+			"frame": 4,
+			"file": "extraTownHall_04.png"
+		},
+		{
+			"frame": 5,
+			"file": "extraTownHall_05.png"
+		},
+		{
+			"frame": 6,
+			"file": "extraTownHall_06.png"
+		},
+		{
+			"frame": 7,
+			"file": "extraTownHall_07.png"
+		},
+		{
+			"frame": 8,
+			"file": "extraTownHall_08.png"
+		},
+		{
+			"frame": 9,
+			"file": "extraTownHall_09.png"
+		},
+		{
+			"frame": 10,
+			"file": "extraTownHall_10.png"
+		},
+		{
+			"frame": 11,
+			"file": "extraTownHall_11.png"
+		},
+		{
+			"frame": 12,
+			"file": "extraTownHall_12.png"
+		},
+		{
+			"frame": 13,
+			"file": "extraTownHall_13.png"
+		},
+		{
+			"frame": 14,
+			"file": "extraTownHall_14.png"
+		},
+		{
+			"frame": 15,
+			"file": "extraTownHall_15.png"
+		},
+		{
+			"frame": 16,
+			"file": "extraTownHall_16.png"
+		},
+		{
+			"frame": 17,
+			"file": "extraTownHall_17.png"
+		},
+		{
+			"frame": 18,
+			"file": "extraTownHall_18.png"
+		},
+		{
+			"frame": 19,
+			"file": "extraTownHall_19.png"
+		},
+		{
+			"frame": 20,
+			"file": "extraTownHall_20.png"
+		},
+		{
+			"frame": 21,
+			"file": "extraTownHall_21.png"
+		},
+		{
+			"frame": 22,
+			"file": "extraTownHall_22.png"
+		},
+		{
+			"frame": 23,
+			"file": "extraTownHall_23.png"
+		},
+		{
+			"frame": 24,
+			"file": "extraTownHall_24.png"
+		},
+		{
+			"frame": 25,
+			"file": "extraTownHall_25.png"
+		},
+		{
+			"frame": 26,
+			"file": "extraTownHall_26.png"
+		},
+		{
+			"frame": 27,
+			"file": "extraTownHall_27.png"
+		},
+		{
+			"frame": 28,
+			"file": "extraTownHall_28.png"
+		},
+		{
+			"frame": 29,
+			"file": "extraTownHall_29.png"
+		},
+		{
+			"frame": 30,
+			"file": "extraTownHall_30.png"
+		},
+		{
+			"frame": 31,
+			"file": "extraTownHall_31.png"
+		},
+		{
+			"frame": 32,
+			"file": "extraTownHall_32.png"
+		},
+		{
+			"frame": 33,
+			"file": "extraTownHall_33.png"
+		},
+		{
+			"frame": 34,
+			"file": "extraTownHall_34.png"
+		},
+		{
+			"frame": 35,
+			"file": "extraTownHall_35.png"
+		},
+		{
+			"frame": 36,
+			"file": "extraTownHall_36.png"
+		},
+		{
+			"frame": 37,
+			"file": "extraTownHall_37.png"
+		},
+		{
+			"frame": 38,
+			"file": "extraTownHall_38.png"
+		},
+		{
+			"frame": 39,
+			"file": "extraTownHall_39.png"
+		},
+		{
+			"frame": 40,
+			"file": "extraTownHall_40.png"
+		},
+		{
+			"frame": 41,
+			"file": "extraTownHall_41.png"
+		},
+		{
+			"frame": 42,
+			"file": "extraTownHall_42.png"
+		},
+		{
+			"frame": 43,
+			"file": "extraTownHall_43.png"
+		},
+		{
+			"frame": 44,
+			"file": "extraTownHall_44.png"
+		},
+		{
+			"frame": 45,
+			"file": "extraTownHall_45.png"
+		},
+		{
+			"frame": 46,
+			"file": "extraTownHall_46.png"
+		},
+		{
+			"frame": 47,
+			"file": "extraTownHall_47.png"
+		},
+		{
+			"frame": 48,
+			"file": "extraTownHall_48.png"
+		}
+	]
+}

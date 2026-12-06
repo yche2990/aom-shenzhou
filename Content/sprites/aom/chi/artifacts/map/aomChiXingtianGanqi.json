@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/chi/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomChiXingtianGanqi_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomChiXingtianGanqi_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomChiXingtianGanqi_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomChiXingtianGanqi_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomChiXingtianGanqi_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomChiXingtianGanqi_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomChiXingtianGanqi_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomChiXingtianGanqi_7.png"
+		}
+	]
+}

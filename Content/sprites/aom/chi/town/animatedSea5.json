@@ -1,0 +1,197 @@
+{
+	"basepath": "aom/chi/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "animatedSea5_00.png"
+		},
+		{
+			"frame": 1,
+			"file": "animatedSea5_01.png"
+		},
+		{
+			"frame": 2,
+			"file": "animatedSea5_02.png"
+		},
+		{
+			"frame": 3,
+			"file": "animatedSea5_03.png"
+		},
+		{
+			"frame": 4,
+			"file": "animatedSea5_04.png"
+		},
+		{
+			"frame": 5,
+			"file": "animatedSea5_05.png"
+		},
+		{
+			"frame": 6,
+			"file": "animatedSea5_06.png"
+		},
+		{
+			"frame": 7,
+			"file": "animatedSea5_07.png"
+		},
+		{
+			"frame": 8,
+			"file": "animatedSea5_08.png"
+		},
+		{
+			"frame": 9,
+			"file": "animatedSea5_09.png"
+		},
+		{
+			"frame": 10,
+			"file": "animatedSea5_10.png"
+		},
+		{
+			"frame": 11,
+			"file": "animatedSea5_11.png"
+		},
+		{
+			"frame": 12,
+			"file": "animatedSea5_12.png"
+		},
+		{
+			"frame": 13,
+			"file": "animatedSea5_13.png"
+		},
+		{
+			"frame": 14,
+			"file": "animatedSea5_14.png"
+		},
+		{
+			"frame": 15,
+			"file": "animatedSea5_15.png"
+		},
+		{
+			"frame": 16,
+			"file": "animatedSea5_16.png"
+		},
+		{
+			"frame": 17,
+			"file": "animatedSea5_17.png"
+		},
+		{
+			"frame": 18,
+			"file": "animatedSea5_18.png"
+		},
+		{
+			"frame": 19,
+			"file": "animatedSea5_19.png"
+		},
+		{
+			"frame": 20,
+			"file": "animatedSea5_20.png"
+		},
+		{
+			"frame": 21,
+			"file": "animatedSea5_21.png"
+		},
+		{
+			"frame": 22,
+			"file": "animatedSea5_22.png"
+		},
+		{
+			"frame": 23,
+			"file": "animatedSea5_23.png"
+		},
+		{
+			"frame": 24,
+			"file": "animatedSea5_24.png"
+		},
+		{
+			"frame": 25,
+			"file": "animatedSea5_25.png"
+		},
+		{
+			"frame": 26,
+			"file": "animatedSea5_26.png"
+		},
+		{
+			"frame": 27,
+			"file": "animatedSea5_27.png"
+		},
+		{
+			"frame": 28,
+			"file": "animatedSea5_28.png"
+		},
+		{
+			"frame": 29,
+			"file": "animatedSea5_29.png"
+		},
+		{
+			"frame": 30,
+			"file": "animatedSea5_30.png"
+		},
+		{
+			"frame": 31,
+			"file": "animatedSea5_31.png"
+		},
+		{
+			"frame": 32,
+			"file": "animatedSea5_32.png"
+		},
+		{
+			"frame": 33,
+			"file": "animatedSea5_33.png"
+		},
+		{
+			"frame": 34,
+			"file": "animatedSea5_34.png"
+		},
+		{
+			"frame": 35,
+			"file": "animatedSea5_35.png"
+		},
+		{
+			"frame": 36,
+			"file": "animatedSea5_36.png"
+		},
+		{
+			"frame": 37,
+			"file": "animatedSea5_37.png"
+		},
+		{
+			"frame": 38,
+			"file": "animatedSea5_38.png"
+		},
+		{
+			"frame": 39,
+			"file": "animatedSea5_39.png"
+		},
+		{
+			"frame": 40,
+			"file": "animatedSea5_40.png"
+		},
+		{
+			"frame": 41,
+			"file": "animatedSea5_41.png"
+		},
+		{
+			"frame": 42,
+			"file": "animatedSea5_42.png"
+		},
+		{
+			"frame": 43,
+			"file": "animatedSea5_43.png"
+		},
+		{
+			"frame": 44,
+			"file": "animatedSea5_44.png"
+		},
+		{
+			"frame": 45,
+			"file": "animatedSea5_45.png"
+		},
+		{
+			"frame": 46,
+			"file": "animatedSea5_46.png"
+		},
+		{
+			"frame": 47,
+			"file": "animatedSea5_47.png"
+		}
+	]
+}

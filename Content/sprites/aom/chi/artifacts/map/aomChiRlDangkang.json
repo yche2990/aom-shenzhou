@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/chi/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomChiRlDangkang_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomChiRlDangkang_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomChiRlDangkang_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomChiRlDangkang_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomChiRlDangkang_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomChiRlDangkang_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomChiRlDangkang_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomChiRlDangkang_7.png"
+		}
+	]
+}

@@ -1,0 +1,12 @@
+{
+	"name" : "AoM Shenzhou: English images",
+	"description" : "English versions of the Shenzhou pictures that carry Chinese text (the trigram altar beside the hero in battle). Active only when the game language is English.",
+	"chinese" : {
+		"name" : "神州：英文图片",
+		"description" : "神州带中文字的图片的英文版（战斗中英雄身旁的卦台）。只在游戏语言为英文时生效。"
+	},
+	"author" : "yche2990 & Claude",
+	"version" : "1.0.0",
+	"language" : "english",
+	"modType" : "Translation"
+}

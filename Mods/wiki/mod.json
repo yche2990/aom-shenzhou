@@ -1,0 +1,21 @@
+{
+	"language": "english",
+	"name": "Shenzhou Wiki Page",
+	"description": "Adds a page to the glossary of the in-game wiki explaining the Shenzhou Ages, the Way of the Three Sovereigns (yin-yang trigrams, the 28 mansions, healing herbs), Heaven-Human Resonance, god powers, Descent at the Academy and the myth plots, the Central Pillar of Heaven and the banks and sites of the wilds.",
+	"chinese": {
+		"name": "神州百科",
+		"description": "在游戏百科的词汇表里加入一页，讲解神州的时代、三皇之道（阴阳八卦、二十八宿、百草救死）、天人感应、神力法术、太学降神和神话情节、中央天柱和野外的宝屋与设施。",
+		"translations": [
+			"config/translations/chinese.json"
+		]
+	},
+	"translations": [
+		"config/translations/english.json"
+	],
+	"author": "yche2990",
+	"version": "1.0.0",
+	"modType": "Other",
+	"compatibility": {
+		"min": "1.8.0"
+	}
+}

@@ -1,0 +1,32 @@
+{
+	"aomRlRelic": {
+		"implements": "battleEvent",
+		"script": "combat/aomRlRelic",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mode": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Relic}\nBattle effects of the\nAge of Mythology relics"
+	},
+	"aomRlOnce": {
+		"implements": "spellEffect",
+		"script": "spells/aomRlOnce",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"core:catapult": {
+		"patches": {
+			"append": "spells/aomRlSiege"
+		}
+	}
+}

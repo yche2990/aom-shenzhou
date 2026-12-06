@@ -1,0 +1,525 @@
+{
+	"aomRlGpProsper": {
+		"type": "adventure",
+		"name": "Shrine Prosperity",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 2,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"indifferent": true,
+			"special": true
+		},
+		"sounds": {
+			"cast": "aom/egy/sp_aomEgyProsper.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/egy/spells/aomEgyProsper_book",
+			"iconScroll": "aom/egy/spells/aomEgyProsper_scroll",
+			"iconScenarioBonus": "aom/egy/spells/aomEgyProsper_bonus",
+			"iconEffect": "aom/egy/spells/aomEgyProsper_effect",
+			"iconImmune": "aom/egy/spells/aomEgyProsper_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"adventureEffect": {
+					"type": "generic",
+					"castsPerDay": 1,
+					"bonuses": {
+						"prosper": {
+							"type": "GENERATE_RESOURCE",
+							"subtype": "gold",
+							"val": 350,
+							"duration": "ONE_WEEK",
+							"valueType": "BASE_NUMBER"
+						},
+						"mark": {
+							"type": "AOM_EGY_PROSPER",
+							"val": 1,
+							"duration": "ONE_WEEK",
+							"propagator": "PLAYER",
+							"hidden": true,
+							"stacking": "aomEgyProsper"
+						}
+					}
+				}
+			},
+			"none": {
+				"adventureEffect": {
+					"type": "generic",
+					"castsPerDay": 1,
+					"bonuses": {
+						"prosper": {
+							"type": "GENERATE_RESOURCE",
+							"subtype": "gold",
+							"val": 350,
+							"duration": "ONE_WEEK",
+							"valueType": "BASE_NUMBER"
+						},
+						"mark": {
+							"type": "AOM_EGY_PROSPER",
+							"val": 1,
+							"duration": "ONE_WEEK",
+							"propagator": "PLAYER",
+							"hidden": true,
+							"stacking": "aomEgyProsper"
+						}
+					}
+				},
+				"description": "{Shrine Prosperity}\n\nIsis makes trade and gold mines thrive: +350 gold every remaining day of this week. Only one hero's cast per kingdom counts each week (a higher-level cast can add one more).\n{#C5FFA5|Relic Power}: once per day, no spellbook, no mana.",
+				"cost": 0,
+				"power": 0
+			},
+			"basic": {
+				"adventureEffect": {
+					"type": "generic",
+					"castsPerDay": 1,
+					"bonuses": {
+						"prosper": {
+							"type": "GENERATE_RESOURCE",
+							"subtype": "gold",
+							"val": 350,
+							"duration": "ONE_WEEK",
+							"valueType": "BASE_NUMBER"
+						},
+						"mark": {
+							"type": "AOM_EGY_PROSPER",
+							"val": 1,
+							"duration": "ONE_WEEK",
+							"propagator": "PLAYER",
+							"hidden": true,
+							"stacking": "aomEgyProsper"
+						}
+					}
+				},
+				"description": "{Basic Shrine Prosperity}\n\nIsis makes trade and gold mines thrive: +350 gold every remaining day of this week. Only one hero's cast per kingdom counts each week (a higher-level cast can add one more).\n{#C5FFA5|Relic Power}: once per day, no spellbook, no mana.",
+				"cost": 0,
+				"power": 0
+			},
+			"advanced": {
+				"adventureEffect": {
+					"type": "generic",
+					"castsPerDay": 1,
+					"bonuses": {
+						"prosper": {
+							"type": "GENERATE_RESOURCE",
+							"subtype": "gold",
+							"val": 500,
+							"duration": "ONE_WEEK",
+							"valueType": "BASE_NUMBER"
+						},
+						"mark": {
+							"type": "AOM_EGY_PROSPER",
+							"val": 1,
+							"duration": "ONE_WEEK",
+							"propagator": "PLAYER",
+							"hidden": true,
+							"stacking": "aomEgyProsper"
+						}
+					}
+				},
+				"description": "{Advanced Shrine Prosperity}\n\nIsis makes trade and gold mines thrive: +500 gold every remaining day of this week. Only one hero's cast per kingdom counts each week (a higher-level cast can add one more).\n{#C5FFA5|Relic Power}: once per day, no spellbook, no mana.",
+				"cost": 0,
+				"power": 0
+			},
+			"expert": {
+				"adventureEffect": {
+					"type": "generic",
+					"castsPerDay": 1,
+					"bonuses": {
+						"prosper": {
+							"type": "GENERATE_RESOURCE",
+							"subtype": "gold",
+							"val": 650,
+							"duration": "ONE_WEEK",
+							"valueType": "BASE_NUMBER"
+						},
+						"mark": {
+							"type": "AOM_EGY_PROSPER",
+							"val": 1,
+							"duration": "ONE_WEEK",
+							"propagator": "PLAYER",
+							"hidden": true,
+							"stacking": "aomEgyProsper"
+						}
+					}
+				},
+				"description": "{Expert Shrine Prosperity}\n\nIsis makes trade and gold mines thrive: +650 gold every remaining day of this week. Only one hero's cast per kingdom counts each week (a higher-level cast can add one more).\n{#C5FFA5|Relic Power}: once per day, no spellbook, no mana.",
+				"cost": 0,
+				"power": 0
+			}
+		}
+	},
+	"aomRlGpBronze": {
+		"type": "combat",
+		"name": "Shrine Bronze",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 3,
+		"power": 0,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true,
+			"special": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/gre/fx/spBronze"
+			]
+		},
+		"sounds": {
+			"cast": "aom/gre/sp_aomGreBronze.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/gre/spells/aomGreBronze_book",
+			"iconScroll": "aom/gre/spells/aomGreBronze_scroll",
+			"iconScenarioBonus": "aom/gre/spells/aomGreBronze_bonus",
+			"iconEffect": "aom/gre/spells/aomGreBronze_effect",
+			"iconImmune": "aom/gre/spells/aomGreBronze_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0-2",
+				"battleEffects": {
+					"bronze": {
+						"type": "aom-greek:aomGreTimed",
+						"bonus": {
+							"bronze": {
+								"type": "GENERAL_DAMAGE_REDUCTION",
+								"val": 35,
+								"duration": "N_TURNS",
+								"subtype": "damageTypeAll",
+								"turns": 3
+							}
+						},
+						"gods": [
+							1,
+							2
+						],
+						"side": "own",
+						"noScale": true
+					},
+					"once": {
+						"type": "aomRlOnce",
+						"marker": "AOM_RL_GP_BRONZE",
+						"pantheon": "greek"
+					}
+				}
+			},
+			"none": {
+				"description": "{Shrine Bronze}\n\nAllies within 2 hexes are clad in bronze: damage taken -35% for 3 rounds.\n{God Affinity}: cast by a hero whose patron is Zeus or Poseidon: one more round.\n{#C5FFA5|Relic Power}: once per battle, no spellbook, no mana.",
+				"cost": 0,
+				"power": 0
+			},
+			"basic": {
+				"description": "{Basic Shrine Bronze}\n\nAllies within 2 hexes are clad in bronze: damage taken -35% for 3 rounds.\n{God Affinity}: cast by a hero whose patron is Zeus or Poseidon: one more round.\n{#C5FFA5|Relic Power}: once per battle, no spellbook, no mana.",
+				"cost": 0,
+				"power": 0
+			},
+			"advanced": {
+				"description": "{Advanced Shrine Bronze}\n\nAllies within 2 hexes are clad in bronze: damage taken -35% for 3 rounds.\n{God Affinity}: cast by a hero whose patron is Zeus or Poseidon: one more round.\n{#C5FFA5|Relic Power}: once per battle, no spellbook, no mana.",
+				"cost": 0,
+				"power": 0
+			},
+			"expert": {
+				"battleEffects": {
+					"bronze": {
+						"type": "aom-greek:aomGreTimed",
+						"bonus": {
+							"bronze": {
+								"type": "GENERAL_DAMAGE_REDUCTION",
+								"val": 35,
+								"duration": "N_TURNS",
+								"subtype": "damageTypeAll",
+								"turns": 4
+							}
+						},
+						"gods": [
+							1,
+							2
+						],
+						"side": "own",
+						"noScale": true
+					}
+				},
+				"description": "{Expert Shrine Bronze}\n\nAllies within 2 hexes are clad in bronze: damage taken -35% for 4 rounds.\n{God Affinity}: cast by a hero whose patron is Zeus or Poseidon: one more round.\n{#C5FFA5|Relic Power}: once per battle, no spellbook, no mana.",
+				"cost": 0,
+				"power": 0
+			}
+		}
+	},
+	"aomRlGpQuake": {
+		"type": "combat",
+		"name": "Shrine Quake",
+		"targetType": "LOCATION",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 5,
+		"power": 40,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"indifferent": true,
+			"special": true
+		},
+		"targetCondition": {},
+		"animation": {
+			"affect": [
+				"aom/gre/fx/spQuake"
+			]
+		},
+		"sounds": {
+			"cast": "aom/gre/sp_aomGreQuake.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/gre/spells/aomGreQuake_book",
+			"iconScroll": "aom/gre/spells/aomGreQuake_scroll",
+			"iconScenarioBonus": "aom/gre/spells/aomGreQuake_bonus",
+			"iconEffect": "aom/gre/spells/aomGreQuake_effect",
+			"iconImmune": "aom/gre/spells/aomGreQuake_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"quake": {
+						"type": "aom-greek:aomGreDamage",
+						"falloff": [
+							1,
+							0.5,
+							0.2
+						],
+						"ally": 0.05,
+						"walls": 1
+					},
+					"once": {
+						"type": "aomRlOnce",
+						"marker": "AOM_RL_GP_QUAKE",
+						"pantheon": "greek"
+					}
+				}
+			},
+			"none": {
+				"description": "{Shrine Quake}\n\nAn earthquake at the chosen hex: the center takes (Power x40 + 150) damage, half within 1 hex, a fifth within 2 hexes; allies take only 5%. In a siege each wall section within 2 hexes takes 1 siege damage.\n{God Affinity}: cast by a hero whose patron is Poseidon or Hades: damage +25%.\n{#C5FFA5|Relic Power}: once per battle, no spellbook, no mana.",
+				"cost": 0,
+				"power": 150
+			},
+			"basic": {
+				"description": "{Basic Shrine Quake}\n\nAn earthquake at the chosen hex: the center takes (Power x40 + 150) damage, half within 1 hex, a fifth within 2 hexes; allies take only 5%. In a siege each wall section within 2 hexes takes 1 siege damage.\n{God Affinity}: cast by a hero whose patron is Poseidon or Hades: damage +25%.\n{#C5FFA5|Relic Power}: once per battle, no spellbook, no mana.",
+				"cost": 0,
+				"power": 150
+			},
+			"advanced": {
+				"battleEffects": {
+					"quake": {
+						"type": "aom-greek:aomGreDamage",
+						"falloff": [
+							1,
+							0.5,
+							0.2
+						],
+						"ally": 0.05,
+						"walls": 2
+					}
+				},
+				"description": "{Advanced Shrine Quake}\n\nAn earthquake at the chosen hex: the center takes (Power x40 + 225) damage, half within 1 hex, a fifth within 2 hexes; allies take only 5%. In a siege each wall section within 2 hexes takes 2 siege damage.\n{God Affinity}: cast by a hero whose patron is Poseidon or Hades: damage +25%.\n{#C5FFA5|Relic Power}: once per battle, no spellbook, no mana.",
+				"cost": 0,
+				"power": 225
+			},
+			"expert": {
+				"battleEffects": {
+					"quake": {
+						"type": "aom-greek:aomGreDamage",
+						"falloff": [
+							1,
+							0.5,
+							0.2
+						],
+						"ally": 0.05,
+						"walls": 2
+					}
+				},
+				"description": "{Expert Shrine Quake}\n\nAn earthquake at the chosen hex: the center takes (Power x40 + 300) damage, half within 1 hex, a fifth within 2 hexes; allies take only 5%. In a siege each wall section within 2 hexes takes 2 siege damage.\n{God Affinity}: cast by a hero whose patron is Poseidon or Hades: damage +25%.\n{#C5FFA5|Relic Power}: once per battle, no spellbook, no mana.",
+				"cost": 0,
+				"power": 300
+			}
+		}
+	},
+	"aomRlGpAncestors": {
+		"type": "combat",
+		"name": "Shrine Ancestors",
+		"targetType": "NO_TARGET",
+		"school": {
+			"air": false,
+			"earth": true,
+			"fire": false,
+			"water": false
+		},
+		"level": 4,
+		"power": 2,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"positive": true,
+			"special": true
+		},
+		"targetCondition": {},
+		"animation": {},
+		"sounds": {
+			"cast": "aom/egy/sp_aomEgyAncestors.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/egy/spells/aomEgyAncestors_book",
+			"iconScroll": "aom/egy/spells/aomEgyAncestors_scroll",
+			"iconScenarioBonus": "aom/egy/spells/aomEgyAncestors_bonus",
+			"iconEffect": "aom/egy/spells/aomEgyAncestors_effect",
+			"iconImmune": "aom/egy/spells/aomEgyAncestors_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "X",
+				"battleEffects": {
+					"minions": {
+						"type": "aom-egyptian:aomEgySummon",
+						"id": "aom-egyptian:aomEgyMinion",
+						"permanent": false,
+						"exclusive": false,
+						"summonByHealth": false,
+						"animation": "aom/egy/fx/spAncestors.json"
+					},
+					"once": {
+						"type": "aomRlOnce",
+						"marker": "AOM_RL_GP_ANCESTORS",
+						"pantheon": "egypt"
+					}
+				}
+			},
+			"none": {
+				"description": "{Shrine Ancestors}\n\nNephthys wakes the soldiers of the ancestors: summons (Power x2 + 4) servants to fight for you; they vanish after the battle.\n{God Affinity}: cast by a hero whose patron is Isis or Set: summons +25%.\n{#C5FFA5|Relic Power}: once per battle, no spellbook, no mana.",
+				"cost": 0,
+				"power": 4
+			},
+			"basic": {
+				"description": "{Basic Shrine Ancestors}\n\nNephthys wakes the soldiers of the ancestors: summons (Power x2 + 4) servants to fight for you; they vanish after the battle.\n{God Affinity}: cast by a hero whose patron is Isis or Set: summons +25%.\n{#C5FFA5|Relic Power}: once per battle, no spellbook, no mana.",
+				"cost": 0,
+				"power": 4
+			},
+			"advanced": {
+				"description": "{Advanced Shrine Ancestors}\n\nNephthys wakes the soldiers of the ancestors: summons (Power x2 + 7) servants to fight for you; they vanish after the battle.\n{God Affinity}: cast by a hero whose patron is Isis or Set: summons +25%.\n{#C5FFA5|Relic Power}: once per battle, no spellbook, no mana.",
+				"cost": 0,
+				"power": 7
+			},
+			"expert": {
+				"description": "{Expert Shrine Ancestors}\n\nNephthys wakes the soldiers of the ancestors: summons (Power x2 + 10) servants to fight for you; they vanish after the battle.\n{God Affinity}: cast by a hero whose patron is Isis or Set: summons +25%.\n{#C5FFA5|Relic Power}: once per battle, no spellbook, no mana.",
+				"cost": 0,
+				"power": 10
+			}
+		}
+	},
+	"aomRlGpTornado": {
+		"type": "combat",
+		"name": "Shrine Tornado",
+		"targetType": "LOCATION",
+		"school": {
+			"air": true,
+			"earth": false,
+			"fire": false,
+			"water": false
+		},
+		"level": 5,
+		"power": 20,
+		"defaultGainChance": 0,
+		"gainChance": {},
+		"flags": {
+			"damage": true,
+			"indifferent": true,
+			"special": true
+		},
+		"targetCondition": {
+			"noneOf": {
+				"bonus.SIEGE_WEAPON": "absolute"
+			}
+		},
+		"animation": {
+			"affect": [
+				"aom/egy/fx/spTornado"
+			]
+		},
+		"sounds": {
+			"cast": "aom/egy/sp_aomEgyTornado.wav"
+		},
+		"graphics": {
+			"iconBook": "aom/egy/spells/aomEgyTornado_book",
+			"iconScroll": "aom/egy/spells/aomEgyTornado_scroll",
+			"iconScenarioBonus": "aom/egy/spells/aomEgyTornado_bonus",
+			"iconEffect": "aom/egy/spells/aomEgyTornado_effect",
+			"iconImmune": "aom/egy/spells/aomEgyTornado_effect"
+		},
+		"levels": {
+			"base": {
+				"range": "0",
+				"battleEffects": {
+					"tornado": {
+						"type": "aom-egyptian:aomEgyDamage",
+						"falloff": [
+							1,
+							1,
+							1
+						],
+						"ally": 0.25,
+						"stun": 2
+					},
+					"once": {
+						"type": "aomRlOnce",
+						"marker": "AOM_RL_GP_TORNADO",
+						"pantheon": "egypt"
+					}
+				}
+			},
+			"none": {
+				"description": "{Shrine Tornado}\n\nHorus raises a tornado: units within 2 hexes of the chosen hex take (Power x20 + 60) damage, allies only a quarter; enemies caught in it can't retaliate this round and get Speed -2.\n{God Affinity}: cast by a hero whose patron is Ra or Set: damage +25%.\n{#C5FFA5|Relic Power}: once per battle, no spellbook, no mana.",
+				"cost": 0,
+				"power": 60
+			},
+			"basic": {
+				"description": "{Basic Shrine Tornado}\n\nHorus raises a tornado: units within 2 hexes of the chosen hex take (Power x20 + 60) damage, allies only a quarter; enemies caught in it can't retaliate this round and get Speed -2.\n{God Affinity}: cast by a hero whose patron is Ra or Set: damage +25%.\n{#C5FFA5|Relic Power}: once per battle, no spellbook, no mana.",
+				"cost": 0,
+				"power": 60
+			},
+			"advanced": {
+				"description": "{Advanced Shrine Tornado}\n\nHorus raises a tornado: units within 2 hexes of the chosen hex take (Power x20 + 90) damage, allies only a quarter; enemies caught in it can't retaliate this round and get Speed -2.\n{God Affinity}: cast by a hero whose patron is Ra or Set: damage +25%.\n{#C5FFA5|Relic Power}: once per battle, no spellbook, no mana.",
+				"cost": 0,
+				"power": 90
+			},
+			"expert": {
+				"description": "{Expert Shrine Tornado}\n\nHorus raises a tornado: units within 2 hexes of the chosen hex take (Power x20 + 120) damage, allies only a quarter; enemies caught in it can't retaliate this round and get Speed -2.\n{God Affinity}: cast by a hero whose patron is Ra or Set: damage +25%.\n{#C5FFA5|Relic Power}: once per battle, no spellbook, no mana.",
+				"cost": 0,
+				"power": 120
+			}
+		}
+	}
+}

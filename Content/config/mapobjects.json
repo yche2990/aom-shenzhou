@@ -1,0 +1,592 @@
+{
+	"aomChiFengshenAltar": {
+		"name": "Altar of Investiture",
+		"handler": "configurable",
+		"base": {
+			"sounds": {
+				"ambient": [
+					"LOOPSANC"
+				],
+				"visit": [
+					"MILITARY"
+				]
+			}
+		},
+		"types": {
+			"aomChiFengshenAltar": {
+				"rmg": {
+					"value": 8000,
+					"rarity": 40,
+					"zoneLimit": 1,
+					"mapLimit": 3
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/chi/map/obj/aomChiFengshenAltar.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"visitMode": "hero",
+				"selectMode": "selectPlayer",
+				"guardsLayout": "default",
+				"description": "A three-tiered stone altar whose list is full of the names of gods. Followers of the Jie sect guard it and let no one up. Each hero can be invested only once.",
+				"onGuardedMessage": "Followers of the Jie sect guard the Altar of Investiture; to be invested you must get past them first. Will you fight?",
+				"onSelectMessage": "A few posts on the List of Gods are still empty. Which ministry will invest you?",
+				"onVisitedMessage": "Your name is already on the List of Gods.",
+				"rewards": [
+					{
+						"message": "You are invested at the altar as a god of the Ministry of Thunder: Attack +2 from now on.",
+						"primary": [
+							{
+								"type": "attack",
+								"amount": 2
+							}
+						],
+						"guards": [
+							{
+								"type": "aomChiZhugeCrossbow",
+								"amount": 30
+							},
+							{
+								"type": "aomChiJavelineer",
+								"amount": 40
+							},
+							{
+								"type": "aomChiTigerCavalry",
+								"amount": 15
+							},
+							{
+								"type": "aomChiTigerCavalry",
+								"amount": 15
+							}
+						]
+					},
+					{
+						"message": "You are invested at the altar as a god of the Ministry of Fire: Spell Power +2 from now on.",
+						"primary": [
+							{
+								"type": "spellpower",
+								"amount": 2
+							}
+						]
+					},
+					{
+						"message": "You are invested at the altar as a god of the Ministry of the Dipper: Morale +1, Luck +1 from now on.",
+						"bonuses": [
+							{
+								"type": "MORALE",
+								"val": 1,
+								"duration": "PERMANENT"
+							},
+							{
+								"type": "LUCK",
+								"val": 1,
+								"duration": "PERMANENT"
+							}
+						]
+					},
+					{
+						"message": "You are invested at the altar as a god of the Ministry of Plague: in battle enemy units lose 5% health each round.",
+						"spells": ["aomChiFsWen"],
+						"bonuses": [
+							{
+								"type": "AOM_CHI_PLAGUE",
+								"val": 5,
+								"duration": "PERMANENT",
+								"hidden": true
+							},
+							{
+								"type": "BATTLE_EVENT_TRIGGER",
+								"subtype": "aomChiPlague",
+								"val": 5,
+								"valueType": "BASE_NUMBER",
+								"duration": "PERMANENT",
+								"hidden": true,
+								"stacking": "aomChiPlague"
+							}
+						]
+					},
+					{
+						"message": "You are invested at the altar as Taiyi: Knowledge +2 from now on.",
+						"primary": [
+							{
+								"type": "knowledge",
+								"amount": 2
+							}
+						],
+						"limiter": {
+							"heroClasses": [
+								"aomChiFuxiClass",
+								"aomChiNuwaClass",
+								"aomChiShennongClass"
+							]
+						}
+					}
+				],
+				"name": "Altar of Investiture"
+			}
+		}
+	},
+	"aomChiFusang": {
+		"name": "Fusang Tree",
+		"handler": "configurable",
+		"base": {
+			"sounds": {
+				"ambient": [
+					"LOOPFIRE"
+				],
+				"visit": [
+					"MORALE"
+				]
+			}
+		},
+		"types": {
+			"aomChiFusang": {
+				"rmg": {
+					"value": 1500,
+					"rarity": 80,
+					"zoneLimit": 1
+				},
+				"templates": {
+					"base": {
+						"allowedTerrains": ["dirt", "grass", "snow", "swamp", "rough", "highlands"],
+						"animation": "aom/chi/map/obj/aomChiFusang.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"visitMode": "hero",
+				"resetParameters": {
+					"weeks": 1,
+					"visitors": true
+				},
+				"description": "The Fusang tree over the Valley of Tang, where the ten suns take turns to rest. Each hero may come once a week. If a hero with Hou Yi comes, Hou Yi's Shooting the Suns shoots one more round in every battle from then on.",
+				"onVisitedMessage": "The sun has already risen; you have been here this week.",
+				"rewards": [
+					{
+						"message": "A sun rises from the Fusang tree, and Hou Yi draws his bow at the old home of the ten suns. Movement +500 today; Hou Yi's Shooting the Suns shoots one more round in every battle from now on (only once; later visits don't add more).",
+						"movePoints": 500,
+						"limiter": {
+							"creatures": [
+								{
+									"type": "aomChiHouyi",
+									"amount": 1
+								}
+							]
+						},
+						"bonuses": [
+							{
+								"type": "AOM_CHI_SHERI_PLUS",
+								"val": 1,
+								"duration": "PERMANENT",
+								"hidden": true,
+								"stacking": "aomChiSheriPlus"
+							}
+						]
+					},
+					{
+						"message": "A sun rises from the Fusang tree, and your troops set out into the morning light. Movement +500 today.",
+						"movePoints": 500
+					}
+				],
+				"name": "Fusang Tree",
+				"selectMode": "selectFirst"
+			}
+		}
+	},
+	"aomChiPeachSpring": {
+		"name": "Peach Blossom Spring",
+		"handler": "configurable",
+		"base": {
+			"sounds": {
+				"ambient": [
+					"LOOPGARD"
+				],
+				"visit": [
+					"GENIE"
+				]
+			}
+		},
+		"types": {
+			"aomChiPeachSpring": {
+				"rmg": {
+					"value": 2000,
+					"rarity": 60,
+					"zoneLimit": 1
+				},
+				"templates": {
+					"base": {
+						"allowedTerrains": ["dirt", "grass", "snow", "swamp", "rough", "highlands"],
+						"animation": "aom/chi/map/obj/aomChiPeachSpring.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"visitMode": "once",
+				"selectMode": "selectRandom",
+				"resetParameters": {
+					"weeks": 1,
+					"visitors": true,
+					"rewards": true
+				},
+				"description": "At the end of the peach grove, people hiding from the world live in a cave. The first to find the place each week takes away their gifts.",
+				"onVisitedMessage": "The villagers say this week's gifts have already gone to someone else.",
+				"rewards": [
+					{
+						"message": "The villagers kill a chicken and set out wine for you, and give you some local produce when you leave.",
+						"resources": {
+							"wood": 5,
+							"ore": 5,
+							"gold": 500
+						}
+					},
+					{
+						"message": "The villagers kill a chicken and set out wine for you, and give you some local produce when you leave.",
+						"resources": {
+							"mercury": 5,
+							"sulfur": 5,
+							"gold": 500
+						}
+					},
+					{
+						"message": "The villagers kill a chicken and set out wine for you, and give you some local produce when you leave.",
+						"resources": {
+							"crystal": 5,
+							"gems": 5,
+							"gold": 500
+						}
+					},
+					{
+						"message": "The villagers kill a chicken and set out wine for you, and give you some local produce when you leave.",
+						"resources": {
+							"wood": 5,
+							"crystal": 5,
+							"gold": 500
+						}
+					},
+					{
+						"message": "The villagers kill a chicken and set out wine for you, and give you some local produce when you leave.",
+						"resources": {
+							"ore": 5,
+							"gems": 5,
+							"gold": 500
+						}
+					},
+					{
+						"message": "The villagers kill a chicken and set out wine for you, and give you some local produce when you leave.",
+						"resources": {
+							"mercury": 5,
+							"wood": 5,
+							"gold": 500
+						}
+					}
+				],
+				"name": "Peach Blossom Spring"
+			}
+		}
+	},
+	"aomChiJingwei": {
+		"name": "Jingwei Fills the Sea",
+		"handler": "configurable",
+		"base": {
+			"sounds": {
+				"ambient": [
+					"LOOPOCEA"
+				],
+				"visit": [
+					"MORALE"
+				]
+			}
+		},
+		"types": {
+			"aomChiJingwei": {
+				"rmg": {
+					"value": 1500,
+					"rarity": 60,
+					"zoneLimit": 1
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/chi/map/obj/aomChiJingwei.json",
+						"visitableFrom": [
+							"+++",
+							"+-+",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"VBA"
+						],
+						"allowedTerrains": [
+							"water"
+						]
+					}
+				},
+				"visitMode": "hero",
+				"resetParameters": {
+					"weeks": 1,
+					"visitors": true
+				},
+				"description": "A small rocky island heaped with twigs and stones. The Flame Emperor's daughter drowned in the Eastern Sea and became the Jingwei bird, carrying twigs and stones from the Western Hills to fill the sea. Each hero may come once a week.",
+				"onVisitedMessage": "Jingwei has already carried off the twigs and stones of this week.",
+				"rewards": [
+					{
+						"message": "Jingwei shares some of her twigs and stones with you and shows your ships a shortcut. Wood +2, ore +2, movement at sea +500 this week.",
+						"resources": {
+							"wood": 2,
+							"ore": 2
+						},
+						"bonuses": [
+							{
+								"type": "MOVEMENT",
+								"val": 500,
+								"duration": "ONE_WEEK",
+								"subtype": "heroMovementSea"
+							}
+						]
+					}
+				],
+				"name": "Jingwei Fills the Sea"
+			}
+		}
+	},
+	"aomChiTianheFerry": {
+		"name": "Milky Way Ferry",
+		"handler": "configurable",
+		"base": {
+			"sounds": {
+				"ambient": [
+					"LOOPOCEA"
+				],
+				"visit": [
+					"MORALE"
+				]
+			}
+		},
+		"types": {
+			"aomChiTianheFerry": {
+				"rmg": {
+					"value": 2500,
+					"rarity": 40,
+					"zoneLimit": 1
+				},
+				"templates": {
+					"base": {
+						"allowedTerrains": ["grass", "swamp", "dirt", "snow", "highlands"],
+						"animation": "aom/chi/map/obj/aomChiTianheFerry.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"visitMode": "player",
+				"resetParameters": {
+					"weeks": 1,
+					"visitors": true
+				},
+				"description": "A small ferry on the bank of the Milky Way, with the magpie bridge in the distance. Each player may come once a week.",
+				"onVisitedMessage": "The ferryman says your people have already been here this week.",
+				"rewards": [
+					{
+						"message": "At the ferry you see the magpie bridge where the Cowherd and the Weaver Girl meet. All your heroes sight +1 this week, crystal +3.",
+						"resources": {
+							"crystal": 3
+						},
+						"playerBonuses": [
+							{
+								"type": "SIGHT_RADIUS",
+								"val": 1,
+								"duration": "ONE_WEEK"
+							}
+						]
+					}
+				],
+				"name": "Milky Way Ferry"
+			}
+		}
+	},
+	"core:monolithTwoWay": {
+		"types": {
+			"aomChiJianmu": {
+				"name": "Jianmu",
+				"rmg": {
+					"value": 3000,
+					"rarity": 40,
+					"zoneLimit": 2
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/chi/map/obj/aomChiJianmu.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"VAV"
+						]
+					}
+				}
+			}
+		}
+	},
+	"aomChiRaftTerrace": {
+		"handler": "shipyard",
+		"name": "Raft Terrace",
+		"base": {
+			"sounds": {
+				"ambient": [
+					"LOOPLUMB"
+				],
+				"visit": [
+					"STORE"
+				]
+			}
+		},
+		"types": {
+			"aomChiRaftTerrace": {
+				"name": "Raft Terrace",
+				"boat": "aomChiRaft",
+				"rmg": {
+					"value": 7000,
+					"rarity": 30,
+					"zoneLimit": 1
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/chi/map/obj/aomChiRaftTerrace.def",
+						"visitableFrom": [
+							"---",
+							"---",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"VBB",
+							"VBA"
+						]
+					}
+				}
+			}
+		}
+	},
+	"core:boat": {
+		"types": {
+			"aomChiRaft": {
+				"name": "Celestial Raft",
+				"special": true,
+				"layer": "aviate",
+				"cost": {
+					"wood": 10,
+					"gold": 4000
+				},
+				"onboardAssaultAllowed": true,
+				"onboardVisitAllowed": false,
+				"bonuses": [
+					{
+						"type": "FREE_SHIP_BOARDING",
+						"subtype": "shipBoardingAviate",
+						"val": 0,
+						"valueType": "BASE_NUMBER"
+					},
+					{
+						"type": "SIGHT_RADIUS",
+						"val": 2
+					},
+					{
+						"type": "STACKS_SPEED",
+						"val": 1,
+						"limiters": [
+							"CREATURES_ONLY",
+							{
+								"type": "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType": "FLYING"
+							}
+						]
+					},
+					{
+						"type": "MORALE",
+						"val": 1,
+						"limiters": [
+							{
+								"type": "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType": "AOM_CHI_ZHINU"
+							}
+						]
+					},
+					{
+						"type": "LUCK",
+						"val": 1,
+						"limiters": [
+							{
+								"type": "HAS_ANOTHER_BONUS_LIMITER",
+								"bonusType": "AOM_CHI_ZHIJI"
+							}
+						]
+					}
+				],
+				"actualAnimation": "aom/chi/boat/aomChiRaft.def",
+				"flagAnimations": [
+					"aom/chi/boat/aomChiRaftFL.def",
+					"aom/chi/boat/aomChiRaftFG.def",
+					"aom/chi/boat/aomChiRaftFR.def",
+					"aom/chi/boat/aomChiRaftFD.def",
+					"aom/chi/boat/aomChiRaftFB.def",
+					"aom/chi/boat/aomChiRaftFP.def",
+					"aom/chi/boat/aomChiRaftFW.def",
+					"aom/chi/boat/aomChiRaftFK.def"
+				],
+				"templates": {
+					"boatRaft": {
+						"animation": "aom/chi/boat/aomChiRaftMap",
+						"mask": [
+							"VVV",
+							"VAV"
+						],
+						"allowedTerrains": [
+							"dirt",
+							"sand",
+							"grass",
+							"snow",
+							"swamp",
+							"rough",
+							"subterra",
+							"lava",
+							"water",
+							"highlands"
+						]
+					}
+				}
+			}
+		}
+	}
+}

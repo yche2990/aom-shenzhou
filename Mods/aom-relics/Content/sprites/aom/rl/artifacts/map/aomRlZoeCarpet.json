@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/rl/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomRlZoeCarpet_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomRlZoeCarpet_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomRlZoeCarpet_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomRlZoeCarpet_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomRlZoeCarpet_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomRlZoeCarpet_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomRlZoeCarpet_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomRlZoeCarpet_7.png"
+		}
+	]
+}

@@ -1,0 +1,29 @@
+{
+	"author": "Yu & Claude",
+	"name": "Shenzhou: Ten Ancient Artifacts combos",
+	"description": "The Ten Ancient Artifacts work with the Shenzhou god ultimates, yin-yang and the trigrams, the 28 mansions, the nine myths and the banks of the Four Fiends.",
+	"version": "0.0.1",
+	"modType": "Compatibility",
+	"depends": [
+		"lmods.xartifacts"
+	],
+	"artifacts": [
+		"config/artifacts.json",
+		"config/artifacts_copies.json",
+		"config/artifacts_pangu.json"
+	],
+	"objects": [
+		"config/banks.json"
+	],
+	"language": "english",
+	"chinese": {
+		"name": "神州·上古十大神器联动",
+		"description": "上古十大神器和神州的大招、阴阳八卦、二十八宿、九幕、四凶宝屋联动。",
+		"translations": [
+			"config/translations/chinese.json"
+		]
+	},
+	"compatibility": {
+		"min": "1.8.0"
+	}
+}

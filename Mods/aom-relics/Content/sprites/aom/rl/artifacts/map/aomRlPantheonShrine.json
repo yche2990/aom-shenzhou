@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/rl/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomRlPantheonShrine_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomRlPantheonShrine_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomRlPantheonShrine_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomRlPantheonShrine_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomRlPantheonShrine_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomRlPantheonShrine_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomRlPantheonShrine_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomRlPantheonShrine_7.png"
+		}
+	]
+}

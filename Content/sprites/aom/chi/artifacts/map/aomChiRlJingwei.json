@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/chi/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomChiRlJingwei_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomChiRlJingwei_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomChiRlJingwei_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomChiRlJingwei_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomChiRlJingwei_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomChiRlJingwei_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomChiRlJingwei_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomChiRlJingwei_7.png"
+		}
+	]
+}

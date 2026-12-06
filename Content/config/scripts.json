@@ -1,0 +1,771 @@
+{
+	"aomChiBlood": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiBlood",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"drain": {
+					"type": "number"
+				},
+				"max": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Xuanyuan Blood}\n+${val}% melee damage per\nfallen ally stack beside it"
+	},
+	"aomChiGuard": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiGuard",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mode": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Damage Reduction}\nLess damage when attacked"
+	},
+	"aomChiIgnite": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiIgnite",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"turns": {
+					"type": "number"
+				},
+				"ranged": {
+					"type": "boolean"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Ignite}\nEnemies it hits catch fire"
+	},
+	"aomChiBurn": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiBurn",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Burning}\n${val} fire damage at each\nround start"
+	},
+	"aomChiTrail": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiTrail",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mode": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Path of the Fei}\nAfter moving, adjacent foes\nare poisoned or set on fire"
+	},
+	"aomChiDread": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiTrail",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mode": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Bane Beast}\nMorale -${val}"
+	},
+	"aomChiLeap": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiLeap",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Swoop}\nAttack after moving: ${val}%\nto foes around the target"
+	},
+	"aomChiHeal": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiHeal",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"range": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Auspice}\nHeals nearby allies at\neach round start"
+	},
+	"aomChiRain": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiRain",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Sweet Rain}\nRound start: your army heals\nand fire is put out"
+	},
+	"aomChiDevour": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiDevour",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mode": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Devour}\nDamage turns into health"
+	},
+	"aomChiExtra": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiExtra",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"school": {
+					"type": "string"
+				},
+				"once": {
+					"type": "boolean"
+				},
+				"ranged": {
+					"type": "boolean"
+				},
+				"log": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Extra Damage}\nAfter attacking: +${val}%"
+	},
+	"aomChiStun": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiStun",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"turns": {
+					"type": "number"
+				},
+				"ranged": {
+					"type": "boolean"
+				},
+				"log": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Hold}\nOnce per battle: the target\nloses its next turn"
+	},
+	"aomChiChain": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiChain",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"jumps": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Chain Water}\nShots leap to nearby foes"
+	},
+	"aomChiDecay": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiDecay",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Cracking Clay}\nLoses ${val}% health at\neach round start"
+	},
+	"aomChiDismount": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiDismount",
+		"patches": [],
+		"priority": 50,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Fight On Foot}\nFights on foot when the\nstack dies"
+	},
+	"aomChiLantern": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiLantern",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"fire": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Light}\nAdjacent enemies\nDefense -${val}"
+	},
+	"aomChiPhoenix": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiPhoenix",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Nirvana Fire}\nHeals ${val}% at each\nround start"
+	},
+	"aomChiValor": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiValor",
+		"patches": [],
+		"priority": 40,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Undying Will}\nWhen it falls it stands with\none and rages for a round"
+	},
+	"aomChiAura": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiAura",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Stratagem}\nAdjacent allies\nAttack +${val}"
+	},
+	"aomChiPlot": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiPlot",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mode": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Myth}\nMyths of the hero units"
+	},
+	"aomChiWallGuard": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiWallGuard",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Firewarden}\nFirst ${val} rounds: siege\nshots can't break walls"
+	},
+	"core:catapult": {
+		"patches": {
+			"append": "spells/aomChiWallGuard"
+		}
+	},
+	"aomChiCooldown": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiCooldown",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Cooldown}\nAbility cooling down"
+	},
+	"aomChiFlash": {
+		"implements": "spellEffect",
+		"script": "spells/aomChiFlash",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": true
+		},
+		"description": "{Flash Strike}\nBlinks in, hits all around"
+	},
+	"aomChiThunder": {
+		"implements": "spellEffect",
+		"script": "spells/aomChiThunder",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": true
+		},
+		"description": "{Thunder Wrath}\nTwo lightning bolts"
+	},
+	"aomChiSummon": {
+		"implements": "spellEffect",
+		"script": "spells/aomChiSummon",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": true
+		},
+		"description": "{Summon}\nSummons cast by creatures"
+	},
+	"aomChiFlashRageAction": {
+		"implements": "battleAction",
+		"script": "battleAction/aomChiFlashRage",
+		"patches": [],
+		"schema": {
+			"properties": {},
+			"additionalProperties": false
+		}
+	},
+	"core:meleeAttackAction": {
+		"patches": {
+			"append": "battleAction/aomChiMeleePatch"
+		}
+	},
+	"core:rangedAttackAction": {
+		"patches": {
+			"append": "battleAction/aomChiRangedPatch"
+		}
+	},
+	"aomChiShootThenMoveAction": {
+		"implements": "battleAction",
+		"script": "battleAction/aomChiShootThenMove",
+		"patches": [],
+		"schema": {
+			"properties": {},
+			"additionalProperties": false
+		}
+	},
+	"aomChiSkirmish": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiSkirmish",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Mounted Archery}\nShoot-then-move marker"
+	},
+	"aomChiHeroSpec": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiHeroSpec",
+		"patches": [],
+		"priority": 40,
+		"description": "Specialties of Shenzhou heroes",
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mode": {
+					"type": "string"
+				}
+			}
+		}
+	},
+	"aomChiGpTimed": {
+		"implements": "spellEffect",
+		"script": "spells/aomChiGpTimed",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomChiGpSummon": {
+		"implements": "spellEffect",
+		"script": "spells/aomChiGpSummon",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomChiGpZoneEffect": {
+		"implements": "spellEffect",
+		"script": "spells/aomChiGpZone",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomChiGpFlood": {
+		"implements": "spellEffect",
+		"script": "spells/aomChiGpFlood",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomChiGpZone": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiGpZone",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"kind": {
+					"type": "string"
+				},
+				"x": {
+					"type": "number"
+				},
+				"y": {
+					"type": "number"
+				},
+				"radius": {
+					"type": "number"
+				},
+				"animation": {
+					"type": "string"
+				},
+				"left": {
+					"type": "number"
+				},
+				"ring": {
+					"type": "number"
+				},
+				"def": {
+					"type": "number"
+				},
+				"x2": {
+					"type": "number"
+				},
+				"y2": {
+					"type": "number"
+				},
+				"spell": {
+					"type": "string"
+				},
+				"ground": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{God Power Ground}\nPeach grove, field, forest,\ndrought and fire each round."
+	},
+	"aomChiGpThunder": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiGpThunder",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Thunder Blades}\nAttacks add lightning,\nmay stun."
+	},
+	"aomChiGpVanish": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiGpVanish",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Vanishing Art}\nShows itself on attacking."
+	},
+	"aomChiGpLeave": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiGpLeave",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"left": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Shaping Clay}\nCrumbles after a few rounds."
+	},
+	"aomChiSanhuang": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiSanhuang",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Way of the Three Sovereigns}\nFuxi casts trigrams, Nuwa\nreads stars, Shennong plants"
+	},
+	"aomChiUltimate": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiUltimate",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mode": {
+					"type": "string"
+				},
+				"owner": {
+					"type": "number"
+				},
+				"lv": {
+					"type": "number"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{God Ultimate}\nThe hero's ultimate, cast\nautomatically when due."
+	},
+	"aomChiTerracottaPit": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiTerracottaPit",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Terracotta Pit}\nTerracotta Riders ride out\nto defend the town"
+	},
+	"aomChiPlague": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiPlague",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"core:lifeDrain": {
+		"patches": {
+			"append": "battleEvent/aomChiNoDrainPatch"
+		}
+	},
+	"aomChiYaohu": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiYaohu",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"aomChiRam": {
+		"implements": "spellEffect",
+		"script": "spells/aomChiRam",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"type": {},
+				"canAttackGate": {
+					"type": "boolean"
+				},
+				"canAttackTowers": {
+					"type": "boolean"
+				},
+				"canAttackKeep": {
+					"type": "boolean"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Siege Ram}\nBatters the walls in sieges"
+	},
+	"aomChiRamAI": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiRamAI",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		},
+		"description": ""
+	},
+	"aomChiPierce": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiPierce",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		},
+		"description": "{Pierce}\nHalf damage to the enemy\nright behind the target"
+	},
+	"aomChiCaravan": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiCaravan",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		},
+		"description": "{Arrow Supply}\nUnlimited arrows; most hurt\nshooter heals ${val}%/round"
+	},
+	"aomChiRenzhe": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiRenzhe",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Benevolence}\nHeals the most hurt ally\n${val} x hero level, half near"
+	},
+	"aomChiRelic": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiRelic",
+		"patches": [],
+		"priority": 0,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mode": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": ""
+	},
+	"aomChiTianzhu": {
+		"implements": "spellEffect",
+		"script": "spells/aomChiTianzhu",
+		"patches": [],
+		"schema": {
+			"type": "object",
+			"additionalProperties": true
+		}
+	},
+	"aomChiLegend": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiLegend",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mode": {
+					"type": "string"
+				},
+				"into": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Myth}\nMyths of the descended\ncampaign heroes"
+	},
+	"aomChiPangu": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiPangu",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {},
+			"additionalProperties": false
+		},
+		"description": "{Pangu Splits the Sky}\nPangu Banner: after 9 rounds\nthe enemy returns to chaos"
+	},
+	"aomChiTrueBeast": {
+		"implements": "battleEvent",
+		"script": "combat/aomChiTrueBeast",
+		"patches": [],
+		"priority": 100,
+		"schema": {
+			"type": "object",
+			"properties": {
+				"mode": {
+					"type": "string"
+				}
+			},
+			"additionalProperties": false
+		},
+		"description": "{Wrath of the True Beasts}\nOnce-per-battle field attack\nof the True Symbols, Fiends"
+	}
+}

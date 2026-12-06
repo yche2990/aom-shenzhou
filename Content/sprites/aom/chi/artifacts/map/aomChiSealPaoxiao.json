@@ -1,0 +1,37 @@
+{
+	"basepath": "aom/chi/artifacts/map/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "aomChiSealPaoxiao_0.png"
+		},
+		{
+			"frame": 1,
+			"file": "aomChiSealPaoxiao_1.png"
+		},
+		{
+			"frame": 2,
+			"file": "aomChiSealPaoxiao_2.png"
+		},
+		{
+			"frame": 3,
+			"file": "aomChiSealPaoxiao_3.png"
+		},
+		{
+			"frame": 4,
+			"file": "aomChiSealPaoxiao_4.png"
+		},
+		{
+			"frame": 5,
+			"file": "aomChiSealPaoxiao_5.png"
+		},
+		{
+			"frame": 6,
+			"file": "aomChiSealPaoxiao_6.png"
+		},
+		{
+			"frame": 7,
+			"file": "aomChiSealPaoxiao_7.png"
+		}
+	]
+}

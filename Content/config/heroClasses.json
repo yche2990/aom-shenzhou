@@ -1,0 +1,272 @@
+{
+	"aomChiFuxiClass": {
+		"name": "Bagua Diviner",
+		"faction": "aomChinese",
+		"affinity": "magic",
+		"commander": "aomChiCommander",
+		"primarySkills": {
+			"attack": 0,
+			"defence": 0,
+			"spellpower": 2,
+			"knowledge": 3
+		},
+		"lowLevelChance": {
+			"attack": 10,
+			"defence": 10,
+			"spellpower": 40,
+			"knowledge": 40
+		},
+		"highLevelChance": {
+			"attack": 20,
+			"defence": 20,
+			"spellpower": 30,
+			"knowledge": 30
+		},
+		"secondarySkills": {
+			"pathfinding": 2,
+			"archery": 2,
+			"logistics": 2,
+			"scouting": 2,
+			"diplomacy": 4,
+			"navigation": 4,
+			"leadership": 3,
+			"wisdom": 10,
+			"mysticism": 8,
+			"luck": 2,
+			"ballistics": 6,
+			"eagleEye": 8,
+			"necromancy": 0,
+			"estates": 5,
+			"fireMagic": 5,
+			"airMagic": 2,
+			"waterMagic": 2,
+			"earthMagic": 5,
+			"scholar": 8,
+			"tactics": 1,
+			"artillery": 1,
+			"learning": 4,
+			"offence": 1,
+			"armorer": 1,
+			"intelligence": 8,
+			"sorcery": 10,
+			"resistance": 0,
+			"firstAid": 6,
+			"aomChiSanhuang": 10,
+			"aomChiTianren": 10
+		},
+		"defaultTavern": 5,
+		"tavern": {
+			"castle": 4,
+			"rampart": 4,
+			"tower": 4,
+			"inferno": 4,
+			"necropolis": 4,
+			"dungeon": 4,
+			"stronghold": 4,
+			"fortress": 4,
+			"conflux": 4,
+			"aomChinese": 6
+		},
+		"animation": {
+			"battle": {
+				"male": "aom/chi/heroes/fuxi/battle.json",
+				"female": "aom/chi/heroes/fuxi_x/battle.json"
+			}
+		},
+		"mapObject": {
+			"templates": {
+				"normal": {
+					"animation": "aom/chi/heroes/fuxi/map.json"
+				},
+				"female": {
+					"animation": "aom/chi/heroes/fuxi_x/map.json"
+				}
+			},
+			"filters": {
+				"female": {
+					"female": true
+				}
+			}
+		}
+	},
+	"aomChiNuwaClass": {
+		"name": "Creation Shaman",
+		"faction": "aomChinese",
+		"affinity": "magic",
+		"commander": "aomChiCommander",
+		"primarySkills": {
+			"attack": 1,
+			"defence": 0,
+			"spellpower": 2,
+			"knowledge": 2
+		},
+		"lowLevelChance": {
+			"attack": 15,
+			"defence": 15,
+			"spellpower": 35,
+			"knowledge": 35
+		},
+		"highLevelChance": {
+			"attack": 20,
+			"defence": 20,
+			"spellpower": 30,
+			"knowledge": 30
+		},
+		"secondarySkills": {
+			"pathfinding": 2,
+			"archery": 3,
+			"logistics": 4,
+			"scouting": 3,
+			"diplomacy": 7,
+			"navigation": 5,
+			"leadership": 2,
+			"wisdom": 7,
+			"mysticism": 4,
+			"luck": 5,
+			"ballistics": 4,
+			"eagleEye": 6,
+			"necromancy": 0,
+			"estates": 3,
+			"fireMagic": 2,
+			"airMagic": 4,
+			"waterMagic": 4,
+			"earthMagic": 3,
+			"scholar": 6,
+			"tactics": 2,
+			"artillery": 2,
+			"learning": 4,
+			"offence": 4,
+			"armorer": 3,
+			"intelligence": 6,
+			"sorcery": 5,
+			"resistance": 2,
+			"firstAid": 10,
+			"aomChiSanhuang": 10,
+			"aomChiTianren": 10
+		},
+		"defaultTavern": 5,
+		"tavern": {
+			"castle": 4,
+			"rampart": 4,
+			"tower": 4,
+			"inferno": 4,
+			"necropolis": 4,
+			"dungeon": 4,
+			"stronghold": 4,
+			"fortress": 4,
+			"conflux": 4,
+			"aomChinese": 6
+		},
+		"animation": {
+			"battle": {
+				"male": "aom/chi/heroes/nuwa_x/battle.json",
+				"female": "aom/chi/heroes/nuwa/battle.json"
+			}
+		},
+		"mapObject": {
+			"templates": {
+				"normal": {
+					"animation": "aom/chi/heroes/nuwa_x/map.json"
+				},
+				"female": {
+					"animation": "aom/chi/heroes/nuwa/map.json"
+				}
+			},
+			"filters": {
+				"female": {
+					"female": true
+				}
+			}
+		}
+	},
+	"aomChiShennongClass": {
+		"name": "Yan-Huang Warrior",
+		"faction": "aomChinese",
+		"affinity": "might",
+		"commander": "aomChiCommander",
+		"primarySkills": {
+			"attack": 4,
+			"defence": 0,
+			"spellpower": 1,
+			"knowledge": 1
+		},
+		"lowLevelChance": {
+			"attack": 55,
+			"defence": 35,
+			"spellpower": 5,
+			"knowledge": 5
+		},
+		"highLevelChance": {
+			"attack": 30,
+			"defence": 30,
+			"spellpower": 20,
+			"knowledge": 20
+		},
+		"secondarySkills": {
+			"pathfinding": 8,
+			"archery": 7,
+			"logistics": 7,
+			"scouting": 8,
+			"diplomacy": 1,
+			"navigation": 2,
+			"leadership": 5,
+			"wisdom": 2,
+			"mysticism": 3,
+			"luck": 3,
+			"ballistics": 8,
+			"eagleEye": 2,
+			"necromancy": 0,
+			"estates": 2,
+			"fireMagic": 2,
+			"airMagic": 3,
+			"waterMagic": 0,
+			"earthMagic": 3,
+			"scholar": 1,
+			"tactics": 8,
+			"artillery": 8,
+			"learning": 4,
+			"offence": 10,
+			"armorer": 6,
+			"intelligence": 1,
+			"sorcery": 1,
+			"resistance": 6,
+			"firstAid": 1,
+			"aomChiSanhuang": 10,
+			"aomChiTianren": 10
+		},
+		"defaultTavern": 5,
+		"tavern": {
+			"castle": 4,
+			"rampart": 4,
+			"tower": 4,
+			"inferno": 4,
+			"necropolis": 4,
+			"dungeon": 4,
+			"stronghold": 4,
+			"fortress": 4,
+			"conflux": 4,
+			"aomChinese": 6
+		},
+		"animation": {
+			"battle": {
+				"male": "aom/chi/heroes/shennong/battle.json",
+				"female": "aom/chi/heroes/shennong_x/battle.json"
+			}
+		},
+		"mapObject": {
+			"templates": {
+				"normal": {
+					"animation": "aom/chi/heroes/shennong/map.json"
+				},
+				"female": {
+					"animation": "aom/chi/heroes/shennong_x/map.json"
+				}
+			},
+			"filters": {
+				"female": {
+					"female": true
+				}
+			}
+		}
+	}
+}

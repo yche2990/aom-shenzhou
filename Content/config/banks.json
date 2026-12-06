@@ -1,0 +1,570 @@
+{
+	"core:creatureBank": {
+		"types": {
+			"aomChiChangyangBank": {
+				"name": "Mount Changyang",
+				"aiValue": 15000,
+				"sounds": {
+					"ambient": [
+						"LOOPCAVE"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/chi/map/obj/aomChiChangyangBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 15000,
+					"zoneLimit": 1,
+					"rarity": 30,
+					"mapLimit": 2
+				},
+				"onGuardedMessage": "A black hill; before the grave mound stand a huge bronze axe and a round shield, and a headless stone statue lies beside them. A heartbeat like a war drum comes from inside the hill. Xingtian is buried here. Will you climb?",
+				"onVisitedMessage": "Someone has already been here; nothing is left.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankWide",
+				"rewards": [
+					{
+						"message": "The headless giant falls at last and does not rise again. You pull Xingtian's shield and axe from before the grave; his old war chest lies buried in the mound. Two of Xingtian's followers, dancing with shield and axe, come out of the hill and will follow you.",
+						"appearChance": {
+							"min": 0,
+							"max": 100
+						},
+						"guards": [
+							{
+								"type": "aomChiXingtian",
+								"amount": 1
+							},
+							{
+								"type": "aomChiTigerDismounted",
+								"amount": 40
+							},
+							{
+								"type": "aomChiTigerDismounted",
+								"amount": 40
+							},
+							{
+								"type": "aomChiTigerDismounted",
+								"amount": 40
+							},
+							{
+								"type": "aomChiTigerDismounted",
+								"amount": 40
+							}
+						],
+						"artifacts": [
+							"aomChiXingtianGanqi"
+						],
+						"resources": {
+							"gold": 10000
+						},
+						"creatures": [
+							{
+								"type": "aomChiXingtianDance",
+								"amount": 2
+							}
+						]
+					}
+				]
+			},
+			"aomChiQiongqiBank": {
+				"name": "Qiongqi Cliff",
+				"aiValue": 20000,
+				"sounds": {
+					"ambient": [
+						"LOOPWIND"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/chi/map/obj/aomChiQiongqiBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 20000,
+					"zoneLimit": 1,
+					"rarity": 30,
+					"mapLimit": 4
+				},
+				"onGuardedMessage": "The cliff face is covered in huge claw marks; in a nest of bones at the top a winged tiger dozes. Qiongqi devours the loyal and honest, yet brings game to the wicked. Will you climb?",
+				"onVisitedMessage": "Someone has already been here; nothing is left.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankWide",
+				"rewards": [
+					{
+						"message": "Qiongqi falls from the cliff, then swoops back as True Qiongqi; when you bring it down once more, it folds its wings and bows to you as its master. In the bone nest you find a black jade seal with a winged tiger for its knob, and the gems it collected.",
+						"appearChance": {
+							"min": 0,
+							"max": 100
+						},
+						"guards": [
+							{
+								"type": "aomChiQiongqi",
+								"amount": 1
+							},
+							{
+								"type": "aomChiFeiPlague",
+								"amount": 23
+							},
+							{
+								"type": "aomChiFeiPlague",
+								"amount": 23
+							},
+							{
+								"type": "aomChiFeiPlague",
+								"amount": 23
+							},
+							{
+								"type": "aomChiFeiPlague",
+								"amount": 23
+							}
+						],
+						"artifacts": [
+							"aomChiSealQiongqi"
+						],
+						"creatures": [
+							{
+								"type": "aomChiTrueQiongqi",
+								"amount": 1
+							}
+						],
+						"resources": {
+							"gold": 5000,
+							"gems": 5
+						},
+						"bonuses": [
+							{
+								"type": "AOM_CHI_HU_QIONGQI",
+								"val": 1,
+								"duration": "PERMANENT",
+								"hidden": true
+							}
+						]
+					}
+				]
+			},
+			"aomChiTaowuBank": {
+				"name": "Taowu Forest",
+				"aiValue": 20000,
+				"sounds": {
+					"ambient": [
+						"LOOPWOLF"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/chi/map/obj/aomChiTaowuBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 20000,
+					"zoneLimit": 1,
+					"rarity": 30,
+					"mapLimit": 4
+				},
+				"onGuardedMessage": "A forest of charred, twisted trees, with a cracked stone altar in the middle and long tusks scattered on the ground. Taowu rampages through the forest and no one can stop it. Will you go in?",
+				"onVisitedMessage": "Someone has already been here; nothing is left.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankWide",
+				"rewards": [
+					{
+						"message": "Taowu smashes the last tree and falls before the altar, then stands up again as True Taowu; when you bring it down once more, it lowers its tusks and will follow you. Under the altar lies a bronze seal with a long-tusked tiger for its knob.",
+						"appearChance": {
+							"min": 0,
+							"max": 100
+						},
+						"guards": [
+							{
+								"type": "aomChiTaowu",
+								"amount": 1
+							},
+							{
+								"type": "aomChiFeiDrought",
+								"amount": 21
+							},
+							{
+								"type": "aomChiFeiDrought",
+								"amount": 21
+							},
+							{
+								"type": "aomChiFeiDrought",
+								"amount": 21
+							},
+							{
+								"type": "aomChiFeiDrought",
+								"amount": 21
+							}
+						],
+						"artifacts": [
+							"aomChiSealTaowu"
+						],
+						"creatures": [
+							{
+								"type": "aomChiTrueTaowu",
+								"amount": 1
+							}
+						],
+						"resources": {
+							"gold": 5000,
+							"crystal": 5
+						},
+						"bonuses": [
+							{
+								"type": "AOM_CHI_HU_TAOWU",
+								"val": 1,
+								"duration": "PERMANENT",
+								"hidden": true
+							}
+						]
+					}
+				]
+			},
+			"aomChiPaoxiaoBank": {
+				"name": "Paoxiao Marsh",
+				"aiValue": 20000,
+				"sounds": {
+					"ambient": [
+						"LOOPHYDR"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/chi/map/obj/aomChiPaoxiaoBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 20000,
+					"zoneLimit": 1,
+					"rarity": 30,
+					"mapLimit": 4
+				},
+				"onGuardedMessage": "A dark green marsh with bronze cauldrons half sunk in the mud, gnawed bones all around them. Paoxiao has a sheep's body and a human face, eyes under its armpits, and eats anything. Will you wade across?",
+				"onVisitedMessage": "Someone has already been here; nothing is left.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankWide",
+				"rewards": [
+					{
+						"message": "Paoxiao sinks into the mud, then bursts out again as True Paoxiao; when you drive it back once more, it licks the mud from its lips and will follow you. From a bronze cauldron you fish out a green jade seal; a layer of mercury lies at the bottom.",
+						"appearChance": {
+							"min": 0,
+							"max": 100
+						},
+						"guards": [
+							{
+								"type": "aomChiTaotie",
+								"amount": 1
+							},
+							{
+								"type": "aomChiChiwen",
+								"amount": 10
+							},
+							{
+								"type": "aomChiChiwen",
+								"amount": 10
+							},
+							{
+								"type": "aomChiChiwen",
+								"amount": 10
+							},
+							{
+								"type": "aomChiChiwen",
+								"amount": 10
+							}
+						],
+						"artifacts": [
+							"aomChiSealPaoxiao"
+						],
+						"creatures": [
+							{
+								"type": "aomChiTruePaoxiao",
+								"amount": 1
+							}
+						],
+						"resources": {
+							"gold": 5000,
+							"mercury": 5
+						},
+						"bonuses": [
+							{
+								"type": "AOM_CHI_HU_PAOXIAO",
+								"val": 1,
+								"duration": "PERMANENT",
+								"hidden": true
+							}
+						]
+					}
+				]
+			},
+			"aomChiDijiangBank": {
+				"name": "Ruins of Dijiang",
+				"aiValue": 20000,
+				"sounds": {
+					"ambient": [
+						"LOOPCAVE"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/chi/map/obj/aomChiDijiangBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 20000,
+					"zoneLimit": 1,
+					"rarity": 30,
+					"mapLimit": 4
+				},
+				"onGuardedMessage": "A round hall half collapsed; on the floor a whirling hole of fog, from which comes singing without words. Dijiang has no face, yet knows song and dance; it is chaos itself. Will you walk into the fog?",
+				"onVisitedMessage": "Someone has already been here; nothing is left.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankWide",
+				"rewards": [
+					{
+						"message": "The fog clears, and Dijiang shrinks into a yellow sack, then swells up again as True Dijiang; when you scatter it once more, it dances around you and will follow you. By the hole you find a red jade seal and a pile of stones smelling of sulfur.",
+						"appearChance": {
+							"min": 0,
+							"max": 100
+						},
+						"guards": [
+							{
+								"type": "aomChiHundun",
+								"amount": 1
+							},
+							{
+								"type": "aomChiYazi",
+								"amount": 5
+							},
+							{
+								"type": "aomChiYazi",
+								"amount": 5
+							},
+							{
+								"type": "aomChiYazi",
+								"amount": 5
+							},
+							{
+								"type": "aomChiYazi",
+								"amount": 5
+							}
+						],
+						"artifacts": [
+							"aomChiSealDijiang"
+						],
+						"creatures": [
+							{
+								"type": "aomChiTrueDijiang",
+								"amount": 1
+							}
+						],
+						"resources": {
+							"gold": 5000,
+							"sulfur": 5
+						},
+						"bonuses": [
+							{
+								"type": "AOM_CHI_HU_DIJIANG",
+								"val": 1,
+								"duration": "PERMANENT",
+								"hidden": true
+							}
+						]
+					}
+				]
+			},
+			"aomChiBuzhouBank": {
+				"name": "Ruins of Mount Buzhou",
+				"aiValue": 10000,
+				"sounds": {
+					"ambient": [
+						"LOOPCAVE"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/chi/map/obj/aomChiBuzhouBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 10000,
+					"zoneLimit": 1,
+					"rarity": 30,
+					"mapLimit": 4
+				},
+				"onGuardedMessage": "A broken pillar of heaven lies slanting on the mountain; springs gush from the break and copper ore shows all around. Gonggong butted Mount Buzhou; the pillar of heaven broke and the cords of the earth snapped. The troops guarding it let no one near. Will you climb?",
+				"onVisitedMessage": "Someone has already been here; nothing is left.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankNarrow",
+				"rewards": [
+					{
+						"message": "The guards scatter. Under the broken pillar you dig up heaps of ore and timber, and a handful of earth that grows by itself - the Breathing Soil.",
+						"appearChance": {
+							"min": 0,
+							"max": 100
+						},
+						"guards": [
+							{
+								"type": "aomChiTigerCavalry",
+								"amount": 12
+							},
+							{
+								"type": "aomChiZhugeCrossbow",
+								"amount": 12
+							},
+							{
+								"type": "aomChiTigerCavalry",
+								"amount": 12
+							},
+							{
+								"type": "aomChiZhugeCrossbow",
+								"amount": 12
+							},
+							{
+								"type": "aomChiTigerCavalry",
+								"amount": 12
+							}
+						],
+						"artifacts": [
+							"aomChiXirang"
+						],
+						"resources": {
+							"ore": 20,
+							"wood": 20
+						}
+					}
+				]
+			},
+			"aomChiZhuoluBank": {
+				"name": "Zhuolu Battlefield",
+				"aiValue": 15000,
+				"sounds": {
+					"ambient": [
+						"LOOPCAVE"
+					]
+				},
+				"templates": {
+					"base": {
+						"animation": "aom/chi/map/obj/aomChiZhuoluBank.json",
+						"visitableFrom": [
+							"---",
+							"+++",
+							"+++"
+						],
+						"mask": [
+							"VVV",
+							"BAB"
+						]
+					}
+				},
+				"rmg": {
+					"value": 15000,
+					"zoneLimit": 1,
+					"rarity": 30,
+					"mapLimit": 2
+				},
+				"onGuardedMessage": "A cracked ancient battlefield; a huge bronze horned mask lies half buried, ringed by broken halberds and tattered black banners. War drums sound in the fog: Chiyou is still waiting for the heirs of the Yellow Emperor. Will you walk into the fog?",
+				"onVisitedMessage": "Someone has already been here; nothing is left.",
+				"visitMode": "once",
+				"selectMode": "selectFirst",
+				"guardsLayout": "creatureBankWide",
+				"rewards": [
+					{
+						"message": "Chiyou falls and rises again as a titan; only when the titan falls too does the fog clear. From the altar you pull out his Halberd of the Lord of War.",
+						"appearChance": {
+							"min": 0,
+							"max": 100
+						},
+						"guards": [
+							{
+								"type": "aomChiChiyouBoss",
+								"amount": 1
+							},
+							{
+								"type": "aomChiSwordRing",
+								"amount": 81
+							},
+							{
+								"type": "aomChiSwordRing",
+								"amount": 81
+							},
+							{
+								"type": "aomChiYazi",
+								"amount": 8
+							},
+							{
+								"type": "aomChiYazi",
+								"amount": 8
+							}
+						],
+						"artifacts": [
+							"aomChiBingzhuGe"
+						],
+						"resources": {
+							"gold": 10000
+						}
+					}
+				]
+			}
+		}
+	}
+}

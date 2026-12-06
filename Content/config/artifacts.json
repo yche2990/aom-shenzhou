@@ -1,0 +1,939 @@
+{
+	"aomChiSealQiongqi": {
+		"type": [
+			"HERO"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 6000,
+		"bonuses": {
+			"b0": {
+				"type": "MIND_IMMUNITY",
+				"val": 0,
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			}
+		},
+		"text": {
+			"name": "Qiongqi Seal",
+			"description": "{Qiongqi Seal}\n\nYour units are immune to mind spells.\n\nQiongqi helps the wicked and punishes the good; \"when men quarrel it helps the one in the wrong\". One of the seals of the Four Fiends; four of them combine into the {Seal of the Fiends}.\n\nFreeing: bring this seal to a Shenzhou town and click the {Temple of the Sovereigns} (the statues of the Three Sovereigns); the seal is freed (you keep it) and the kingdom gains for good: Shenzhou flyers Speed +1. When all four are freed, Shenzhou level 5-6 growth +1 per week and Shenzhou heroes learn {Command the Four Fiends}.",
+			"event": "Qiongqi lies at your feet; its bloody wings will raise no more wind. From a crack under its claws you dig out a heavy bronze seal with a winged tiger for its knob - the Qiongqi Seal."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiSealQiongqi.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiSealQiongqi.png",
+			"map": "aom/chi/artifacts/map/aomChiSealQiongqi.json"
+		}
+	},
+	"aomChiSealTaowu": {
+		"type": [
+			"HERO"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 6000,
+		"bonuses": {
+			"b0": {
+				"type": "CHARGE_IMMUNITY",
+				"val": 0,
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			}
+		},
+		"text": {
+			"name": "Taowu Seal",
+			"description": "{Taowu Seal}\n\nEnemy charges (jousting) do not work against your units.\n\nTaowu is proud, fierce and untamable; it \"throws the wilds into turmoil\". One of the seals of the Four Fiends; four of them combine into the {Seal of the Fiends}.\n\nFreeing: bring this seal to a Shenzhou town and click the {Temple of the Sovereigns} (the statues of the Three Sovereigns); the seal is freed (you keep it) and the kingdom gains for good: Shenzhou units Defense +1. When all four are freed, Shenzhou level 5-6 growth +1 per week and Shenzhou heroes learn {Command the Four Fiends}.",
+			"event": "Taowu roared to its last breath, its tusks broken all over the ground. Deep in the cave it guarded lies a black bronze seal carved with fierce patterns - the Taowu Seal."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiSealTaowu.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiSealTaowu.png",
+			"map": "aom/chi/artifacts/map/aomChiSealTaowu.json"
+		}
+	},
+	"aomChiSealPaoxiao": {
+		"type": [
+			"HERO"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 6000,
+		"bonuses": {
+			"b0": {
+				"type": "AOM_CHI_NODRAIN",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"text": {
+			"name": "Paoxiao Seal",
+			"description": "{Paoxiao Seal}\n\nEnemy life drain does not work on your units.\n\nPaoxiao has a sheep's body and a human face, with eyes under its armpits; \"it eats people\". One of the seals of the Four Fiends; four of them combine into the {Seal of the Fiends}.\n\nFreeing: bring this seal to a Shenzhou town and click the {Temple of the Sovereigns} (the statues of the Three Sovereigns); the seal is freed (you keep it) and the kingdom gains for good: each Shenzhou town with a Temple of the Sovereigns makes 500 more gold a day. When all four are freed, Shenzhou level 5-6 growth +1 per week and Shenzhou heroes learn {Command the Four Fiends}.",
+			"event": "Paoxiao's great maw under its armpit has closed at last. In the gold and silver it swallowed you find a seal with a sheep's body and a human face - the Paoxiao Seal."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiSealPaoxiao.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiSealPaoxiao.png",
+			"map": "aom/chi/artifacts/map/aomChiSealPaoxiao.json"
+		}
+	},
+	"aomChiSealDijiang": {
+		"type": [
+			"HERO"
+		],
+		"class": "SPECIAL",
+		"slot": "MISC",
+		"value": 6000,
+		"bonuses": {
+			"b0": {
+				"type": "FEARFUL",
+				"val": 0,
+				"valueType": "AT_MOST",
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			},
+			"b1": {
+				"type": "SPELL_IMMUNITY",
+				"val": 0,
+				"subtype": "berserk",
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			}
+		},
+		"text": {
+			"name": "Dijiang Seal",
+			"description": "{Dijiang Seal}\n\nYour units are never afraid and are not affected by Berserk.\n\nDijiang is like a yellow sack with six legs and four wings, faceless chaos, \"yet it knows song and dance\". One of the seals of the Four Fiends; four of them combine into the {Seal of the Fiends}.\n\nFreeing: bring this seal to a Shenzhou town and click the {Temple of the Sovereigns} (the statues of the Three Sovereigns); the seal is freed (you keep it) and the kingdom gains for good: Shenzhou units Morale +1. When all four are freed, Shenzhou level 5-6 growth +1 per week and Shenzhou heroes learn {Command the Four Fiends}.",
+			"event": "Dijiang has no face; when it falls, only a red glow slowly fades. Where the light dies, a jade seal with six legs and four wings is left - the Dijiang Seal."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiSealDijiang.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiSealDijiang.png",
+			"map": "aom/chi/artifacts/map/aomChiSealDijiang.json"
+		}
+	},
+	"aomChiZhenxiongxi": {
+		"type": [
+			"HERO"
+		],
+		"class": "RELIC",
+		"slot": "MISC",
+		"value": 30000,
+		"bonuses": {
+			"b0": {
+				"type": "MIND_IMMUNITY",
+				"val": 0,
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			},
+			"b1": {
+				"type": "CHARGE_IMMUNITY",
+				"val": 0,
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			},
+			"b2": {
+				"type": "AOM_CHI_NODRAIN",
+				"val": 1,
+				"hidden": true
+			},
+			"b3": {
+				"type": "FEARFUL",
+				"val": 0,
+				"valueType": "AT_MOST",
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			},
+			"b4": {
+				"type": "SPELL_IMMUNITY",
+				"val": 0,
+				"subtype": "berserk",
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			},
+			"b5": {
+				"type": "MORALE",
+				"val": -2,
+				"propagator": "BATTLE_WIDE",
+				"limiters": [
+					"OPPOSITE_SIDE",
+					{
+						"type": "HAS_ANOTHER_BONUS_LIMITER",
+						"bonusType": "AOM_CHI_MYTH"
+					}
+				]
+			}
+		},
+		"text": {
+			"name": "Seal of the Fiends",
+			"description": "{Seal of the Fiends}\n\nAll effects of the four Fiend Seals; also in battle enemy myth units Morale -2.\n\nShun banished the four fiendish clans to the four frontiers to hold off the demons. The four seals combine into one jade seal, and the beasts bow before it.\n\nFreeing: bring it to a Shenzhou town and click the {Temple of the Sovereigns} (the statues of the Three Sovereigns) to free all four at once: the kingdom gains all the freeing effects of the four seals for good, Shenzhou level 5-6 growth +1 per week, and Shenzhou heroes learn {Command the Four Fiends}.",
+			"event": "The four Fiend Seals lock together in your hands; bronze, jade and black bronze melt into one jade seal with a fiend crouching at each corner - the Seal of the Fiends."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiZhenxiongxi.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiZhenxiongxi.png",
+			"map": "aom/chi/artifacts/map/aomChiZhenxiongxi.json"
+		},
+		"components": [
+			"aomChiSealQiongqi",
+			"aomChiSealTaowu",
+			"aomChiSealPaoxiao",
+			"aomChiSealDijiang"
+		],
+		"fusedComponents": true
+	},
+	"aomChiXingtianGanqi": {
+		"type": [
+			"HERO"
+		],
+		"class": "SPECIAL",
+		"slot": "RIGHT_HAND",
+		"value": 9000,
+		"bonuses": {
+			"b0": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"subtype": "attack"
+			},
+			"b1": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"subtype": "defence"
+			},
+			"ganqiMark": {
+				"type": "AOM_CHI_GANQI",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"text": {
+			"name": "Shield and Axe of Xingtian",
+			"description": "{Shield and Axe of Xingtian}\n\nAttack +3, Defense +3.\n\nXingtian fought the Lord of Heaven for the throne of the gods; the Lord cut off his head and buried it at Mount Changyang. With his nipples for eyes and his navel for a mouth, he still dances with shield and axe.",
+			"event": "Headless, Xingtian danced with shield and axe and would not fall until the very end. From beside him you pick up the bronze shield and the great axe - the Shield and Axe of Xingtian."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiXingtianGanqi.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiXingtianGanqi.png",
+			"map": "aom/chi/artifacts/map/aomChiXingtianGanqi.json"
+		}
+	},
+	"aomChiZhijiStone": {
+		"type": [
+			"HERO"
+		],
+		"class": "TREASURE",
+		"slot": "MISC",
+		"value": 4000,
+		"bonuses": {
+			"b0": {
+				"type": "PRIMARY_SKILL",
+				"val": 1,
+				"subtype": "spellpower"
+			},
+			"b1": {
+				"type": "AOM_CHI_ZHIJI",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"text": {
+			"name": "Loom Stone",
+			"description": "{Loom Stone}\n\nSpell Power +1; Luck +1 when riding the immortal raft.\n\nZhang Qian rode a raft to seek the source of the river and reached the Milky Way, where the Weaver Girl gave him the stone that steadied her loom.",
+			"event": "An old woman at the ferry presses a stone that propped up a loom into your hand: \"The Weaver Girl across the Milky Way used it. Take it; it will help on the road.\" - the Loom Stone."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiZhijiStone.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiZhijiStone.png",
+			"map": "aom/chi/artifacts/map/aomChiZhijiStone.json"
+		}
+	},
+	"aomChiXirang": {
+		"type": [
+			"HERO"
+		],
+		"class": "MINOR",
+		"slot": "MISC",
+		"value": 5000,
+		"bonuses": {
+			"b0": {
+				"type": "GENERATE_RESOURCE",
+				"val": 1,
+				"subtype": "ore"
+			},
+			"b1": {
+				"type": "GENERATE_RESOURCE",
+				"val": 1,
+				"subtype": "wood"
+			}
+		},
+		"text": {
+			"name": "Breathing Soil",
+			"description": "{Breathing Soil}\n\n+1 ore and +1 wood per day.\n\nWhen the flood rose to the sky, Gun stole the breathing soil of the Lord of Heaven to dam it. The soil grows by itself and never runs out.",
+			"event": "However much you dig, this heap of earth grows back. You scoop up a handful; the soil is warm in your palm and still swelling - the Breathing Soil."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiXirang.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiXirang.png",
+			"map": "aom/chi/artifacts/map/aomChiXirang.json"
+		}
+	},
+	"aomChiSiegeCrossbowArt": {
+		"type": [
+			"HERO"
+		],
+		"warMachine": "aomChiSiegeCrossbow",
+		"class": "SPECIAL",
+		"slot": "MACH1",
+		"value": 2500,
+		"text": {
+			"name": "Siege Crossbow",
+			"description": "{Siege Crossbow}\n\nIn battle the Siege Crossbow shoots two bolts at the enemy each round; the bolts pierce the target into the enemy behind it, and the damage grows with the hero's Attack. With Artillery you can aim it yourself.",
+			"event": "A siege crossbow stands by the road, its winch string still taut. Some militiamen say the town blacksmith has just made it, and you pay to haul it into your army."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiSiegeCrossbowArt.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiSiegeCrossbowArt.png",
+			"map": "aom/chi/aomChiSiegeCrossbow/map.json"
+		}
+	},
+	"aomChiOxCaravanArt": {
+		"type": [
+			"HERO"
+		],
+		"warMachine": "aomChiOxCaravan",
+		"class": "SPECIAL",
+		"slot": "MACH2",
+		"value": 1500,
+		"text": {
+			"name": "Ox Caravan",
+			"description": "{Ox Caravan}\n\nIn battle, while the Ox Caravan stands, your shooters never run out of ammunition; each round start it heals your most wounded shooter stack by 10%. Replaces the Ammo Cart.",
+			"event": "A covered wagon drawn by a wooden ox walks up by itself and stops before you, the gears in its belly clicking. Carved on the cart are the words \"Gongshu\"."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiOxCaravanArt.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiOxCaravanArt.png",
+			"map": "aom/chi/aomChiOxCaravan/map.json"
+		}
+	},
+	"aomChiRlWucai": {
+		"type": [
+			"HERO"
+		],
+		"class": "MAJOR",
+		"slot": "MISC",
+		"value": 6000,
+		"bonuses": {
+			"b0": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"subtype": "defence"
+			},
+			"b1": {
+				"type": "AOM_CHI_RL_WUCAI",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"text": {
+			"name": "Five-Colored Stone",
+			"description": "{Five-Colored Stone}\n\nDefense +3. Together with the Nuwa Stone of the Ten Ancient Artifacts, Heaven's Protection of Mending the Sky works twice for each stack.\n\nGonggong butted Mount Buzhou; the pillar of heaven broke and the cords of the earth snapped. Nuwa smelted five-colored stones to mend the sky.",
+			"event": "You have found the Five-Colored Stone. Gonggong butted Mount Buzhou; the pillar of heaven broke and the cords of the earth snapped. Nuwa smelted five-colored stones to mend the sky."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiRlWucai.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiRlWucai.png",
+			"map": "aom/chi/artifacts/map/aomChiRlWucai.json"
+		}
+	},
+	"aomChiRlZhebian": {
+		"type": [
+			"HERO"
+		],
+		"class": "MAJOR",
+		"slot": "RIGHT_HAND",
+		"value": 6000,
+		"bonuses": {
+			"b0": {
+				"type": "SPELL_IMMUNITY",
+				"val": 0,
+				"subtype": "poison",
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			},
+			"b1": {
+				"type": "AOM_CHI_SH_HERB_PLUS",
+				"val": 1,
+				"hidden": true
+			}
+		},
+		"text": {
+			"name": "Ochre Whip",
+			"description": "{Ochre Whip}\n\nYour units cannot be poisoned; Shennong heroes plant one more herb at battle start.\n\nShennong whipped the plants with his ochre whip and tasted them all, meeting seventy poisons in a day, and so learned which were mild or toxic, cold or warm.",
+			"event": "You have found the Ochre Whip. Shennong whipped the plants with his ochre whip and tasted them all, meeting seventy poisons in a day, and so learned which were mild or toxic, cold or warm."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiRlZhebian.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiRlZhebian.png",
+			"map": "aom/chi/artifacts/map/aomChiRlZhebian.json"
+		}
+	},
+	"aomChiRlJiuding": {
+		"type": [
+			"HERO"
+		],
+		"class": "MAJOR",
+		"slot": "TORSO",
+		"value": 7500,
+		"bonuses": {
+			"b0": {
+				"type": "GENERATE_RESOURCE",
+				"val": 750,
+				"subtype": "gold"
+			}
+		},
+		"text": {
+			"name": "Nine Cauldrons",
+			"description": "{Nine Cauldrons}\n\n+750 gold per day.\n\nYu gathered the bronze of the nine provinces and cast nine cauldrons in their image. While the cauldrons stand, the realm stands.",
+			"event": "You have found the Nine Cauldrons. Yu gathered the bronze of the nine provinces and cast nine cauldrons in their image. While the cauldrons stand, the realm stands."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiRlJiuding.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiRlJiuding.png",
+			"map": "aom/chi/artifacts/map/aomChiRlJiuding.json"
+		}
+	},
+	"aomChiRlJiagu": {
+		"type": [
+			"HERO"
+		],
+		"class": "MINOR",
+		"slot": "MISC",
+		"value": 4000,
+		"bonuses": {
+			"b0": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"subtype": "knowledge"
+			},
+			"b1": {
+				"type": "CHANGES_SPELL_COST_FOR_ENEMY",
+				"val": 2
+			}
+		},
+		"text": {
+			"name": "Oracle Bones",
+			"description": "{Oracle Bones}\n\nKnowledge +2; enemy heroes pay 2 more mana per spell (the divination foresaw their plans).\n\nThe kings of Shang divined before everything, burning tortoise shells and ox bones, reading the cracks, and carving the answers on them.",
+			"event": "You have found the Oracle Bones. The kings of Shang divined before everything, burning tortoise shells and ox bones, reading the cracks, and carving the answers on them."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiRlJiagu.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiRlJiagu.png",
+			"map": "aom/chi/artifacts/map/aomChiRlJiagu.json"
+		}
+	},
+	"aomChiRlWuhao": {
+		"type": [
+			"HERO"
+		],
+		"class": "MAJOR",
+		"slot": "LEFT_HAND",
+		"value": 7000,
+		"bonuses": {
+			"b0": {
+				"type": "NO_DISTANCE_PENALTY",
+				"val": 0,
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			}
+		},
+		"text": {
+			"name": "Wuhao Bow",
+			"description": "{Wuhao Bow}\n\nYour shooters have no range penalty.\n\nWhen the Yellow Emperor rose to heaven on a dragon, his servants clinging to its whiskers fell, and wailed holding his bow; so the bow was named Wuhao, the Wailing.",
+			"event": "You have found the Wuhao Bow. When the Yellow Emperor rose to heaven on a dragon, his servants clinging to its whiskers fell, and wailed holding his bow; so the bow was named Wuhao, the Wailing."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiRlWuhao.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiRlWuhao.png",
+			"map": "aom/chi/artifacts/map/aomChiRlWuhao.json"
+		}
+	},
+	"aomChiRlYutu": {
+		"type": [
+			"HERO"
+		],
+		"class": "MINOR",
+		"slot": "MISC",
+		"value": 4000,
+		"bonuses": {
+			"b0": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomChiRelic",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomChiRelic_yutu",
+				"addInfo": {
+					"mode": "yutu"
+				}
+			}
+		},
+		"text": {
+			"name": "Jade Rabbit",
+			"description": "{Jade Rabbit}\n\nEach round start, your most wounded stack heals 10% of its full health.\n\nIn the moon there is a rabbit pounding herbs with a pestle - the elixir of immortality.",
+			"event": "You have found the Jade Rabbit. In the moon there is a rabbit pounding herbs with a pestle - the elixir of immortality."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiRlYutu.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiRlYutu.png",
+			"map": "aom/chi/artifacts/map/aomChiRlYutu.json"
+		}
+	},
+	"aomChiRlJingwei": {
+		"type": [
+			"HERO"
+		],
+		"class": "MINOR",
+		"slot": "FEET",
+		"value": 3000,
+		"bonuses": {
+			"b0": {
+				"type": "MOVEMENT",
+				"val": 500,
+				"subtype": "heroMovementSea"
+			}
+		},
+		"text": {
+			"name": "Jingwei's Feather",
+			"description": "{Jingwei's Feather}\n\nMovement at sea +500.\n\nThe young daughter of the Flame Emperor drowned in the Eastern Sea and became the Jingwei, carrying twigs and stones from the Western Hills to fill the sea.",
+			"event": "You have found the Jingwei's Feather. The young daughter of the Flame Emperor drowned in the Eastern Sea and became the Jingwei, carrying twigs and stones from the Western Hills to fill the sea."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiRlJingwei.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiRlJingwei.png",
+			"map": "aom/chi/artifacts/map/aomChiRlJingwei.json"
+		},
+		"onlyOnWaterMap": true
+	},
+	"aomChiRlDangkang": {
+		"type": [
+			"HERO"
+		],
+		"class": "MAJOR",
+		"slot": "NECK",
+		"value": 6000,
+		"bonuses": {},
+		"text": {
+			"name": "Dangkang's Tusk",
+			"description": "{Dangkang's Tusk}\n\nWeekly growth of level 1-3 creatures in all your towns +1.\n\nOn Mount Qin lives a beast like a pig with tusks, called the Dangkang, which cries its own name; where it is seen, the harvest is great.",
+			"event": "You have found the Dangkang's Tusk. On Mount Qin lives a beast like a pig with tusks, called the Dangkang, which cries its own name; where it is seen, the harvest is great."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiRlDangkang.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiRlDangkang.png",
+			"map": "aom/chi/artifacts/map/aomChiRlDangkang.json"
+		},
+		"instanceBonuses": {
+			"b0": {
+				"type": "CREATURE_GROWTH",
+				"description": "Dangkang's Tusk %+d",
+				"val": 1,
+				"propagator": "PLAYER",
+				"subtype": "creatureLevel1"
+			},
+			"b1": {
+				"type": "CREATURE_GROWTH",
+				"description": "Dangkang's Tusk %+d",
+				"val": 1,
+				"propagator": "PLAYER",
+				"subtype": "creatureLevel2"
+			},
+			"b2": {
+				"type": "CREATURE_GROWTH",
+				"description": "Dangkang's Tusk %+d",
+				"val": 1,
+				"propagator": "PLAYER",
+				"subtype": "creatureLevel3"
+			}
+		}
+	},
+	"aomChiRlFeiwei": {
+		"type": [
+			"HERO"
+		],
+		"class": "MAJOR",
+		"slot": "MISC",
+		"value": 6000,
+		"bonuses": {
+			"b0": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomChiRelic",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomChiRelic_feiwei",
+				"addInfo": {
+					"mode": "feiwei"
+				}
+			}
+		},
+		"text": {
+			"name": "Fei's Tail",
+			"description": "{Fei's Tail}\n\nAt battle start and each round start a random enemy stack is poisoned.\n\nOn Mount Tai lives a beast like an ox with a white head, one eye and a snake's tail, called the Fei; water dries up where it walks and grass dies; where it is seen, plague spreads.",
+			"event": "You have found the Fei's Tail. On Mount Tai lives a beast like an ox with a white head, one eye and a snake's tail, called the Fei; water dries up where it walks and grass dies; where it is seen, plague spreads."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiRlFeiwei.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiRlFeiwei.png",
+			"map": "aom/chi/artifacts/map/aomChiRlFeiwei.json"
+		}
+	},
+	"aomChiRlBifang": {
+		"type": [
+			"HERO"
+		],
+		"class": "MAJOR",
+		"slot": "HEAD",
+		"value": 6000,
+		"bonuses": {
+			"b0": {
+				"type": "SPELL_DAMAGE",
+				"val": 15,
+				"subtype": "fire"
+			}
+		},
+		"text": {
+			"name": "Bifang's Feather",
+			"description": "{Bifang's Feather}\n\nFire spell damage +15%.\n\nOn Mount Zhang'e lives a bird like a crane with one leg, red patterns on a blue body and a white beak, called the Bifang; where it is seen, strange fires break out.",
+			"event": "You have found the Bifang's Feather. On Mount Zhang'e lives a bird like a crane with one leg, red patterns on a blue body and a white beak, called the Bifang; where it is seen, strange fires break out."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiRlBifang.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiRlBifang.png",
+			"map": "aom/chi/artifacts/map/aomChiRlBifang.json"
+		}
+	},
+	"aomChiRlBoyi": {
+		"type": [
+			"HERO"
+		],
+		"class": "MINOR",
+		"slot": "SHOULDERS",
+		"value": 4000,
+		"bonuses": {
+			"b0": {
+				"type": "FEARFUL",
+				"val": 0,
+				"valueType": "AT_MOST",
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			}
+		},
+		"text": {
+			"name": "Boyi Pelt",
+			"description": "{Boyi Pelt}\n\nYour units are never afraid.\n\nOn Mount Ji lives a beast like a sheep with nine tails, four ears and eyes on its back, called the Boyi; who wears its pelt knows no fear.",
+			"event": "You have found the Boyi Pelt. On Mount Ji lives a beast like a sheep with nine tails, four ears and eyes on its back, called the Boyi; who wears its pelt knows no fear."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiRlBoyi.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiRlBoyi.png",
+			"map": "aom/chi/artifacts/map/aomChiRlBoyi.json"
+		}
+	},
+	"aomChiRlKuigu": {
+		"type": [
+			"HERO"
+		],
+		"class": "MAJOR",
+		"slot": "MISC",
+		"value": 7000,
+		"bonuses": {
+			"b0": {
+				"type": "MORALE",
+				"val": -1,
+				"propagator": "BATTLE_WIDE",
+				"limiters": [
+					"OPPOSITE_SIDE",
+					"CREATURES_ONLY"
+				]
+			},
+			"b1": {
+				"type": "STACKS_SPEED",
+				"val": 1,
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			}
+		},
+		"text": {
+			"name": "Kui Drum",
+			"description": "{Kui Drum}\n\nIn battle the enemy army Morale -1, your units Speed +1.\n\nOn Mount Liubo in the Eastern Sea lives a beast like a blue ox without horns and with one leg, called the Kui. The Yellow Emperor made a drum of its hide; heard for five hundred li, it awed the world.",
+			"event": "You have found the Kui Drum. On Mount Liubo in the Eastern Sea lives a beast like a blue ox without horns and with one leg, called the Kui. The Yellow Emperor made a drum of its hide; heard for five hundred li, it awed the world."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiRlKuigu.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiRlKuigu.png",
+			"map": "aom/chi/artifacts/map/aomChiRlKuigu.json"
+		}
+	},
+	"aomChiSanhuangSet": {
+		"type": [
+			"HERO"
+		],
+		"class": "RELIC",
+		"slot": "MISC",
+		"value": 35500,
+		"bonuses": {
+			"aomChiRlWucai_b0": {
+				"type": "PRIMARY_SKILL",
+				"val": 3,
+				"subtype": "defence"
+			},
+			"aomChiRlWucai_b1": {
+				"type": "AOM_CHI_RL_WUCAI",
+				"val": 1,
+				"hidden": true
+			},
+			"aomChiRlZhebian_b0": {
+				"type": "SPELL_IMMUNITY",
+				"val": 0,
+				"subtype": "poison",
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			},
+			"aomChiRlZhebian_b1": {
+				"type": "AOM_CHI_SH_HERB_PLUS",
+				"val": 1,
+				"hidden": true
+			},
+			"aomChiRlJiuding_b0": {
+				"type": "GENERATE_RESOURCE",
+				"val": 750,
+				"subtype": "gold"
+			},
+			"aomChiRlJiagu_b0": {
+				"type": "PRIMARY_SKILL",
+				"val": 2,
+				"subtype": "knowledge"
+			},
+			"aomChiRlJiagu_b1": {
+				"type": "CHANGES_SPELL_COST_FOR_ENEMY",
+				"val": 2
+			},
+			"aomChiXirang_b0": {
+				"type": "GENERATE_RESOURCE",
+				"val": 1,
+				"subtype": "ore"
+			},
+			"aomChiXirang_b1": {
+				"type": "GENERATE_RESOURCE",
+				"val": 1,
+				"subtype": "wood"
+			},
+			"aomChiRlWuhao_b0": {
+				"type": "NO_DISTANCE_PENALTY",
+				"val": 0,
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			},
+			"set0": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomChiRelic",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomChiRelic_sanhuang",
+				"addInfo": {
+					"mode": "sanhuang"
+				}
+			}
+		},
+		"components": [
+			"aomChiRlWucai",
+			"aomChiRlZhebian",
+			"aomChiRlJiuding",
+			"aomChiRlJiagu",
+			"aomChiXirang",
+			"aomChiRlWuhao"
+		],
+		"fusedComponents": true,
+		"text": {
+			"name": "Relics of the Three Sovereigns",
+			"description": "{Relics of the Three Sovereigns}\n\nAll effects of its six parts; also {#C5FFA5|Protection of the Sovereigns}: at battle start your three most valuable stacks are each shielded by one of the Sovereigns until the end of the battle - Fuxi: Attack +3, Speed +1; Nuwa: damage taken -20%; Shennong: heals 10% of full health at each round start.\n\nFuxi drew the trigrams, Nuwa mended the sky, Shennong tasted the herbs. Gather the relics of the Three Sovereigns, and the world has writing, medicine and the order of heaven and earth.",
+			"event": "The ancient relics in your pack answer one another, their light running together, and the shadows of Fuxi, Nuwa and Shennong flash in it - the Relics of the Three Sovereigns."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiSanhuangSet.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiSanhuangSet.png",
+			"map": "aom/chi/artifacts/map/aomChiSanhuangSet.json"
+		}
+	},
+	"aomChiShanhaiSet": {
+		"type": [
+			"HERO"
+		],
+		"class": "RELIC",
+		"slot": "MISC",
+		"value": 36000,
+		"bonuses": {
+			"aomChiRlYutu_b0": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomChiRelic",
+				"val": 10,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomChiRelic_yutu",
+				"addInfo": {
+					"mode": "yutu"
+				}
+			},
+			"aomChiRlJingwei_b0": {
+				"type": "MOVEMENT",
+				"val": 500,
+				"subtype": "heroMovementSea"
+			},
+			"aomChiRlFeiwei_b0": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomChiRelic",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomChiRelic_feiwei",
+				"addInfo": {
+					"mode": "feiwei"
+				}
+			},
+			"aomChiRlBifang_b0": {
+				"type": "SPELL_DAMAGE",
+				"val": 15,
+				"subtype": "fire"
+			},
+			"aomChiRlBoyi_b0": {
+				"type": "FEARFUL",
+				"val": 0,
+				"valueType": "AT_MOST",
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			},
+			"aomChiRlKuigu_b0": {
+				"type": "MORALE",
+				"val": -1,
+				"propagator": "BATTLE_WIDE",
+				"limiters": [
+					"OPPOSITE_SIDE",
+					"CREATURES_ONLY"
+				]
+			},
+			"aomChiRlKuigu_b1": {
+				"type": "STACKS_SPEED",
+				"val": 1,
+				"limiters": [
+					"CREATURES_ONLY"
+				]
+			},
+			"set0": {
+				"type": "BATTLE_EVENT_TRIGGER",
+				"subtype": "aomChiRelic",
+				"val": 1,
+				"valueType": "BASE_NUMBER",
+				"hidden": true,
+				"stacking": "aomChiRelic_shanhai",
+				"addInfo": {
+					"mode": "shanhai"
+				}
+			}
+		},
+		"components": [
+			"aomChiRlYutu",
+			"aomChiRlJingwei",
+			"aomChiRlDangkang",
+			"aomChiRlFeiwei",
+			"aomChiRlBifang",
+			"aomChiRlBoyi",
+			"aomChiRlKuigu"
+		],
+		"fusedComponents": true,
+		"text": {
+			"name": "Classic of Mountains and Seas",
+			"description": "{Classic of Mountains and Seas}\n\nAll effects of its seven parts; also {#C5FFA5|Omens}: each round start a random beast appears - the Dangkang brings a great harvest (your army heals 5%), the Fei a great plague (the enemy army is poisoned), the Bifang strange fires (a random enemy stack burns for two rounds), the Kui roars like thunder (enemy army Morale -1 for a round), Jingwei fills the sea (a random enemy stack is slowed).\n\nThe strange beasts between the mountains and the seas are all written in this scroll: where each lives, what it looks like, and what follows when it is seen.",
+			"event": "The relics of strange beasts from far and wide gather in your hands into a silk scroll; with every page you turn, a monster raises its head from the paper - the Classic of Mountains and Seas."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiShanhaiSet.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiShanhaiSet.png",
+			"map": "aom/chi/artifacts/map/aomChiShanhaiSet.json"
+		},
+		"instanceBonuses": {
+			"aomChiRlDangkang_b0": {
+				"type": "CREATURE_GROWTH",
+				"description": "Classic of Mountains and Seas %+d",
+				"val": 1,
+				"propagator": "PLAYER",
+				"subtype": "creatureLevel1"
+			},
+			"aomChiRlDangkang_b1": {
+				"type": "CREATURE_GROWTH",
+				"description": "Classic of Mountains and Seas %+d",
+				"val": 1,
+				"propagator": "PLAYER",
+				"subtype": "creatureLevel2"
+			},
+			"aomChiRlDangkang_b2": {
+				"type": "CREATURE_GROWTH",
+				"description": "Classic of Mountains and Seas %+d",
+				"val": 1,
+				"propagator": "PLAYER",
+				"subtype": "creatureLevel3"
+			}
+		}
+	},
+	"aomChiBingzhuGe": {
+		"type": [
+			"HERO"
+		],
+		"class": "SPECIAL",
+		"slot": "LEFT_HAND",
+		"value": 9000,
+		"bonuses": {
+			"b0": {
+				"type": "PRIMARY_SKILL",
+				"subtype": "attack",
+				"val": 2,
+				"limiters": [
+					[
+						"noneOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "SHOOTER"
+						}
+					]
+				]
+			},
+			"b1": {
+				"type": "CATAPULT_EXTRA_SHOTS",
+				"val": 1
+			}
+		},
+		"text": {
+			"name": "Halberd of the Lord of War",
+			"description": "{Halberd of the Lord of War}\n\nYour melee units Attack +2; in sieges the catapult shoots once more.\n\nChiyou smelted metal into weapons - sword, armor, spear, halberd and dagger-axe - and all the Nine Li followed him.",
+			"event": "After Chiyou fell, his long dagger-axe, caked with mud and blood, still stood in the middle of the field of Zhuolu. You walk up and pull it out - the Halberd of the Lord of War."
+		},
+		"graphics": {
+			"image": "aom/chi/artifacts/backpack/aomChiBingzhuGe.png",
+			"scenarioBonus": "aom/chi/artifacts/bonus/aomChiBingzhuGe.png",
+			"map": "aom/chi/artifacts/map/aomChiBingzhuGe.json"
+		}
+	}
+}

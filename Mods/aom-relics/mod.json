@@ -1,0 +1,34 @@
+{
+	"name": "Age of Mythology relics",
+	"description": "The relics of the other gods of Age of Mythology: the Siege Manual (6 parts, fused), the Pantheon Shrine (5 parts, fused, using the god powers of Greece and Egypt) and the Cartographer's Hourglass.",
+	"version": "0.0.1",
+	"author": "yche2990",
+	"modType": "Artifacts",
+	"depends": [
+		"aom-greek",
+		"aom-egyptian"
+	],
+	"artifacts": [
+		"config/artifacts.json"
+	],
+	"spells": [
+		"config/spells.json"
+	],
+	"bonuses": [
+		"config/bonuses.json"
+	],
+	"scripts": [
+		"config/scripts.json"
+	],
+	"language": "english",
+	"chinese": {
+		"name": "神话时代圣物",
+		"description": "神话时代其余诸神的圣物：攻守之经（6件，融合）、万神之龛（5件，融合，借用希腊和埃及的神力）、制图师的沙漏。",
+		"translations": [
+			"config/translations/chinese.json"
+		]
+	},
+	"compatibility": {
+		"min": "1.8.0"
+	}
+}

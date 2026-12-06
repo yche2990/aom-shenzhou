@@ -1,0 +1,3551 @@
+{
+	"aomChinese": {
+		"name": "Shenzhou",
+		"description": "{Shenzhou}\nAlignment: Neutral, Lawful\nNative terrain: Highlands\nLocation: Jiuzhou - Primordial Wilds\nThe towns of Shenzhou stand among seas of clouds and mountains and revere the Three Sovereigns Fuxi, Nuwa and Shennong. Dao swordsmen and fire archers hold the walls, while the Fei, Pixiu, Chiwen, Qilin, Yazi and Yinglong answer the call from the wilds of the Classic of Mountains and Seas. Age follows age, veterans descend as gods at the Imperial Academy, the central Pillar of Heaven holds up the sky, and the seals of the Four Fiends wait for a hero to break them.",
+		"alignment": "neutral",
+		"nativeTerrain": [
+			"highlands"
+		],
+		"boat": "boatAomChinese",
+		"creatureBackground": {
+			"120px": "aom/chi/town/crbkg120.png",
+			"130px": "aom/chi/town/crbkg130.png"
+		},
+		"puzzleMap": {
+			"prefix": "aom/chi/puzzle/",
+			"pieces": [
+				{
+					"x": 7,
+					"y": 8,
+					"index": 4
+				},
+				{
+					"x": 62,
+					"y": 8,
+					"index": 6
+				},
+				{
+					"x": 164,
+					"y": 8,
+					"index": 19
+				},
+				{
+					"x": 226,
+					"y": 8,
+					"index": 25
+				},
+				{
+					"x": 312,
+					"y": 8,
+					"index": 18
+				},
+				{
+					"x": 422,
+					"y": 8,
+					"index": 8
+				},
+				{
+					"x": 505,
+					"y": 8,
+					"index": 1
+				},
+				{
+					"x": 7,
+					"y": 93,
+					"index": 13
+				},
+				{
+					"x": 78,
+					"y": 55,
+					"index": 21
+				},
+				{
+					"x": 184,
+					"y": 95,
+					"index": 34
+				},
+				{
+					"x": 228,
+					"y": 140,
+					"index": 43
+				},
+				{
+					"x": 275,
+					"y": 62,
+					"index": 36
+				},
+				{
+					"x": 362,
+					"y": 141,
+					"index": 37
+				},
+				{
+					"x": 387,
+					"y": 54,
+					"index": 27
+				},
+				{
+					"x": 479,
+					"y": 70,
+					"index": 12
+				},
+				{
+					"x": 546,
+					"y": 66,
+					"index": 5
+				},
+				{
+					"x": 81,
+					"y": 210,
+					"index": 33
+				},
+				{
+					"x": 82,
+					"y": 136,
+					"index": 35
+				},
+				{
+					"x": 158,
+					"y": 212,
+					"index": 42
+				},
+				{
+					"x": 235,
+					"y": 223,
+					"index": 48
+				},
+				{
+					"x": 280,
+					"y": 183,
+					"index": 44
+				},
+				{
+					"x": 433,
+					"y": 133,
+					"index": 29
+				},
+				{
+					"x": 460,
+					"y": 203,
+					"index": 30
+				},
+				{
+					"x": 523,
+					"y": 164,
+					"index": 14
+				},
+				{
+					"x": 7,
+					"y": 229,
+					"index": 16
+				},
+				{
+					"x": 29,
+					"y": 299,
+					"index": 24
+				},
+				{
+					"x": 132,
+					"y": 289,
+					"index": 41
+				},
+				{
+					"x": 214,
+					"y": 281,
+					"index": 46
+				},
+				{
+					"x": 275,
+					"y": 319,
+					"index": 45
+				},
+				{
+					"x": 301,
+					"y": 253,
+					"index": 47
+				},
+				{
+					"x": 380,
+					"y": 310,
+					"index": 40
+				},
+				{
+					"x": 450,
+					"y": 281,
+					"index": 31
+				},
+				{
+					"x": 525,
+					"y": 227,
+					"index": 15
+				},
+				{
+					"x": 7,
+					"y": 334,
+					"index": 10
+				},
+				{
+					"x": 96,
+					"y": 345,
+					"index": 26
+				},
+				{
+					"x": 150,
+					"y": 383,
+					"index": 32
+				},
+				{
+					"x": 192,
+					"y": 369,
+					"index": 38
+				},
+				{
+					"x": 316,
+					"y": 369,
+					"index": 39
+				},
+				{
+					"x": 381,
+					"y": 397,
+					"index": 28
+				},
+				{
+					"x": 457,
+					"y": 360,
+					"index": 20
+				},
+				{
+					"x": 524,
+					"y": 347,
+					"index": 9
+				},
+				{
+					"x": 7,
+					"y": 458,
+					"index": 3
+				},
+				{
+					"x": 32,
+					"y": 472,
+					"index": 7
+				},
+				{
+					"x": 146,
+					"y": 452,
+					"index": 17
+				},
+				{
+					"x": 218,
+					"y": 475,
+					"index": 23
+				},
+				{
+					"x": 303,
+					"y": 466,
+					"index": 22
+				},
+				{
+					"x": 382,
+					"y": 463,
+					"index": 11
+				},
+				{
+					"x": 512,
+					"y": 459,
+					"index": 2
+				}
+			]
+		},
+		"town": {
+			"names": [
+				"Kongtong",
+				"Xuanyuan Hill",
+				"Zhuolu",
+				"Banquan",
+				"Youxiong",
+				"Gushe",
+				"Kunwu",
+				"Fusang",
+				"Tanggu",
+				"Buzhou",
+				"Yushan",
+				"Gaoxin",
+				"Qishan",
+				"Chencang",
+				"Zhaoge",
+				"Shouyang"
+			],
+			"creatures": [
+				[
+					"aomChiSwordsman",
+					"aomChiSwordRing",
+					"aomChiSwordRattan"
+				],
+				[
+					"aomChiFireArcher",
+					"aomChiFireArcherDivine",
+					"aomChiRepeater"
+				],
+				[
+					"aomChiFei",
+					"aomChiFeiPlague",
+					"aomChiFeiDrought"
+				],
+				[
+					"aomChiPixiu",
+					"aomChiPixiuWealth",
+					"aomChiPixiuWing"
+				],
+				[
+					"aomChiChiwen",
+					"aomChiChiwenRidge",
+					"aomChiChiwenFire"
+				],
+				[
+					"aomChiQilin",
+					"aomChiQilinAuspice",
+					"aomChiQilinFlame"
+				],
+				[
+					"aomChiYazi",
+					"aomChiYaziGlare",
+					"aomChiYaziBlade"
+				],
+				[
+					"aomChiYinglong",
+					"aomChiYinglongThunder",
+					"aomChiYinglongRain"
+				]
+			],
+			"horde": [
+				0,
+				-1
+			],
+			"primaryResource": "gems",
+			"mageGuild": 5,
+			"defaultTavern": 5,
+			"moatAbility": "castleMoat",
+			"hallSlots": [
+				[
+					[
+						"villageHall",
+						"townHall",
+						"cityHall",
+						"capitol"
+					],
+					[
+						"fort",
+						"citadel",
+						"castle"
+					],
+					[
+						"tavern"
+					],
+					[
+						"blacksmith"
+					]
+				],
+				[
+					[
+						"marketplace",
+						"resourceSilo"
+					],
+					[
+						"mageGuild1",
+						"mageGuild2",
+						"mageGuild3",
+						"mageGuild4",
+						"mageGuild5"
+					],
+					[
+						"shipyard"
+					],
+					[
+						"horde1"
+					]
+				],
+				[
+					[
+						"special1"
+					],
+					[
+						"special2"
+					],
+					[
+						"special3",
+						"special4"
+					],
+					[
+						"extraCapitol",
+						"horde2",
+						"horde2Upgr",
+						"extraTownHall",
+						"extraCityHall",
+						"horde1Upgr"
+					]
+				],
+				[
+					[
+						"dwellingLvl1",
+						"dwellingUpLvl1",
+						"dwellingUp2Lvl1"
+					],
+					[
+						"dwellingLvl2",
+						"dwellingUpLvl2",
+						"dwellingUp2Lvl2"
+					],
+					[
+						"dwellingLvl3",
+						"dwellingUpLvl3",
+						"dwellingUp2Lvl3"
+					],
+					[
+						"dwellingLvl4",
+						"dwellingUpLvl4",
+						"dwellingUp2Lvl4"
+					]
+				],
+				[
+					[
+						"dwellingLvl5",
+						"dwellingUpLvl5",
+						"dwellingUp2Lvl5"
+					],
+					[
+						"dwellingLvl6",
+						"dwellingUpLvl6",
+						"dwellingUp2Lvl6"
+					],
+					[
+						"dwellingLvl7",
+						"dwellingUpLvl7",
+						"dwellingUp2Lvl7"
+					],
+					[
+						"dwellingLvl8",
+						"dwellingUpLvl8",
+						"dwellingUp2Lvl8"
+					]
+				]
+			],
+			"buildings": {
+				"dwellingLvl1": {
+					"name": "Swordsmen Camp",
+					"description": "The Swordsmen Camp lets you recruit Dao Swordsmen.",
+					"cost": {
+						"gold": 500,
+						"ore": 10
+					},
+					"requires": [
+						"fort"
+					]
+				},
+				"dwellingUpLvl1": {
+					"name": "Upg. Swordsmen Camp",
+					"description": "The upgraded Swordsmen Camp lets you recruit Ring-Sword Guards and Rattan Shieldmen, and convert between them in town.",
+					"cost": {
+						"gold": 1000,
+						"ore": 5
+					},
+					"upgrades": "dwellingLvl1"
+				},
+				"dwellingUp2Lvl1": {
+					"name": "Upg. Swordsmen Camp",
+					"description": "The upgraded Swordsmen Camp lets you recruit Ring-Sword Guards and Rattan Shieldmen, and convert between them in town.",
+					"cost": {
+						"gold": 1000,
+						"ore": 5
+					},
+					"upgrades": "dwellingUpLvl1",
+					"mode": "auto"
+				},
+				"dwellingLvl2": {
+					"name": "Archery Range",
+					"description": "The Archery Range lets you recruit Fire Archers.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5
+					},
+					"requires": [
+						"dwellingLvl1"
+					]
+				},
+				"dwellingUpLvl2": {
+					"name": "Upg. Archery Range",
+					"description": "The upgraded Archery Range lets you recruit Divine Fire Archers and Chu Ko Nu, and convert between them in town.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5
+					},
+					"upgrades": "dwellingLvl2"
+				},
+				"dwellingUp2Lvl2": {
+					"name": "Upg. Archery Range",
+					"description": "The upgraded Archery Range lets you recruit Divine Fire Archers and Chu Ko Nu, and convert between them in town.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5
+					},
+					"upgrades": "dwellingUpLvl2",
+					"mode": "auto"
+				},
+				"dwellingLvl3": {
+					"name": "Mount Tai Fei Den",
+					"description": "The Mount Tai Fei Den lets you recruit Fei.",
+					"cost": {
+						"gold": 1500,
+						"ore": 5,
+						"crystal": 2
+					},
+					"requires": [
+						"allOf",
+						[
+							"blacksmith"
+						],
+						[
+							"dwellingLvl1"
+						]
+					]
+				},
+				"dwellingUpLvl3": {
+					"name": "Upg. Mount Tai Fei Den",
+					"description": "The upgraded Mount Tai Fei Den lets you recruit Plague Fei and Drought Fei, and convert between them in town.",
+					"cost": {
+						"gold": 1500,
+						"ore": 5,
+						"crystal": 2
+					},
+					"upgrades": "dwellingLvl3"
+				},
+				"dwellingUp2Lvl3": {
+					"name": "Upg. Mount Tai Fei Den",
+					"description": "The upgraded Mount Tai Fei Den lets you recruit Plague Fei and Drought Fei, and convert between them in town.",
+					"cost": {
+						"gold": 1500,
+						"ore": 5,
+						"crystal": 2
+					},
+					"upgrades": "dwellingUpLvl3",
+					"mode": "auto"
+				},
+				"dwellingLvl4": {
+					"name": "Treasure Pavilion",
+					"description": "The Treasure Pavilion lets you recruit Pixiu.",
+					"cost": {
+						"gold": 2000,
+						"wood": 5,
+						"crystal": 3
+					},
+					"requires": [
+						"allOf",
+						[
+							"dwellingLvl2"
+						],
+						[
+							"dwellingLvl3"
+						]
+					]
+				},
+				"dwellingUpLvl4": {
+					"name": "Upg. Treasure Pavilion",
+					"description": "The upgraded Treasure Pavilion lets you recruit Fortune Pixiu and Winged Pixiu, and convert between them in town.",
+					"cost": {
+						"gold": 2000,
+						"wood": 5,
+						"crystal": 3
+					},
+					"upgrades": "dwellingLvl4"
+				},
+				"dwellingUp2Lvl4": {
+					"name": "Upg. Treasure Pavilion",
+					"description": "The upgraded Treasure Pavilion lets you recruit Fortune Pixiu and Winged Pixiu, and convert between them in town.",
+					"cost": {
+						"gold": 2000,
+						"wood": 5,
+						"crystal": 3
+					},
+					"upgrades": "dwellingUpLvl4",
+					"mode": "auto"
+				},
+				"dwellingLvl5": {
+					"name": "Ridge Hall",
+					"description": "The Ridge Hall lets you recruit Chiwen.",
+					"cost": {
+						"gold": 3000,
+						"wood": 5,
+						"ore": 5,
+						"crystal": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"dwellingLvl4"
+						]
+					]
+				},
+				"dwellingUpLvl5": {
+					"name": "Upg. Ridge Hall",
+					"description": "The upgraded Ridge Hall lets you recruit Ridge Chiwens and Firewarden Chiwens, and convert between them in town.",
+					"cost": {
+						"gold": 2000,
+						"crystal": 5
+					},
+					"upgrades": "dwellingLvl5"
+				},
+				"dwellingUp2Lvl5": {
+					"name": "Upg. Ridge Hall",
+					"description": "The upgraded Ridge Hall lets you recruit Ridge Chiwens and Firewarden Chiwens, and convert between them in town.",
+					"cost": {
+						"gold": 2000,
+						"crystal": 5
+					},
+					"upgrades": "dwellingUpLvl5",
+					"mode": "auto"
+				},
+				"dwellingLvl6": {
+					"name": "Qilin Terrace",
+					"description": "The Qilin Terrace lets you recruit Qilin.",
+					"cost": {
+						"gold": 3000,
+						"wood": 5,
+						"ore": 5,
+						"crystal": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"dwellingLvl4"
+						]
+					]
+				},
+				"dwellingUpLvl6": {
+					"name": "Upg. Qilin Terrace",
+					"description": "The upgraded Qilin Terrace lets you recruit Auspicious Qilin and Flame Qilin, and convert between them in town.",
+					"cost": {
+						"gold": 2000,
+						"crystal": 5
+					},
+					"upgrades": "dwellingLvl6"
+				},
+				"dwellingUp2Lvl6": {
+					"name": "Upg. Qilin Terrace",
+					"description": "The upgraded Qilin Terrace lets you recruit Auspicious Qilin and Flame Qilin, and convert between them in town.",
+					"cost": {
+						"gold": 2000,
+						"crystal": 5
+					},
+					"upgrades": "dwellingUpLvl6",
+					"mode": "auto"
+				},
+				"dwellingLvl7": {
+					"name": "Yazi Cliff",
+					"description": "The Yazi Cliff lets you recruit Yazi.",
+					"cost": {
+						"gold": 5000,
+						"ore": 20,
+						"crystal": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"anyOf",
+							[
+								"dwellingLvl5"
+							],
+							[
+								"dwellingLvl6"
+							]
+						]
+					]
+				},
+				"dwellingUpLvl7": {
+					"name": "Upg. Yazi Cliff",
+					"description": "The upgraded Yazi Cliff lets you recruit Glaring Yazi and Blade Yazi, and convert between them in town.",
+					"cost": {
+						"gold": 3000,
+						"ore": 10,
+						"crystal": 5
+					},
+					"upgrades": "dwellingLvl7"
+				},
+				"dwellingUp2Lvl7": {
+					"name": "Upg. Yazi Cliff",
+					"description": "The upgraded Yazi Cliff lets you recruit Glaring Yazi and Blade Yazi, and convert between them in town.",
+					"cost": {
+						"gold": 3000,
+						"ore": 10,
+						"crystal": 5
+					},
+					"upgrades": "dwellingUpLvl7",
+					"mode": "auto"
+				},
+				"dwellingLvl8": {
+					"name": "Yinglong Pool",
+					"description": "The Yinglong Pool lets you recruit Yinglong.",
+					"cost": {
+						"gold": 20000,
+						"mercury": 10,
+						"sulfur": 10,
+						"crystal": 10,
+						"gems": 10
+					},
+					"requires": [
+						"allOf",
+						[
+							"castle"
+						],
+						[
+							"dwellingLvl7"
+						]
+					]
+				},
+				"dwellingUpLvl8": {
+					"name": "Upg. Yinglong Pool",
+					"description": "The upgraded Yinglong Pool lets you recruit Thunder Yinglong and Rain Yinglong, and convert between them in town.",
+					"cost": {
+						"gold": 20000,
+						"mercury": 10,
+						"sulfur": 10,
+						"crystal": 10,
+						"gems": 10
+					},
+					"upgrades": "dwellingLvl8"
+				},
+				"dwellingUp2Lvl8": {
+					"name": "Upg. Yinglong Pool",
+					"description": "The upgraded Yinglong Pool lets you recruit Thunder Yinglong and Rain Yinglong, and convert between them in town.",
+					"cost": {
+						"gold": 20000,
+						"mercury": 10,
+						"sulfur": 10,
+						"crystal": 10,
+						"gems": 10
+					},
+					"upgrades": "dwellingUpLvl8",
+					"mode": "auto"
+				},
+				"villageHall": {
+					"name": "Village Hall",
+					"description": "The Village Hall lets you buy town buildings and provides 500 gold per day."
+				},
+				"townHall": {
+					"name": "Town Hall",
+					"description": "The Town Hall lets you buy town buildings and provides 1000 gold per day.",
+					"cost": {
+						"gold": 2500
+					},
+					"requires": [
+						"tavern"
+					]
+				},
+				"cityHall": {
+					"name": "City Hall",
+					"description": "The City Hall lets you buy town buildings and provides 2000 gold per day.",
+					"cost": {
+						"gold": 5000
+					},
+					"requires": [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"blacksmith"
+						]
+					]
+				},
+				"capitol": {
+					"name": "Capitol",
+					"description": "The Capitol provides 4000 gold per day.",
+					"cost": {
+						"gold": 10000
+					},
+					"requires": [
+						"castle"
+					]
+				},
+				"fort": {
+					"name": "Fort",
+					"description": "The Fort gives your town walls.",
+					"cost": {
+						"gold": 5000,
+						"wood": 20,
+						"ore": 20
+					}
+				},
+				"citadel": {
+					"name": "Citadel",
+					"description": "The Citadel increases the basic creature growth by 50% and improves the town defenses.",
+					"cost": {
+						"gold": 2500,
+						"ore": 5
+					}
+				},
+				"castle": {
+					"name": "Castle",
+					"description": "The Castle adds two extra arrow towers to the town defenses and doubles the basic creature growth.",
+					"cost": {
+						"gold": 5000,
+						"wood": 10,
+						"ore": 10
+					}
+				},
+				"tavern": {
+					"name": "Tavern",
+					"description": "The Tavern raises the morale of the garrison.",
+					"cost": {
+						"gold": 500,
+						"wood": 5
+					}
+				},
+				"marketplace": {
+					"name": "Marketplace",
+					"description": "The Marketplace lets you trade resources (the more marketplaces you own, the better the rates).",
+					"cost": {
+						"gold": 500,
+						"wood": 5
+					}
+				},
+				"shipyard": {
+					"name": "Shipyard",
+					"description": "The Shipyard lets you build ships.",
+					"cost": {
+						"gold": 2000,
+						"wood": 20
+					}
+				},
+				"ship": {},
+				"mageGuild1": {
+					"cost": {
+						"gold": 2000,
+						"wood": 5,
+						"ore": 5
+					},
+					"name": "Mage Guild Level 1",
+					"description": "Visiting heroes can learn the spells of the Mage Guild."
+				},
+				"mageGuild2": {
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 4,
+						"sulfur": 4,
+						"crystal": 4,
+						"gems": 4
+					},
+					"name": "Mage Guild Level 2",
+					"description": "Visiting heroes can learn the spells of the Mage Guild."
+				},
+				"mageGuild3": {
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 6,
+						"sulfur": 6,
+						"crystal": 6,
+						"gems": 6
+					},
+					"name": "Mage Guild Level 3",
+					"description": "Visiting heroes can learn the spells of the Mage Guild."
+				},
+				"mageGuild4": {
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 8,
+						"sulfur": 8,
+						"crystal": 8,
+						"gems": 8
+					},
+					"name": "Mage Guild Level 4",
+					"description": "Visiting heroes can learn the spells of the Mage Guild."
+				},
+				"mageGuild5": {
+					"cost": {
+						"gold": 1000,
+						"wood": 5,
+						"ore": 5,
+						"mercury": 10,
+						"sulfur": 10,
+						"crystal": 10,
+						"gems": 10
+					},
+					"name": "Mage Guild Level 5",
+					"description": "Visiting heroes can learn the spells of the Mage Guild."
+				},
+				"resourceSilo": {
+					"name": "Resource Silo",
+					"description": "The Resource Silo provides 1 extra gem per day.",
+					"cost": {
+						"gold": 5000,
+						"ore": 5
+					},
+					"produce": {
+						"gems": 1
+					},
+					"requires": [
+						"marketplace"
+					]
+				},
+				"blacksmith": {
+					"name": "Blacksmith",
+					"description": "The Blacksmith supplies your army with Siege Crossbows.",
+					"cost": {
+						"gold": 1000,
+						"wood": 5
+					},
+					"warMachine": "aomChiSiegeCrossbowArt"
+				},
+				"horde1": {
+					"name": "Farmland",
+					"description": "The Farmland adds 6 Dao Swordsmen, Ring-Sword Guards or Rattan Shieldmen to the weekly growth.",
+					"cost": {
+						"gold": 1000
+					},
+					"requires": [
+						"dwellingLvl1"
+					]
+				},
+				"extraCapitol": {
+					"name": "Age Stele",
+					"description": "A Shenzhou town starts in the Archaic Age. When all buildings of an age stand, the town moves on to the next age automatically.\nNow: the {Archaic Age}.\nNext is the {Classical Age}: needs Tavern, Fort, Marketplace, Swordsmen Camp, Archery Range.",
+					"mode": "auto",
+					"cost": {},
+					"requires": [
+						"villageHall"
+					]
+				},
+				"horde2": {
+					"name": "Classical Age",
+					"description": "Reached automatically when all buildings of this age stand in the town.\nGrowth of levels 1-2 +2 per week.\nOpens the Imperial Academy.\nNext is the {Heroic Age}: needs Town Hall, Mage Guild Level 2, Citadel, Blacksmith, Mount Tai Fei Den, Treasure Pavilion.",
+					"mode": "auto",
+					"cost": {},
+					"upgrades": "extraCapitol",
+					"requires": [
+						"allOf",
+						[
+							"tavern"
+						],
+						[
+							"fort"
+						],
+						[
+							"marketplace"
+						],
+						[
+							"dwellingLvl1"
+						],
+						[
+							"dwellingLvl2"
+						]
+					],
+					"bonuses": [
+						{
+							"type": "CREATURE_GROWTH",
+							"description": "Classical Age %+d",
+							"subtype": "creatureLevel1",
+							"val": 2
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"description": "Classical Age %+d",
+							"subtype": "creatureLevel2",
+							"val": 2
+						}
+					],
+					"configuration": {
+						"visitMode": "once",
+						"rewards": [
+							{
+								"message": "This town has entered the {Classical Age}.\n\nGrowth of levels 1-2 +2 per week.\nOpens the Imperial Academy."
+							}
+						]
+					}
+				},
+				"horde2Upgr": {
+					"name": "Heroic Age",
+					"description": "Reached automatically when all buildings of this age stand in the town.\nGrowth of levels 1-2 +3, levels 3-4 +1 per week.\nStack experience gained by your units +20% (counted once for several towns).\nOpens the Engine Works and the Terracotta Pit.\nNext is the {Mythic Age}: needs City Hall, Mage Guild Level 3, Castle, Temple of the Sovereigns, Ridge Hall or Qilin Terrace, Yazi Cliff.",
+					"mode": "auto",
+					"cost": {},
+					"upgrades": "horde2",
+					"requires": [
+						"allOf",
+						[
+							"townHall"
+						],
+						[
+							"mageGuild2"
+						],
+						[
+							"citadel"
+						],
+						[
+							"blacksmith"
+						],
+						[
+							"dwellingLvl3"
+						],
+						[
+							"dwellingLvl4"
+						]
+					],
+					"bonuses": [
+						{
+							"type": "CREATURE_GROWTH",
+							"description": "Heroic Age %+d",
+							"subtype": "creatureLevel1",
+							"val": 3
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"description": "Heroic Age %+d",
+							"subtype": "creatureLevel2",
+							"val": 3
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"description": "Heroic Age %+d",
+							"subtype": "creatureLevel3",
+							"val": 1
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"description": "Heroic Age %+d",
+							"subtype": "creatureLevel4",
+							"val": 1
+						},
+						{
+							"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+							"val": 20,
+							"propagator": "PLAYER",
+							"stacking": "aomChiHeroicAge"
+						}
+					],
+					"configuration": {
+						"visitMode": "once",
+						"rewards": [
+							{
+								"message": "This town has entered the {Heroic Age}.\n\nGrowth of levels 1-2 +3, levels 3-4 +1 per week.\nStack experience gained by your units +20% (counted once for several towns).\nOpens the Engine Works and the Terracotta Pit."
+							}
+						]
+					},
+					"upgradeReplacesBonuses": true
+				},
+				"extraTownHall": {
+					"name": "Mythic Age",
+					"description": "Reached automatically when all buildings of this age stand in the town.\nGrowth of levels 1-2 +3, levels 3-4 +2 per week.\nStack experience gained by your units +20% (counted once for several towns).\nOpens the Qinghai Lake Shrine.\nNext is the {Wonder Age}: needs Capitol, Mage Guild Level 5, Imperial Academy, Resource Silo, Yinglong Pool.",
+					"mode": "auto",
+					"cost": {},
+					"upgrades": "horde2Upgr",
+					"requires": [
+						"allOf",
+						[
+							"cityHall"
+						],
+						[
+							"mageGuild3"
+						],
+						[
+							"castle"
+						],
+						[
+							"special1"
+						],
+						[
+							"anyOf",
+							[
+								"dwellingLvl5"
+							],
+							[
+								"dwellingLvl6"
+							]
+						],
+						[
+							"dwellingLvl7"
+						]
+					],
+					"bonuses": [
+						{
+							"type": "CREATURE_GROWTH",
+							"description": "Mythic Age %+d",
+							"subtype": "creatureLevel1",
+							"val": 3
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"description": "Mythic Age %+d",
+							"subtype": "creatureLevel2",
+							"val": 3
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"description": "Mythic Age %+d",
+							"subtype": "creatureLevel3",
+							"val": 2
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"description": "Mythic Age %+d",
+							"subtype": "creatureLevel4",
+							"val": 2
+						},
+						{
+							"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+							"val": 20,
+							"propagator": "PLAYER",
+							"stacking": "aomChiHeroicAge"
+						}
+					],
+					"configuration": {
+						"visitMode": "once",
+						"rewards": [
+							{
+								"message": "This town has entered the {Mythic Age}.\n\nGrowth of levels 1-2 +3, levels 3-4 +2 per week.\nStack experience gained by your units +20% (counted once for several towns).\nOpens the Qinghai Lake Shrine."
+							}
+						]
+					},
+					"upgradeReplacesBonuses": true
+				},
+				"extraCityHall": {
+					"name": "Wonder Age",
+					"description": "Reached automatically when all buildings of this age stand in the town.\nGrowth of levels 1-2 +3, levels 3-4 +2, level 5 +1 per week.\nStack experience gained by your units +20% (counted once for several towns).\nDefending units health +10%.",
+					"mode": "auto",
+					"cost": {},
+					"upgrades": "extraTownHall",
+					"requires": [
+						"allOf",
+						[
+							"capitol"
+						],
+						[
+							"mageGuild5"
+						],
+						[
+							"special2"
+						],
+						[
+							"resourceSilo"
+						],
+						[
+							"dwellingLvl8"
+						]
+					],
+					"bonuses": [
+						{
+							"type": "CREATURE_GROWTH",
+							"description": "Wonder Age %+d",
+							"subtype": "creatureLevel1",
+							"val": 3
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"description": "Wonder Age %+d",
+							"subtype": "creatureLevel2",
+							"val": 3
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"description": "Wonder Age %+d",
+							"subtype": "creatureLevel3",
+							"val": 2
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"description": "Wonder Age %+d",
+							"subtype": "creatureLevel4",
+							"val": 2
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"description": "Wonder Age %+d",
+							"subtype": "creatureLevel5",
+							"val": 1
+						},
+						{
+							"type": "CREATURE_GROWTH",
+							"description": "Wonder Age %+d",
+							"subtype": "creatureLevel6",
+							"val": 1
+						},
+						{
+							"type": "STACK_EXPERIENCE_GAIN_PERCENT",
+							"val": 20,
+							"propagator": "PLAYER",
+							"stacking": "aomChiHeroicAge"
+						},
+						{
+							"type": "STACK_HEALTH",
+							"val": 10,
+							"valueType": "PERCENT_TO_BASE"
+						}
+					],
+					"configuration": {
+						"visitMode": "once",
+						"rewards": [
+							{
+								"message": "This town has entered the {Wonder Age}.\n\nGrowth of levels 1-2 +3, levels 3-4 +2, level 5 +1 per week.\nStack experience gained by your units +20% (counted once for several towns).\nDefending units health +10%."
+							}
+						]
+					},
+					"upgradeReplacesBonuses": true
+				},
+				"special1": {
+					"name": "Temple of the Sovereigns",
+					"description": "The Temple of the Sovereigns blesses each visiting hero once by the patron he serves (click the temple in town):\nheroes of Fuxi Knowledge +1, of Nuwa Power +1, of Shennong Attack +1, other heroes Attack +1.\nFreeing the Four Fiends: a hero carrying a Fiend Seal frees it by clicking the temple (the seal stays), and the kingdom gains for good: Qiongqi - Shenzhou flyers Speed +1; Taowu - Shenzhou units Defense +1; Paoxiao - each Shenzhou town with this temple makes 500 more gold a day; Dijiang - Shenzhou units Morale +1. When all four are freed, Shenzhou level 5-6 dwellings grow +1 per week and Shenzhou heroes learn {Command the Four Fiends}. The Seal of the Fiends frees all four at once.\nThe statues of the Three Sovereigns stand on the marble of the Qilin Terrace, which must be built first.",
+					"cost": {
+						"gold": 2000,
+						"wood": 5,
+						"ore": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"mageGuild1"
+						],
+						[
+							"dwellingLvl6"
+						]
+					],
+					"configuration": {
+						"visitMode": "unlimited",
+						"selectMode": "selectAll",
+						"rewards": [
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomChiFuxiClass"
+									]
+								},
+								"message": "You burn incense before the statue of Fuxi, and he teaches you the reason of the trigrams. (Knowledge +1, once per hero)",
+								"bonuses": [
+									{
+										"type": "PRIMARY_SKILL",
+										"subtype": "knowledge",
+										"val": 1,
+										"duration": "PERMANENT",
+										"stacking": "aomChiTempleBless"
+									}
+								]
+							},
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomChiNuwaClass"
+									]
+								},
+								"message": "You burn incense before the statue of Nuwa, and she grants you the power of creation. (Power +1, once per hero)",
+								"bonuses": [
+									{
+										"type": "PRIMARY_SKILL",
+										"subtype": "spellpower",
+										"val": 1,
+										"duration": "PERMANENT",
+										"stacking": "aomChiTempleBless"
+									}
+								]
+							},
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomChiShennongClass"
+									]
+								},
+								"message": "You burn incense before the statue of Shennong, and he grants you the courage of the hundred herbs. (Attack +1, once per hero)",
+								"bonuses": [
+									{
+										"type": "PRIMARY_SKILL",
+										"subtype": "attack",
+										"val": 1,
+										"duration": "PERMANENT",
+										"stacking": "aomChiTempleBless"
+									}
+								]
+							},
+							{
+								"limiter": {
+									"noneOf": [
+										{
+											"heroClasses": [
+												"aomChiFuxiClass",
+												"aomChiNuwaClass",
+												"aomChiShennongClass"
+											]
+										}
+									]
+								},
+								"message": "The statues of the Three Sovereigns gaze silently down at you, and the incense smoke lifts your spirit. (Attack +1, once per hero)",
+								"bonuses": [
+									{
+										"type": "PRIMARY_SKILL",
+										"subtype": "attack",
+										"val": 1,
+										"duration": "PERMANENT",
+										"stacking": "aomChiTempleBless"
+									}
+								]
+							},
+							{
+								"limiter": {
+									"artifacts": [
+										{
+											"type": "aomChiSealQiongqi"
+										}
+									]
+								},
+								"message": "You lay the Qiongqi Seal before the statues; one by one its sealing lines fade, and Qiongqi bows its head. Its strength now serves the kingdom: Shenzhou flyers Speed +1. (You keep the seal)",
+								"playerBonuses": [
+									{
+										"type": "STACKS_SPEED",
+										"val": 1,
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											"CREATURES_ONLY",
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "FLYING"
+											}
+										],
+										"stacking": "aomChiUnsealQiongqi"
+									},
+									{
+										"type": "AOM_CHI_UNSEAL_QIONGQI",
+										"val": 1,
+										"stacking": "aomChiMarkQiongqi"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Four Fiends freed %+d",
+										"val": 1,
+										"subtype": "creatureLevel5",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_QIONGQI"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_TAOWU"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_PAOXIAO"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_DIJIANG"
+											}
+										],
+										"stacking": "aomChiSixiongGrowth5"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Four Fiends freed %+d",
+										"val": 1,
+										"subtype": "creatureLevel6",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_QIONGQI"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_TAOWU"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_PAOXIAO"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_DIJIANG"
+											}
+										],
+										"stacking": "aomChiSixiongGrowth6"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Four Fiends freed %+d",
+										"val": 1,
+										"subtype": "creatureLevel7",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_QIONGQI"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_TAOWU"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_PAOXIAO"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_DIJIANG"
+											}
+										],
+										"stacking": "aomChiSixiongGrowth7"
+									},
+									{
+										"type": "SPELL",
+										"subtype": "aomChiSixiong",
+										"val": 0,
+										"addInfo": true,
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_QIONGQI"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_TAOWU"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_PAOXIAO"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_DIJIANG"
+											}
+										],
+										"stacking": "aomChiSixiongSpell"
+									}
+								]
+							},
+							{
+								"limiter": {
+									"artifacts": [
+										{
+											"type": "aomChiSealTaowu"
+										}
+									]
+								},
+								"message": "You lay the Taowu Seal before the statues; one by one its sealing lines fade, and Taowu bows its head. Its strength now serves the kingdom: Shenzhou units Defense +1. (You keep the seal)",
+								"playerBonuses": [
+									{
+										"type": "PRIMARY_SKILL",
+										"subtype": "defence",
+										"val": 1,
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											"CREATURES_ONLY"
+										],
+										"stacking": "aomChiUnsealTaowu"
+									},
+									{
+										"type": "AOM_CHI_UNSEAL_TAOWU",
+										"val": 1,
+										"stacking": "aomChiMarkTaowu"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Four Fiends freed %+d",
+										"val": 1,
+										"subtype": "creatureLevel5",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_QIONGQI"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_TAOWU"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_PAOXIAO"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_DIJIANG"
+											}
+										],
+										"stacking": "aomChiSixiongGrowth5"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Four Fiends freed %+d",
+										"val": 1,
+										"subtype": "creatureLevel6",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_QIONGQI"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_TAOWU"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_PAOXIAO"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_DIJIANG"
+											}
+										],
+										"stacking": "aomChiSixiongGrowth6"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Four Fiends freed %+d",
+										"val": 1,
+										"subtype": "creatureLevel7",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_QIONGQI"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_TAOWU"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_PAOXIAO"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_DIJIANG"
+											}
+										],
+										"stacking": "aomChiSixiongGrowth7"
+									},
+									{
+										"type": "SPELL",
+										"subtype": "aomChiSixiong",
+										"val": 0,
+										"addInfo": true,
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_QIONGQI"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_TAOWU"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_PAOXIAO"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_DIJIANG"
+											}
+										],
+										"stacking": "aomChiSixiongSpell"
+									}
+								]
+							},
+							{
+								"limiter": {
+									"artifacts": [
+										{
+											"type": "aomChiSealPaoxiao"
+										}
+									]
+								},
+								"message": "You lay the Paoxiao Seal before the statues; one by one its sealing lines fade, and Paoxiao bows its head. Its strength now serves the kingdom: each Shenzhou town with a Temple of the Sovereigns makes 500 more gold a day. (You keep the seal)",
+								"playerBonuses": [
+									{
+										"type": "GENERATE_RESOURCE",
+										"subtype": "gold",
+										"val": 500,
+										"limiters": [
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_TEMPLE_HERE"
+											}
+										],
+										"stacking": "aomChiUnsealPaoxiao"
+									},
+									{
+										"type": "AOM_CHI_UNSEAL_PAOXIAO",
+										"val": 1,
+										"stacking": "aomChiMarkPaoxiao"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Four Fiends freed %+d",
+										"val": 1,
+										"subtype": "creatureLevel5",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_QIONGQI"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_TAOWU"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_PAOXIAO"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_DIJIANG"
+											}
+										],
+										"stacking": "aomChiSixiongGrowth5"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Four Fiends freed %+d",
+										"val": 1,
+										"subtype": "creatureLevel6",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_QIONGQI"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_TAOWU"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_PAOXIAO"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_DIJIANG"
+											}
+										],
+										"stacking": "aomChiSixiongGrowth6"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Four Fiends freed %+d",
+										"val": 1,
+										"subtype": "creatureLevel7",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_QIONGQI"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_TAOWU"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_PAOXIAO"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_DIJIANG"
+											}
+										],
+										"stacking": "aomChiSixiongGrowth7"
+									},
+									{
+										"type": "SPELL",
+										"subtype": "aomChiSixiong",
+										"val": 0,
+										"addInfo": true,
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_QIONGQI"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_TAOWU"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_PAOXIAO"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_DIJIANG"
+											}
+										],
+										"stacking": "aomChiSixiongSpell"
+									}
+								]
+							},
+							{
+								"limiter": {
+									"artifacts": [
+										{
+											"type": "aomChiSealDijiang"
+										}
+									]
+								},
+								"message": "You lay the Dijiang Seal before the statues; one by one its sealing lines fade, and Dijiang bows its head. Its strength now serves the kingdom: Shenzhou units Morale +1. (You keep the seal)",
+								"playerBonuses": [
+									{
+										"type": "MORALE",
+										"val": 1,
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											"CREATURES_ONLY"
+										],
+										"stacking": "aomChiUnsealDijiang"
+									},
+									{
+										"type": "AOM_CHI_UNSEAL_DIJIANG",
+										"val": 1,
+										"stacking": "aomChiMarkDijiang"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Four Fiends freed %+d",
+										"val": 1,
+										"subtype": "creatureLevel5",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_QIONGQI"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_TAOWU"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_PAOXIAO"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_DIJIANG"
+											}
+										],
+										"stacking": "aomChiSixiongGrowth5"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Four Fiends freed %+d",
+										"val": 1,
+										"subtype": "creatureLevel6",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_QIONGQI"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_TAOWU"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_PAOXIAO"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_DIJIANG"
+											}
+										],
+										"stacking": "aomChiSixiongGrowth6"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Four Fiends freed %+d",
+										"val": 1,
+										"subtype": "creatureLevel7",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_QIONGQI"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_TAOWU"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_PAOXIAO"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_DIJIANG"
+											}
+										],
+										"stacking": "aomChiSixiongGrowth7"
+									},
+									{
+										"type": "SPELL",
+										"subtype": "aomChiSixiong",
+										"val": 0,
+										"addInfo": true,
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_QIONGQI"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_TAOWU"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_PAOXIAO"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_DIJIANG"
+											}
+										],
+										"stacking": "aomChiSixiongSpell"
+									}
+								]
+							},
+							{
+								"limiter": {
+									"artifacts": [
+										{
+											"type": "aomChiZhenxiongxi"
+										}
+									]
+								},
+								"message": "You lay the Seal of the Fiends before the statues; the sealing lines on its four knobs fade together, and the Four Fiends bow: Shenzhou flyers Speed +1, Shenzhou units Defense +1 and Morale +1, each Shenzhou town with a Temple of the Sovereigns makes 500 more gold a day; with all four freed, Shenzhou level 5-6 dwellings grow +1 per week and Shenzhou heroes learn {Command the Four Fiends}. (You keep the seal)",
+								"playerBonuses": [
+									{
+										"type": "STACKS_SPEED",
+										"val": 1,
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											"CREATURES_ONLY",
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "FLYING"
+											}
+										],
+										"stacking": "aomChiUnsealQiongqi"
+									},
+									{
+										"type": "AOM_CHI_UNSEAL_QIONGQI",
+										"val": 1,
+										"stacking": "aomChiMarkQiongqi"
+									},
+									{
+										"type": "PRIMARY_SKILL",
+										"subtype": "defence",
+										"val": 1,
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											"CREATURES_ONLY"
+										],
+										"stacking": "aomChiUnsealTaowu"
+									},
+									{
+										"type": "AOM_CHI_UNSEAL_TAOWU",
+										"val": 1,
+										"stacking": "aomChiMarkTaowu"
+									},
+									{
+										"type": "GENERATE_RESOURCE",
+										"subtype": "gold",
+										"val": 500,
+										"limiters": [
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_TEMPLE_HERE"
+											}
+										],
+										"stacking": "aomChiUnsealPaoxiao"
+									},
+									{
+										"type": "AOM_CHI_UNSEAL_PAOXIAO",
+										"val": 1,
+										"stacking": "aomChiMarkPaoxiao"
+									},
+									{
+										"type": "MORALE",
+										"val": 1,
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											"CREATURES_ONLY"
+										],
+										"stacking": "aomChiUnsealDijiang"
+									},
+									{
+										"type": "AOM_CHI_UNSEAL_DIJIANG",
+										"val": 1,
+										"stacking": "aomChiMarkDijiang"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Four Fiends freed %+d",
+										"val": 1,
+										"subtype": "creatureLevel5",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_QIONGQI"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_TAOWU"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_PAOXIAO"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_DIJIANG"
+											}
+										],
+										"stacking": "aomChiSixiongGrowth5"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Four Fiends freed %+d",
+										"val": 1,
+										"subtype": "creatureLevel6",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_QIONGQI"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_TAOWU"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_PAOXIAO"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_DIJIANG"
+											}
+										],
+										"stacking": "aomChiSixiongGrowth6"
+									},
+									{
+										"type": "CREATURE_GROWTH",
+										"description": "Four Fiends freed %+d",
+										"val": 1,
+										"subtype": "creatureLevel7",
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_QIONGQI"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_TAOWU"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_PAOXIAO"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_DIJIANG"
+											}
+										],
+										"stacking": "aomChiSixiongGrowth7"
+									},
+									{
+										"type": "SPELL",
+										"subtype": "aomChiSixiong",
+										"val": 0,
+										"addInfo": true,
+										"limiters": [
+											"allOf",
+											{
+												"type": "FACTION_LIMITER",
+												"faction": "aomChinese"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_QIONGQI"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_TAOWU"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_PAOXIAO"
+											},
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_UNSEAL_DIJIANG"
+											}
+										],
+										"stacking": "aomChiSixiongSpell"
+									}
+								]
+							}
+						],
+						"onEmptyMessage": "The statues of the Three Sovereigns gaze silently down at you. (Each hero is blessed only once; bring a Fiend Seal to free it here.)"
+					},
+					"manualHeroVisit": true,
+					"bonuses": [
+						{
+							"type": "AOM_CHI_TEMPLE_HERE",
+							"val": 1,
+							"hidden": true,
+							"stacking": "aomChiTempleHere"
+						}
+					]
+				},
+				"special2": {
+					"name": "Imperial Academy",
+					"description": "Descent: while a hero is in town, a veteran at stack experience level 5 can be invested as a hero unit in the upgrade window, paying twice the difference in cost; by the patron of the leading hero, two choices per line:\nDao Swordsman line: Wen Zhong or Huang Tianhua (Fuxi), Nezha or Limu (Nuwa), Julingshen or Chiyou (Shennong);\nFire Archer line: Jiang Ziya or Cangjie (Fuxi), Li Jing or Shiji (Nuwa), Yang Jian or Hou Yi (Shennong).",
+					"cost": {
+						"gold": 2500,
+						"wood": 5,
+						"ore": 5
+					},
+					"requires": [
+						"horde2"
+					],
+					"bonuses": [
+						{
+							"type": "SPECIAL_UPGRADE",
+							"val": 100,
+							"addInfo": "aomChiWenZhong",
+							"propagator": "TOWN_AND_VISITOR",
+							"limiters": [
+								[
+									"allOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomChiSwordsman",
+										"includeUpgrades": true
+									},
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 5
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_CHI_GOD_FUXI"
+									}
+								]
+							],
+							"description": "{Descent}\nCan descend as a god in the\nAcademy upgrade window"
+						},
+						{
+							"type": "SPECIAL_UPGRADE",
+							"val": 100,
+							"addInfo": "aomChiJiangZiya",
+							"propagator": "TOWN_AND_VISITOR",
+							"limiters": [
+								[
+									"allOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomChiFireArcher",
+										"includeUpgrades": true
+									},
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 5
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_CHI_GOD_FUXI"
+									}
+								]
+							],
+							"description": "{Descent}\nCan descend as a god in the\nAcademy upgrade window"
+						},
+						{
+							"type": "SPECIAL_UPGRADE",
+							"val": 100,
+							"addInfo": "aomChiNezha",
+							"propagator": "TOWN_AND_VISITOR",
+							"limiters": [
+								[
+									"allOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomChiSwordsman",
+										"includeUpgrades": true
+									},
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 5
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_CHI_GOD_NUWA"
+									}
+								]
+							],
+							"description": "{Descent}\nCan descend as a god in the\nAcademy upgrade window"
+						},
+						{
+							"type": "SPECIAL_UPGRADE",
+							"val": 100,
+							"addInfo": "aomChiLiJing",
+							"propagator": "TOWN_AND_VISITOR",
+							"limiters": [
+								[
+									"allOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomChiFireArcher",
+										"includeUpgrades": true
+									},
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 5
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_CHI_GOD_NUWA"
+									}
+								]
+							],
+							"description": "{Descent}\nCan descend as a god in the\nAcademy upgrade window"
+						},
+						{
+							"type": "SPECIAL_UPGRADE",
+							"val": 100,
+							"addInfo": "aomChiJulingshen",
+							"propagator": "TOWN_AND_VISITOR",
+							"limiters": [
+								[
+									"allOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomChiSwordsman",
+										"includeUpgrades": true
+									},
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 5
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_CHI_GOD_SHENNONG"
+									}
+								]
+							],
+							"description": "{Descent}\nCan descend as a god in the\nAcademy upgrade window"
+						},
+						{
+							"type": "SPECIAL_UPGRADE",
+							"val": 100,
+							"addInfo": "aomChiYangJian",
+							"propagator": "TOWN_AND_VISITOR",
+							"limiters": [
+								[
+									"allOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomChiFireArcher",
+										"includeUpgrades": true
+									},
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 5
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_CHI_GOD_SHENNONG"
+									}
+								]
+							],
+							"description": "{Descent}\nCan descend as a god in the\nAcademy upgrade window"
+						},
+						{
+							"type": "SPECIAL_UPGRADE",
+							"val": 100,
+							"addInfo": "aomChiHuangTianhua",
+							"propagator": "TOWN_AND_VISITOR",
+							"limiters": [
+								[
+									"allOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomChiSwordsman",
+										"includeUpgrades": true
+									},
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 5
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_CHI_GOD_FUXI"
+									}
+								]
+							],
+							"description": "{Descent}\nCan descend as a god in the\nAcademy upgrade window"
+						},
+						{
+							"type": "SPECIAL_UPGRADE",
+							"val": 100,
+							"addInfo": "aomChiCangjie",
+							"propagator": "TOWN_AND_VISITOR",
+							"limiters": [
+								[
+									"allOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomChiFireArcher",
+										"includeUpgrades": true
+									},
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 5
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_CHI_GOD_FUXI"
+									}
+								]
+							],
+							"description": "{Descent}\nCan descend as a god in the\nAcademy upgrade window"
+						},
+						{
+							"type": "SPECIAL_UPGRADE",
+							"val": 100,
+							"addInfo": "aomChiLimu",
+							"propagator": "TOWN_AND_VISITOR",
+							"limiters": [
+								[
+									"allOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomChiSwordsman",
+										"includeUpgrades": true
+									},
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 5
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_CHI_GOD_NUWA"
+									}
+								]
+							],
+							"description": "{Descent}\nCan descend as a god in the\nAcademy upgrade window"
+						},
+						{
+							"type": "SPECIAL_UPGRADE",
+							"val": 100,
+							"addInfo": "aomChiShiji",
+							"propagator": "TOWN_AND_VISITOR",
+							"limiters": [
+								[
+									"allOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomChiFireArcher",
+										"includeUpgrades": true
+									},
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 5
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_CHI_GOD_NUWA"
+									}
+								]
+							],
+							"description": "{Descent}\nCan descend as a god in the\nAcademy upgrade window"
+						},
+						{
+							"type": "SPECIAL_UPGRADE",
+							"val": 100,
+							"addInfo": "aomChiChiyou",
+							"propagator": "TOWN_AND_VISITOR",
+							"limiters": [
+								[
+									"allOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomChiSwordsman",
+										"includeUpgrades": true
+									},
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 5
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_CHI_GOD_SHENNONG"
+									}
+								]
+							],
+							"description": "{Descent}\nCan descend as a god in the\nAcademy upgrade window"
+						},
+						{
+							"type": "SPECIAL_UPGRADE",
+							"val": 100,
+							"addInfo": "aomChiHouyi",
+							"propagator": "TOWN_AND_VISITOR",
+							"limiters": [
+								[
+									"allOf",
+									{
+										"type": "CREATURE_TYPE_LIMITER",
+										"creature": "aomChiFireArcher",
+										"includeUpgrades": true
+									},
+									{
+										"type": "EXPERIENCE_RANK_LIMITER",
+										"minRank": 5
+									},
+									{
+										"type": "HAS_ANOTHER_BONUS_LIMITER",
+										"bonusType": "AOM_CHI_GOD_SHENNONG"
+									}
+								]
+							],
+							"description": "{Descent}\nCan descend as a god in the\nAcademy upgrade window"
+						}
+					]
+				},
+				"special3": {
+					"name": "Engine Works",
+					"description": "The Engine Works builds 2 Axe Carts a week, 1000 gold and 1 wood each, which visiting heroes can buy.\nIn a siege the Axe Cart batters gates, walls, towers and the keep like a ram.\nClick the Engine Works with a hero in town to buy.",
+					"cost": {
+						"gold": 2000,
+						"wood": 10,
+						"ore": 5
+					},
+					"requires": [
+						"allOf",
+						[
+							"horde2Upgr"
+						],
+						[
+							"blacksmith"
+						]
+					],
+					"manualHeroVisit": true,
+					"configuration": {
+						"visitMode": "once",
+						"resetParameters": {
+							"days": 7,
+							"visitors": true,
+							"rewards": true
+						},
+						"selectMode": "selectPlayer",
+						"onSelectMessage": "The Engine Works has 2 Axe Carts ready this week, 1000 gold and 1 wood each. How many will you buy?",
+						"onVisitedMessage": "The carts of this week are sold out. Come back next week.",
+						"onEmptyMessage": "You don't have enough gold or wood, or there is no free slot in your army.",
+						"rewards": [
+							{
+								"limiter": {
+									"resources": {
+										"gold": 1000,
+										"wood": 1
+									},
+									"canReceiveCreatures": [
+										{
+											"type": "aomChiAxeCart",
+											"amount": 1
+										}
+									]
+								},
+								"resources": {
+									"gold": -1000,
+									"wood": -1
+								},
+								"creatures": [
+									{
+										"type": "aomChiAxeCart",
+										"amount": 1
+									}
+								],
+								"message": "The craftsmen of the Engine Works hand you 1 Axe Cart."
+							},
+							{
+								"limiter": {
+									"resources": {
+										"gold": 2000,
+										"wood": 2
+									},
+									"canReceiveCreatures": [
+										{
+											"type": "aomChiAxeCart",
+											"amount": 2
+										}
+									]
+								},
+								"resources": {
+									"gold": -2000,
+									"wood": -2
+								},
+								"creatures": [
+									{
+										"type": "aomChiAxeCart",
+										"amount": 2
+									}
+								],
+								"message": "The craftsmen of the Engine Works hand you 2 Axe Carts."
+							}
+						]
+					}
+				},
+				"special4": {
+					"name": "Terracotta Pit",
+					"description": "When this town is attacked, the Terracotta Riders in the pit ride out to defend it: 6 with a Fort, 10 with a Citadel, 14 with a Castle.\nThey are summoned, and go back into the pit after the siege.",
+					"cost": {
+						"gold": 3000,
+						"ore": 10
+					},
+					"requires": [
+						"horde2Upgr"
+					],
+					"bonuses": [
+						{
+							"type": "BATTLE_EVENT_TRIGGER",
+							"subtype": "aomChiTerracottaPit",
+							"val": 1,
+							"valueType": "BASE_NUMBER",
+							"hidden": true,
+							"propagator": "TOWN_AND_VISITOR",
+							"stacking": "aomChiTerracottaPit"
+						}
+					]
+				},
+				"horde1Upgr": {
+					"name": "Qinghai Lake Shrine",
+					"mode": "normal",
+					"description": "A Shenzhou hero's first visit each week brings the lake god's blessing: in the next battle the Way of the Three Sovereigns counts one tier higher (Basic if not learned; at Expert the Three Sovereigns descend in round 2 instead).",
+					"cost": {
+						"gold": 3000,
+						"crystal": 5,
+						"gems": 5
+					},
+					"requires": [
+						"extraTownHall"
+					],
+					"configuration": {
+						"visitMode": "hero",
+						"resetParameters": {
+							"days": 7,
+							"visitors": true,
+							"rewards": false
+						},
+						"rewards": [
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomChiFuxiClass",
+										"aomChiNuwaClass",
+										"aomChiShennongClass"
+									]
+								},
+								"message": "A white mist rises from the lake and the lake god's whisper echoes in your ears. In the next battle the Way of the Three Sovereigns counts one tier higher.",
+								"bonuses": [
+									{
+										"type": "AOM_CHI_SH_LV",
+										"val": 1,
+										"valueType": "BASE_NUMBER",
+										"hidden": true,
+										"duration": "ONE_BATTLE",
+										"stacking": "aomChiShrine"
+									}
+								]
+							},
+							{
+								"message": "The lake lies still. The lake god favors only heroes who serve the Three Sovereigns."
+							}
+						]
+					}
+				},
+				"grail": {
+					"name": "Central Pillar of Heaven",
+					"description": "The Central Pillar of Heaven adds 5000 gold per day and increases creature growth by 50%.\nThree Teachings in One: besides their own line, all your Shenzhou heroes get the lowest tier of the other two lines - Fuxi line saves from death once, Nuwa line also counts a line for each trigram, Shennong line summons one of the Four Symbols when two mansions are lit.\nHeroes of the Shenzhou classes who visit learn {Pillar of Heaven}: once per battle, without a spellbook, the pillar is planted in the middle of the field and your units take their stand.\nInvestiture: a hero of the Shenzhou classes may come once a week to be invested in a post of the Ministry of Thunder (Attack +2), of Fire (Spell Power +2), of the Dipper (Morale and Luck +1) or of Plague (in battle the enemy loses 5% health each round), for one week.",
+					"bonuses": [
+						{
+							"type": "AOM_CHI_SANJIAO",
+							"val": 1,
+							"valueType": "BASE_NUMBER",
+							"propagator": "PLAYER",
+							"stacking": "aomChiSanjiao"
+						}
+					],
+					"configuration": {
+						"visitMode": "hero",
+						"selectMode": "selectPlayer",
+						"resetParameters": {
+							"weeks": 1,
+							"visitors": true,
+							"rewards": true
+						},
+						"onSelectMessage": "You climb the Central Pillar of Heaven and see the four turtle legs holding up the sky, the Yinglong on the pillar slowly turning, and you learn the spell that calls the pillar down. (Learned Pillar of Heaven)\nUnder the pillar the List of Gods unrolls again: which ministry will invest you this week?\nThunder: Attack +2\nFire: Spell Power +2\nDipper: Morale +1, Luck +1\nPlague: in battle enemy units lose 5% health each round\n(Takes effect at once until the end of the week; see the hero screen.)",
+						"onVisitedMessage": "You have already been invested this week. Come back next week.",
+						"onEmptyMessage": "The Yinglong on the pillar answers only heroes of Shenzhou.",
+						"rewards": [
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomChiFuxiClass",
+										"aomChiNuwaClass",
+										"aomChiShennongClass"
+									]
+								},
+								"message": "You are invested as a god of the Ministry of Thunder: Attack +2 this week.",
+								"spells": ["aomChiFsLei"],
+								"bonuses": [
+									{
+										"type": "PRIMARY_SKILL",
+										"val": 2,
+										"duration": "ONE_WEEK",
+										"subtype": "attack"
+									},
+									{
+										"type": "SPELL",
+										"subtype": "aomChiTianzhu",
+										"val": 0,
+										"addInfo": true,
+										"duration": "PERMANENT",
+										"stacking": "aomChiTianzhuLearn"
+									}
+								]
+							},
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomChiFuxiClass",
+										"aomChiNuwaClass",
+										"aomChiShennongClass"
+									]
+								},
+								"message": "You are invested as a god of the Ministry of Fire: Spell Power +2 this week.",
+								"spells": ["aomChiFsHuo"],
+								"bonuses": [
+									{
+										"type": "PRIMARY_SKILL",
+										"val": 2,
+										"duration": "ONE_WEEK",
+										"subtype": "spellpower"
+									},
+									{
+										"type": "SPELL",
+										"subtype": "aomChiTianzhu",
+										"val": 0,
+										"addInfo": true,
+										"duration": "PERMANENT",
+										"stacking": "aomChiTianzhuLearn"
+									}
+								]
+							},
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomChiFuxiClass",
+										"aomChiNuwaClass",
+										"aomChiShennongClass"
+									]
+								},
+								"message": "You are invested as a god of the Ministry of the Dipper: Morale +1, Luck +1 this week.",
+								"spells": [
+									"aomChiFsDou"
+								],
+								"bonuses": [
+									{
+										"type": "AOM_CHI_DOU",
+										"val": 1,
+										"duration": "ONE_WEEK",
+										"hidden": true,
+										"stacking": "aomChiFsDou"
+									},
+									{
+										"type": "SPELL",
+										"subtype": "aomChiTianzhu",
+										"val": 0,
+										"addInfo": true,
+										"duration": "PERMANENT",
+										"stacking": "aomChiTianzhuLearn"
+									}
+								],
+								"playerBonuses": [
+									{
+										"type": "MORALE",
+										"val": 1,
+										"duration": "ONE_WEEK",
+										"limiters": [
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_DOU"
+											}
+										],
+										"stacking": "aomChiFsDouMorale"
+									},
+									{
+										"type": "LUCK",
+										"val": 1,
+										"duration": "ONE_WEEK",
+										"limiters": [
+											{
+												"type": "HAS_ANOTHER_BONUS_LIMITER",
+												"bonusType": "AOM_CHI_DOU"
+											}
+										],
+										"stacking": "aomChiFsDouLuck"
+									}
+								]
+							},
+							{
+								"limiter": {
+									"heroClasses": [
+										"aomChiFuxiClass",
+										"aomChiNuwaClass",
+										"aomChiShennongClass"
+									]
+								},
+								"message": "You are invested as a god of the Ministry of Plague: this week enemy units lose 5% health each round in battle.",
+								"spells": ["aomChiFsWen"],
+								"bonuses": [
+									{
+										"type": "AOM_CHI_PLAGUE",
+										"val": 5,
+										"duration": "ONE_WEEK",
+										"hidden": true
+									},
+									{
+										"type": "BATTLE_EVENT_TRIGGER",
+										"val": 5,
+										"duration": "ONE_WEEK",
+										"subtype": "aomChiPlague",
+										"valueType": "BASE_NUMBER",
+										"hidden": true,
+										"stacking": "aomChiPlague"
+									},
+									{
+										"type": "SPELL",
+										"subtype": "aomChiTianzhu",
+										"val": 0,
+										"addInfo": true,
+										"duration": "PERMANENT",
+										"stacking": "aomChiTianzhuLearn"
+									}
+								]
+							}
+						]
+					}
+				}
+			},
+			"guildSpells": {
+				"aomChiGpPeach": 20,
+				"aomChiGpClay": 20,
+				"aomChiGpField": 20,
+				"aomChiGpThunder": 20,
+				"aomChiGpEarthWall": 20,
+				"aomChiGpVanish": 20,
+				"aomChiGpForest": 20,
+				"aomChiGpDrought": 20,
+				"aomChiGpFei": 20,
+				"aomChiGpFlood": 20,
+				"aomChiGpPrairie": 20,
+				"aomChiGpYinglong": 20,
+				"summonBoat": 4,
+				"scuttleBoat": 5,
+				"visions": 2,
+				"viewEarth": 3,
+				"disguise": 2,
+				"viewAir": 3,
+				"fly": 11,
+				"waterWalk": 10,
+				"dimensionDoor": 11,
+				"townPortal": 10,
+				"quicksand": 5,
+				"landMine": 8,
+				"forceField": 5,
+				"fireWall": 4,
+				"earthquake": 5,
+				"magicArrow": 30,
+				"iceBolt": 35,
+				"lightningBolt": 19,
+				"implosion": 10,
+				"chainLightning": 10,
+				"frostRing": 16,
+				"fireball": 8,
+				"inferno": 5,
+				"meteorShower": 10,
+				"destroyUndead": 9,
+				"shield": 6,
+				"airShield": 7,
+				"fireShield": 5,
+				"protectAir": 2,
+				"protectFire": 3,
+				"protectWater": 3,
+				"protectEarth": 4,
+				"antiMagic": 9,
+				"dispel": 10,
+				"magicMirror": 10,
+				"cure": 8,
+				"resurrection": 10,
+				"bless": 7,
+				"curse": 1,
+				"precision": 5,
+				"weakness": 2,
+				"stoneSkin": 7,
+				"disruptingRay": 5,
+				"prayer": 7,
+				"mirth": 4,
+				"sorrow": 5,
+				"fortune": 5,
+				"misfortune": 4,
+				"haste": 7,
+				"slow": 8,
+				"slayer": 5,
+				"frenzy": 5,
+				"counterstrike": 7,
+				"berserk": 5,
+				"hypnotize": 5,
+				"forgetfulness": 7,
+				"blind": 4,
+				"teleport": 8,
+				"removeObstacle": 5,
+				"clone": 7,
+				"earthElemental": 10,
+				"waterElemental": 10,
+				"airElemental": 5
+			},
+			"siege": {
+				"shooter": "aomChiFireArcher",
+				"imagePrefix": "aom/chi/siege/SgCh",
+				"gate": {
+					"arch": {
+						"x": 477,
+						"y": 238
+					},
+					"gate": {
+						"x": 399,
+						"y": 274
+					}
+				},
+				"moat": {
+					"bank": {
+						"x": 403,
+						"y": 80
+					},
+					"moat": {
+						"x": 410,
+						"y": 90
+					}
+				},
+				"static": {
+					"background": {
+						"x": 600,
+						"y": 49
+					},
+					"bottom": {
+						"x": 512,
+						"y": 347
+					},
+					"top": {
+						"x": 489,
+						"y": 79
+					}
+				},
+				"towers": {
+					"bottom": {
+						"battlement": {
+							"x": 602,
+							"y": 500
+						},
+						"creature": {
+							"x": 394,
+							"y": 299
+						},
+						"tower": {
+							"x": 602,
+							"y": 500
+						}
+					},
+					"keep": {
+						"battlement": {
+							"x": 720,
+							"y": 158
+						},
+						"creature": {
+							"x": 526,
+							"y": -29
+						},
+						"tower": {
+							"x": 720,
+							"y": 158
+						}
+					},
+					"top": {
+						"battlement": {
+							"x": 557,
+							"y": 24
+						},
+						"creature": {
+							"x": 342,
+							"y": -187
+						},
+						"tower": {
+							"x": 569,
+							"y": 35
+						}
+					}
+				},
+				"walls": {
+					"bottom": {
+						"x": 528,
+						"y": 350
+					},
+					"bottomMid": {
+						"x": 469,
+						"y": 291
+					},
+					"upper": {
+						"x": 524,
+						"y": 32
+					},
+					"upperMid": {
+						"x": 470,
+						"y": 127
+					}
+				},
+				"towerIconSmall": "aom/chi/town/icons/tower-small.png",
+				"towerIconLarge": "aom/chi/town/icons/tower-large.png"
+			},
+			"structures": {
+				"villageHall": {
+					"animation": "aom/chi/town/villageHall.json",
+					"area": "aom/chi/town/area/villageHall.png",
+					"border": "aom/chi/town/border/villageHall.png",
+					"x": 384,
+					"y": 128,
+					"z": 192
+				},
+				"townHall": {
+					"animation": "aom/chi/town/townHall.json",
+					"area": "aom/chi/town/area/townHall.png",
+					"border": "aom/chi/town/border/townHall.png",
+					"x": 371,
+					"y": 120,
+					"z": 193
+				},
+				"cityHall": {
+					"animation": "aom/chi/town/cityHall.json",
+					"area": "aom/chi/town/area/cityHall.png",
+					"border": "aom/chi/town/border/cityHall.png",
+					"x": 365,
+					"y": 115,
+					"z": 200
+				},
+				"capitol": {
+					"animation": "aom/chi/town/capitol.json",
+					"area": "aom/chi/town/area/capitol.png",
+					"border": "aom/chi/town/border/capitol.png",
+					"x": 364,
+					"y": 121,
+					"z": 199
+				},
+				"fort": {
+					"animation": "aom/chi/town/fort.json",
+					"area": "aom/chi/town/area/fort.png",
+					"border": "aom/chi/town/border/fort.png",
+					"x": 332,
+					"y": 85,
+					"z": 123
+				},
+				"citadel": {
+					"animation": "aom/chi/town/citadel.json",
+					"area": "aom/chi/town/area/citadel.png",
+					"border": "aom/chi/town/border/citadel.png",
+					"x": 332,
+					"y": 49,
+					"z": 123
+				},
+				"castle": {
+					"animation": "aom/chi/town/castle.json",
+					"area": "aom/chi/town/area/castle.png",
+					"border": "aom/chi/town/border/castle.png",
+					"x": 332,
+					"y": 47,
+					"z": 123
+				},
+				"tavern": {
+					"animation": "aom/chi/town/tavern.json",
+					"area": "aom/chi/town/area/tavern.png",
+					"border": "aom/chi/town/border/tavern.png",
+					"x": 322,
+					"y": 277,
+					"z": 349
+				},
+				"blacksmith": {
+					"animation": "aom/chi/town/blacksmith.json",
+					"area": "aom/chi/town/area/blacksmith.png",
+					"border": "aom/chi/town/border/blacksmith.png",
+					"x": 464,
+					"y": 264,
+					"z": 341
+				},
+				"marketplace": {
+					"animation": "aom/chi/town/marketplace.json",
+					"area": "aom/chi/town/area/marketplace.png",
+					"border": "aom/chi/town/border/marketplace.png",
+					"x": 500,
+					"y": 219,
+					"z": 270
+				},
+				"resourceSilo": {
+					"animation": "aom/chi/town/resourceSilo.json",
+					"area": "aom/chi/town/area/resourceSilo.png",
+					"border": "aom/chi/town/border/resourceSilo.png",
+					"x": 552,
+					"y": 276,
+					"z": 329
+				},
+				"shipyard": {
+					"animation": "aom/chi/town/shipyard.json",
+					"area": "aom/chi/town/area/shipyard.png",
+					"border": "aom/chi/town/border/shipyard.png",
+					"x": 89,
+					"y": 282,
+					"z": 373
+				},
+				"ship": {
+					"animation": "aom/chi/town/ship.json",
+					"area": "aom/chi/town/area/ship.png",
+					"border": "aom/chi/town/border/ship.png",
+					"x": 89,
+					"y": 282,
+					"z": 373,
+					"hidden": true
+				},
+				"special1": {
+					"animation": "aom/chi/town/special1.json",
+					"area": "aom/chi/town/area/special1.png",
+					"border": "aom/chi/town/border/special1.png",
+					"x": 658,
+					"y": 112,
+					"z": 200
+				},
+				"special2": {
+					"animation": "aom/chi/town/special2.json",
+					"area": "aom/chi/town/area/special2.png",
+					"border": "aom/chi/town/border/special2.png",
+					"x": 239,
+					"y": 188,
+					"z": 246
+				},
+				"special3": {
+					"animation": "aom/chi/town/special3.json",
+					"area": "aom/chi/town/area/special3.png",
+					"border": "aom/chi/town/border/special3.png",
+					"x": 589,
+					"y": 217,
+					"z": 279
+				},
+				"special4": {
+					"animation": "aom/chi/town/special4.json",
+					"area": "aom/chi/town/area/special4.png",
+					"border": "aom/chi/town/border/special4.png",
+					"x": 615,
+					"y": 283,
+					"z": 332
+				},
+				"grail": {
+					"animation": "aom/chi/town/grail.json",
+					"area": "aom/chi/town/area/grail.png",
+					"border": "aom/chi/town/border/grail.png",
+					"x": 424,
+					"y": 15,
+					"z": 124
+				},
+				"extraCapitol": {
+					"animation": "aom/chi/town/extraCapitol.json",
+					"area": "aom/chi/town/area/extraCapitol.png",
+					"border": "aom/chi/town/border/extraCapitol.png",
+					"x": 343,
+					"y": 0,
+					"z": 246
+				},
+				"horde1Upgr": {
+					"animation": "aom/chi/town/horde1Upgr.json",
+					"area": "aom/chi/town/area/horde1Upgr.png",
+					"border": "aom/chi/town/border/horde1Upgr.png",
+					"x": 747,
+					"y": 280,
+					"z": 325
+				},
+				"horde1": {
+					"animation": "aom/chi/town/horde1.json",
+					"area": "aom/chi/town/area/horde1.png",
+					"border": "aom/chi/town/border/horde1.png",
+					"x": 678,
+					"y": 250,
+					"z": 292
+				},
+				"mageGuild1": {
+					"animation": "aom/chi/town/mageGuild1.json",
+					"area": "aom/chi/town/area/mageGuild1.png",
+					"border": "aom/chi/town/border/mageGuild1.png",
+					"x": 532,
+					"y": 98,
+					"z": 177
+				},
+				"mageGuild2": {
+					"animation": "aom/chi/town/mageGuild2.json",
+					"area": "aom/chi/town/area/mageGuild2.png",
+					"border": "aom/chi/town/border/mageGuild2.png",
+					"x": 532,
+					"y": 91,
+					"z": 177
+				},
+				"mageGuild3": {
+					"animation": "aom/chi/town/mageGuild3.json",
+					"area": "aom/chi/town/area/mageGuild3.png",
+					"border": "aom/chi/town/border/mageGuild3.png",
+					"x": 532,
+					"y": 80,
+					"z": 177
+				},
+				"mageGuild4": {
+					"animation": "aom/chi/town/mageGuild4.json",
+					"area": "aom/chi/town/area/mageGuild4.png",
+					"border": "aom/chi/town/border/mageGuild4.png",
+					"x": 532,
+					"y": 73,
+					"z": 177
+				},
+				"mageGuild5": {
+					"animation": "aom/chi/town/mageGuild5.json",
+					"area": "aom/chi/town/area/mageGuild5.png",
+					"border": "aom/chi/town/border/mageGuild5.png",
+					"x": 527,
+					"y": 55,
+					"z": 177
+				},
+				"dwellingLvl1": {
+					"animation": "aom/chi/town/dwellingLvl1.json",
+					"area": "aom/chi/town/area/dwellingLvl1.png",
+					"border": "aom/chi/town/border/dwellingLvl1.png",
+					"x": 175,
+					"y": 253,
+					"z": 320
+				},
+				"dwellingUpLvl1": {
+					"animation": "aom/chi/town/dwellingUpLvl1.json",
+					"area": "aom/chi/town/area/dwellingUpLvl1.png",
+					"border": "aom/chi/town/border/dwellingUpLvl1.png",
+					"x": 169,
+					"y": 253,
+					"z": 317
+				},
+				"dwellingUp2Lvl1": {
+					"animation": "aom/chi/town/dwellingUp2Lvl1.json",
+					"area": "aom/chi/town/area/dwellingUp2Lvl1.png",
+					"border": "aom/chi/town/border/dwellingUp2Lvl1.png",
+					"x": 169,
+					"y": 253,
+					"z": 317,
+					"hidden": true
+				},
+				"dwellingLvl2": {
+					"animation": "aom/chi/town/dwellingLvl2.json",
+					"area": "aom/chi/town/area/dwellingLvl2.png",
+					"border": "aom/chi/town/border/dwellingLvl2.png",
+					"x": 261,
+					"y": 267,
+					"z": 331
+				},
+				"dwellingUpLvl2": {
+					"animation": "aom/chi/town/dwellingUpLvl2.json",
+					"area": "aom/chi/town/area/dwellingUpLvl2.png",
+					"border": "aom/chi/town/border/dwellingUpLvl2.png",
+					"x": 261,
+					"y": 267,
+					"z": 323
+				},
+				"dwellingUp2Lvl2": {
+					"animation": "aom/chi/town/dwellingUp2Lvl2.json",
+					"area": "aom/chi/town/area/dwellingUp2Lvl2.png",
+					"border": "aom/chi/town/border/dwellingUp2Lvl2.png",
+					"x": 261,
+					"y": 267,
+					"z": 323,
+					"hidden": true
+				},
+				"dwellingLvl3": {
+					"animation": "aom/chi/town/dwellingLvl3.json",
+					"area": "aom/chi/town/area/dwellingLvl3.png",
+					"border": "aom/chi/town/border/dwellingLvl3.png",
+					"x": 159,
+					"y": 186,
+					"z": 249
+				},
+				"dwellingUpLvl3": {
+					"animation": "aom/chi/town/dwellingUpLvl3.json",
+					"area": "aom/chi/town/area/dwellingUpLvl3.png",
+					"border": "aom/chi/town/border/dwellingUpLvl3.png",
+					"x": 141,
+					"y": 157,
+					"z": 260
+				},
+				"dwellingUp2Lvl3": {
+					"animation": "aom/chi/town/dwellingUp2Lvl3.json",
+					"area": "aom/chi/town/area/dwellingUp2Lvl3.png",
+					"border": "aom/chi/town/border/dwellingUp2Lvl3.png",
+					"x": 141,
+					"y": 157,
+					"z": 260,
+					"hidden": true
+				},
+				"dwellingLvl4": {
+					"animation": "aom/chi/town/dwellingLvl4.json",
+					"area": "aom/chi/town/area/dwellingLvl4.png",
+					"border": "aom/chi/town/border/dwellingLvl4.png",
+					"x": 437,
+					"y": 220,
+					"z": 272
+				},
+				"dwellingUpLvl4": {
+					"animation": "aom/chi/town/dwellingUpLvl4.json",
+					"area": "aom/chi/town/area/dwellingUpLvl4.png",
+					"border": "aom/chi/town/border/dwellingUpLvl4.png",
+					"x": 434,
+					"y": 200,
+					"z": 271
+				},
+				"dwellingUp2Lvl4": {
+					"animation": "aom/chi/town/dwellingUp2Lvl4.json",
+					"area": "aom/chi/town/area/dwellingUp2Lvl4.png",
+					"border": "aom/chi/town/border/dwellingUp2Lvl4.png",
+					"x": 434,
+					"y": 200,
+					"z": 271,
+					"hidden": true
+				},
+				"dwellingLvl5": {
+					"animation": "aom/chi/town/dwellingLvl5.json",
+					"area": "aom/chi/town/area/dwellingLvl5.png",
+					"border": "aom/chi/town/border/dwellingLvl5.png",
+					"x": 97,
+					"y": 105,
+					"z": 158
+				},
+				"dwellingUpLvl5": {
+					"animation": "aom/chi/town/dwellingUpLvl5.json",
+					"area": "aom/chi/town/area/dwellingUpLvl5.png",
+					"border": "aom/chi/town/border/dwellingUpLvl5.png",
+					"x": 97,
+					"y": 101,
+					"z": 159
+				},
+				"dwellingUp2Lvl5": {
+					"animation": "aom/chi/town/dwellingUp2Lvl5.json",
+					"area": "aom/chi/town/area/dwellingUp2Lvl5.png",
+					"border": "aom/chi/town/border/dwellingUp2Lvl5.png",
+					"x": 97,
+					"y": 101,
+					"z": 159,
+					"hidden": true
+				},
+				"dwellingLvl6": {
+					"animation": "aom/chi/town/dwellingLvl6.json",
+					"area": "aom/chi/town/area/dwellingLvl6.png",
+					"border": "aom/chi/town/border/dwellingLvl6.png",
+					"x": 600,
+					"y": 140,
+					"z": 195
+				},
+				"dwellingUpLvl6": {
+					"animation": "aom/chi/town/dwellingUpLvl6.json",
+					"area": "aom/chi/town/area/dwellingUpLvl6.png",
+					"border": "aom/chi/town/border/dwellingUpLvl6.png",
+					"x": 600,
+					"y": 139,
+					"z": 195
+				},
+				"dwellingUp2Lvl6": {
+					"animation": "aom/chi/town/dwellingUp2Lvl6.json",
+					"area": "aom/chi/town/area/dwellingUp2Lvl6.png",
+					"border": "aom/chi/town/border/dwellingUp2Lvl6.png",
+					"x": 600,
+					"y": 139,
+					"z": 195,
+					"hidden": true
+				},
+				"dwellingLvl7": {
+					"animation": "aom/chi/town/dwellingLvl7.json",
+					"area": "aom/chi/town/area/dwellingLvl7.png",
+					"border": "aom/chi/town/border/dwellingLvl7.png",
+					"x": 707,
+					"y": 31,
+					"z": 157
+				},
+				"dwellingUpLvl7": {
+					"animation": "aom/chi/town/dwellingUpLvl7.json",
+					"area": "aom/chi/town/area/dwellingUpLvl7.png",
+					"border": "aom/chi/town/border/dwellingUpLvl7.png",
+					"x": 707,
+					"y": 31,
+					"z": 157
+				},
+				"dwellingUp2Lvl7": {
+					"animation": "aom/chi/town/dwellingUp2Lvl7.json",
+					"area": "aom/chi/town/area/dwellingUp2Lvl7.png",
+					"border": "aom/chi/town/border/dwellingUp2Lvl7.png",
+					"x": 707,
+					"y": 31,
+					"z": 157,
+					"hidden": true
+				},
+				"dwellingLvl8": {
+					"animation": "aom/chi/town/dwellingLvl8.json",
+					"area": "aom/chi/town/area/dwellingLvl8.png",
+					"border": "aom/chi/town/border/dwellingLvl8.png",
+					"x": 14,
+					"y": 90,
+					"z": 151
+				},
+				"dwellingUpLvl8": {
+					"animation": "aom/chi/town/dwellingUpLvl8.json",
+					"area": "aom/chi/town/area/dwellingUpLvl8.png",
+					"border": "aom/chi/town/border/dwellingUpLvl8.png",
+					"x": 4,
+					"y": 78,
+					"z": 151
+				},
+				"dwellingUp2Lvl8": {
+					"animation": "aom/chi/town/dwellingUp2Lvl8.json",
+					"area": "aom/chi/town/area/dwellingUp2Lvl8.png",
+					"border": "aom/chi/town/border/dwellingUp2Lvl8.png",
+					"x": 4,
+					"y": 78,
+					"z": 151,
+					"hidden": true
+				},
+				"animatedSea": {
+					"animation": "aom/chi/town/animatedSea.json",
+					"x": 354,
+					"y": 0,
+					"z": -1
+				},
+				"animatedSea2": {
+					"animation": "aom/chi/town/animatedSea2.json",
+					"x": 579,
+					"y": 11,
+					"z": -1
+				},
+				"animatedSea3": {
+					"animation": "aom/chi/town/animatedSea3.json",
+					"x": 344,
+					"y": 88,
+					"z": -1
+				},
+				"animatedSea4": {
+					"animation": "aom/chi/town/animatedSea4.json",
+					"x": 0,
+					"y": 139,
+					"z": -1
+				},
+				"animatedSea5": {
+					"animation": "aom/chi/town/animatedSea5.json",
+					"x": 640,
+					"y": 163,
+					"z": -1
+				},
+				"animatedSea6": {
+					"animation": "aom/chi/town/animatedSea6.json",
+					"x": 136,
+					"y": 173,
+					"z": -1
+				},
+				"animatedSea7": {
+					"animation": "aom/chi/town/animatedSea7.json",
+					"x": 682,
+					"y": 184,
+					"z": -1
+				},
+				"animatedSea8": {
+					"animation": "aom/chi/town/animatedSea8.json",
+					"x": 644,
+					"y": 187,
+					"z": -1
+				},
+				"horde2": {
+					"animation": "aom/chi/town/horde2.json",
+					"area": "aom/chi/town/area/horde2.png",
+					"border": "aom/chi/town/border/horde2.png",
+					"x": 343,
+					"y": 0,
+					"z": 246
+				},
+				"horde2Upgr": {
+					"animation": "aom/chi/town/horde2Upgr.json",
+					"area": "aom/chi/town/area/horde2Upgr.png",
+					"border": "aom/chi/town/border/horde2Upgr.png",
+					"x": 343,
+					"y": 0,
+					"z": 246
+				},
+				"extraTownHall": {
+					"animation": "aom/chi/town/extraTownHall.json",
+					"area": "aom/chi/town/area/extraTownHall.png",
+					"border": "aom/chi/town/border/extraTownHall.png",
+					"x": 343,
+					"y": 0,
+					"z": 246
+				},
+				"extraCityHall": {
+					"animation": "aom/chi/town/extraCityHall.json",
+					"area": "aom/chi/town/area/extraCityHall.png",
+					"border": "aom/chi/town/border/extraCityHall.png",
+					"x": 343,
+					"y": 0,
+					"z": 246
+				}
+			},
+			"mapObject": {
+				"filters": {
+					"fort": [
+						"allOf",
+						[
+							"fort"
+						],
+						[
+							"noneOf",
+							[
+								"citadel"
+							]
+						]
+					],
+					"castle": [
+						"allOf",
+						[
+							"citadel"
+						],
+						[
+							"noneOf",
+							[
+								"capitol"
+							]
+						]
+					]
+				},
+				"templates": {
+					"village": {
+						"animation": "aom/chi/map/aomChiVillage.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					},
+					"fort": {
+						"animation": "aom/chi/map/aomChiFort.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					},
+					"castle": {
+						"animation": "aom/chi/map/aomChiCastle.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					},
+					"capitol": {
+						"animation": "aom/chi/map/aomChiCapitol.def",
+						"mask": [
+							"VVVVVV",
+							"VVVVVV",
+							"VVVVVV",
+							"VVBBBV",
+							"VBBBBB",
+							"VBBABB"
+						]
+					}
+				}
+			},
+			"musicTheme": [
+				"music/aomChiTown"
+			],
+			"tavernVideo": "aomChiTavern.ogv",
+			"guildBackground": [
+				"aom/chi/town/guild-bg.png"
+			],
+			"guildWindow": [
+				"aom/chi/town/guild-window.png"
+			],
+			"hallBackground": "aom/chi/town/hall-bg",
+			"icons": {
+				"village": {
+					"normal": {
+						"large": "aom/chi/town/icons/village-large.png",
+						"small": "aom/chi/town/icons/village-small.png"
+					},
+					"built": {
+						"large": "aom/chi/town/icons/village-large-built.png",
+						"small": "aom/chi/town/icons/village-small-built.png"
+					}
+				},
+				"fort": {
+					"normal": {
+						"large": "aom/chi/town/icons/fort-large.png",
+						"small": "aom/chi/town/icons/fort-small.png"
+					},
+					"built": {
+						"large": "aom/chi/town/icons/fort-large-built.png",
+						"small": "aom/chi/town/icons/fort-small-built.png"
+					}
+				}
+			},
+			"townBackground": "aom/chi/town/background.png",
+			"buildingsIcons": "aom/chi/town/hall.json"
+		}
+	}
+}

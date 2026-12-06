@@ -1,0 +1,250 @@
+{
+	"core:creatureBank": {
+		"types": {
+			"aomChiQiongqiBank": {
+				"rewards": {
+					"insert@1": {
+						"message": "Qiongqi falls from the cliff, then swoops back as True Qiongqi; when you bring it down once more, it folds its wings and bows to you as its master. In the bone nest you find a black jade seal with a winged tiger for its knob, and the gems it collected.",
+						"appearChance": {
+							"min": 0,
+							"max": 100
+						},
+						"guards": [
+							{
+								"type": "aomChiQiongqi",
+								"amount": 1
+							},
+							{
+								"type": "aomChiFeiPlague",
+								"amount": 23
+							},
+							{
+								"type": "aomChiFeiPlague",
+								"amount": 23
+							},
+							{
+								"type": "aomChiFeiPlague",
+								"amount": 23
+							},
+							{
+								"type": "aomChiFeiPlague",
+								"amount": 23
+							}
+						],
+						"artifacts": [
+							"aomChiSealQiongqi",
+							"aom-shenzhou.compat-lmods:aomChiSealQiongqiCopy"
+						],
+						"creatures": [
+							{
+								"type": "aomChiTrueQiongqi",
+								"amount": 1
+							}
+						],
+						"resources": {
+							"gold": 5000,
+							"gems": 5
+						},
+						"bonuses": [
+							{
+								"type": "AOM_CHI_HU_QIONGQI",
+								"val": 1,
+								"duration": "PERMANENT",
+								"hidden": true
+							}
+						],
+						"limiter": {
+							"artifacts": [
+								"lmods.xartifacts:ahdts",
+								"aom-shenzhou:aomChiZhenxiongxi"
+							]
+						}
+					}
+				}
+			},
+			"aomChiTaowuBank": {
+				"rewards": {
+					"insert@1": {
+						"message": "Taowu smashes the last tree and falls before the altar, then stands up again as True Taowu; when you bring it down once more, it lowers its tusks and will follow you. Under the altar lies a bronze seal with a long-tusked tiger for its knob.",
+						"appearChance": {
+							"min": 0,
+							"max": 100
+						},
+						"guards": [
+							{
+								"type": "aomChiTaowu",
+								"amount": 1
+							},
+							{
+								"type": "aomChiFeiDrought",
+								"amount": 21
+							},
+							{
+								"type": "aomChiFeiDrought",
+								"amount": 21
+							},
+							{
+								"type": "aomChiFeiDrought",
+								"amount": 21
+							},
+							{
+								"type": "aomChiFeiDrought",
+								"amount": 21
+							}
+						],
+						"artifacts": [
+							"aomChiSealTaowu",
+							"aom-shenzhou.compat-lmods:aomChiSealTaowuCopy"
+						],
+						"creatures": [
+							{
+								"type": "aomChiTrueTaowu",
+								"amount": 1
+							}
+						],
+						"resources": {
+							"gold": 5000,
+							"crystal": 5
+						},
+						"bonuses": [
+							{
+								"type": "AOM_CHI_HU_TAOWU",
+								"val": 1,
+								"duration": "PERMANENT",
+								"hidden": true
+							}
+						],
+						"limiter": {
+							"artifacts": [
+								"lmods.xartifacts:ahdts",
+								"aom-shenzhou:aomChiZhenxiongxi"
+							]
+						}
+					}
+				}
+			},
+			"aomChiPaoxiaoBank": {
+				"rewards": {
+					"insert@1": {
+						"message": "Paoxiao sinks into the mud, then bursts out again as True Paoxiao; when you drive it back once more, it licks the mud from its lips and will follow you. From a bronze cauldron you fish out a green jade seal; a layer of mercury lies at the bottom.",
+						"appearChance": {
+							"min": 0,
+							"max": 100
+						},
+						"guards": [
+							{
+								"type": "aomChiTaotie",
+								"amount": 1
+							},
+							{
+								"type": "aomChiChiwen",
+								"amount": 10
+							},
+							{
+								"type": "aomChiChiwen",
+								"amount": 10
+							},
+							{
+								"type": "aomChiChiwen",
+								"amount": 10
+							},
+							{
+								"type": "aomChiChiwen",
+								"amount": 10
+							}
+						],
+						"artifacts": [
+							"aomChiSealPaoxiao",
+							"aom-shenzhou.compat-lmods:aomChiSealPaoxiaoCopy"
+						],
+						"creatures": [
+							{
+								"type": "aomChiTruePaoxiao",
+								"amount": 1
+							}
+						],
+						"resources": {
+							"gold": 5000,
+							"mercury": 5
+						},
+						"bonuses": [
+							{
+								"type": "AOM_CHI_HU_PAOXIAO",
+								"val": 1,
+								"duration": "PERMANENT",
+								"hidden": true
+							}
+						],
+						"limiter": {
+							"artifacts": [
+								"lmods.xartifacts:ahdts",
+								"aom-shenzhou:aomChiZhenxiongxi"
+							]
+						}
+					}
+				}
+			},
+			"aomChiDijiangBank": {
+				"rewards": {
+					"insert@1": {
+						"message": "The fog clears, and Dijiang shrinks into a yellow sack, then swells up again as True Dijiang; when you scatter it once more, it dances around you and will follow you. By the hole you find a red jade seal and a pile of stones smelling of sulfur.",
+						"appearChance": {
+							"min": 0,
+							"max": 100
+						},
+						"guards": [
+							{
+								"type": "aomChiHundun",
+								"amount": 1
+							},
+							{
+								"type": "aomChiYazi",
+								"amount": 5
+							},
+							{
+								"type": "aomChiYazi",
+								"amount": 5
+							},
+							{
+								"type": "aomChiYazi",
+								"amount": 5
+							},
+							{
+								"type": "aomChiYazi",
+								"amount": 5
+							}
+						],
+						"artifacts": [
+							"aomChiSealDijiang",
+							"aom-shenzhou.compat-lmods:aomChiSealDijiangCopy"
+						],
+						"creatures": [
+							{
+								"type": "aomChiTrueDijiang",
+								"amount": 1
+							}
+						],
+						"resources": {
+							"gold": 5000,
+							"sulfur": 5
+						},
+						"bonuses": [
+							{
+								"type": "AOM_CHI_HU_DIJIANG",
+								"val": 1,
+								"duration": "PERMANENT",
+								"hidden": true
+							}
+						],
+						"limiter": {
+							"artifacts": [
+								"lmods.xartifacts:ahdts",
+								"aom-shenzhou:aomChiZhenxiongxi"
+							]
+						}
+					}
+				}
+			}
+		}
+	}
+}

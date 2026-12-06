@@ -1,0 +1,100 @@
+{
+	"core:artillery": {
+		"base": {
+			"effects": {
+				"aomChiScbChance": {
+					"type": "BONUS_DAMAGE_CHANCE",
+					"subtype": "aomChiSiegeCrossbow",
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiScbPower": {
+					"type": "BONUS_DAMAGE_PERCENTAGE",
+					"subtype": "aomChiSiegeCrossbow",
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiScbAttacks": {
+					"type": "ADDITIONAL_ATTACK",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomChiSiegeCrossbow"
+						}
+					],
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiScbManual": {
+					"type": "MANUAL_CONTROL",
+					"subtype": "aomChiSiegeCrossbow",
+					"val": 100
+				},
+				"aomChiScbCap": {
+					"type": "DAMAGE_RECEIVED_CAP",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomChiSiegeCrossbow"
+						}
+					],
+					"valueType": "AT_MOST",
+					"val": 40
+				}
+			}
+		},
+		"basic": {
+			"effects": {
+				"aomChiScbChance": {
+					"val": 50
+				},
+				"aomChiScbPower": {
+					"val": 100
+				},
+				"aomChiScbAttacks": {
+					"val": 0
+				}
+			}
+		},
+		"advanced": {
+			"effects": {
+				"aomChiScbChance": {
+					"val": 75
+				},
+				"aomChiScbPower": {
+					"val": 100
+				},
+				"aomChiScbAttacks": {
+					"val": 1
+				}
+			}
+		},
+		"expert": {
+			"effects": {
+				"aomChiScbChance": {
+					"val": 100
+				},
+				"aomChiScbPower": {
+					"val": 150
+				},
+				"aomChiScbAttacks": {
+					"val": 1
+				}
+			}
+		}
+	},
+	"core:firstAid": {
+		"base": {
+			"effects": {
+				"aomChiOxCap": {
+					"type": "DAMAGE_RECEIVED_CAP",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomChiOxCaravan"
+						}
+					],
+					"valueType": "AT_MOST",
+					"val": 40
+				}
+			}
+		}
+	}
+}

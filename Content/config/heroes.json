@@ -1,0 +1,4100 @@
+{
+	"aomChiHeroFuxi": {
+		"class": "aomChiFuxiClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Fuxi",
+			"biography": "Forefather of civilization, with a human head and a serpent's body. Watching the heavens and the earth he drew the eight trigrams and taught people to fish and hunt with nets.",
+			"specialty": {
+				"name": "Trigrams",
+				"tooltip": "Eight Gates Array",
+				"description": "{Eight Gates Array}: once per battle, at the start of round 2, the array is laid for three rounds. Each round start every enemy stack falls on a gate (Death: cannot act; Harm: takes more damage; Fright: Morale -3; Block: Speed -2; View: ranged damage taken +50%); with strong yang more fall on Death and Harm, with strong yin more on Block and Fright. Each of your stacks falls on Life (heals hero level x3), Open (one more attack) or Rest.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroFuxi_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroFuxi_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroFuxi_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroFuxi_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "mysticism",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_FUXI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpPeach": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPeach",
+					"val": 25
+				},
+				"affinity_aomChiGpForest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpForest",
+					"val": 25
+				},
+				"affinity_aomChiGpFlood": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFlood",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiUltimate",
+					"addInfo": {
+						"mode": "fuxi"
+					}
+				},
+				"aomChiKinC1": {
+					"type": "AOM_CHI_KIN_C1",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C1",
+					"propagator": "PLAYER"
+				}
+			}
+		},
+		"spellbook": [
+			"slow"
+		]
+	},
+	"aomChiHeroXuannu": {
+		"class": "aomChiFuxiClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Xuannu",
+			"biography": "Goddess of the Ninth Heaven, with a human head and a bird's body. The Yellow Emperor lost nine battles in a row to Chiyou until she taught him the art of war, and he won at Zhuolu.",
+			"specialty": {
+				"name": "Ninth Heaven Tactics",
+				"tooltip": "Ninth Heaven Tactics",
+				"description": "{Ninth Heaven Tactics}: once per battle, before your first melee attack: this round your army's attacks get no retaliation, and your army is hidden for a round (ranged attacks and spells miss).\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroXuannu_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroXuannu_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroXuannu_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroXuannu_small.png"
+		},
+		"skills": [
+			{
+				"skill": "tactics",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_FUXI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpPeach": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPeach",
+					"val": 25
+				},
+				"affinity_aomChiGpForest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpForest",
+					"val": 25
+				},
+				"affinity_aomChiGpFlood": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFlood",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiUltimate",
+					"addInfo": {
+						"mode": "xuannu"
+					}
+				},
+				"aomChiKinC1": {
+					"type": "AOM_CHI_KIN_C1",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C1",
+					"propagator": "PLAYER"
+				},
+				"aomChiKin": {
+					"type": "AOM_CHI_KIN_XUANNU",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_XUANNU",
+					"propagator": "PLAYER"
+				}
+			}
+		},
+		"spellbook": [
+			"bless"
+		]
+	},
+	"aomChiHeroGoumang": {
+		"class": "aomChiFuxiClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Goumang",
+			"biography": "God of wood in the east, with a bird's body and a human face, riding two dragons. He rules the sprouting of plants and brings the spring.",
+			"specialty": {
+				"name": "Spring Revival",
+				"tooltip": "Spring Revival",
+				"description": "{Spring Revival}: once per battle, at the start of round 2: vines bind enemy melee ground units for a round, and your army heals hero level x5.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroGoumang_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroGoumang_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroGoumang_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroGoumang_small.png"
+		},
+		"skills": [
+			{
+				"skill": "earthMagic",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_FUXI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpPeach": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPeach",
+					"val": 25
+				},
+				"affinity_aomChiGpForest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpForest",
+					"val": 25
+				},
+				"affinity_aomChiGpFlood": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFlood",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiUltimate",
+					"addInfo": {
+						"mode": "goumang"
+					}
+				},
+				"aomChiKinC1": {
+					"type": "AOM_CHI_KIN_C1",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C1",
+					"propagator": "PLAYER"
+				},
+				"aomChiKinLocal": {
+					"type": "AOM_CHI_KIN_GOUMANG",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_GOUMANG"
+				}
+			}
+		},
+		"spellbook": [
+			"cure"
+		]
+	},
+	"aomChiHeroGonggong": {
+		"class": "aomChiFuxiClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Gonggong",
+			"biography": "A water god with a human face, a serpent's body and red hair. Fighting Zhuanxu for the throne, he butted Mount Buzhou in rage; the pillar of heaven broke and the cords of the earth snapped.",
+			"specialty": {
+				"name": "Butting Mount Buzhou",
+				"tooltip": "Butting Mount Buzhou",
+				"description": "{Butting Mount Buzhou}: once per battle, when an enemy first enters your half of the field: a great wave sweeps its whole row; enemies in the row take hero level x20 damage and are pushed back 2 hexes, and obstacles in the row are washed away.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroGonggong_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroGonggong_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroGonggong_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroGonggong_small.png"
+		},
+		"skills": [
+			{
+				"skill": "waterMagic",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_FUXI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpPeach": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPeach",
+					"val": 25
+				},
+				"affinity_aomChiGpForest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpForest",
+					"val": 25
+				},
+				"affinity_aomChiGpFlood": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFlood",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiUltimate",
+					"addInfo": {
+						"mode": "gonggong"
+					}
+				},
+				"aomChiKinC1": {
+					"type": "AOM_CHI_KIN_C1",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C1",
+					"propagator": "PLAYER"
+				},
+				"aomChiKin": {
+					"type": "AOM_CHI_KIN_GONGGONG",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_GONGGONG",
+					"propagator": "PLAYER"
+				}
+			}
+		},
+		"spellbook": [
+			"disruptingRay"
+		]
+	},
+	"aomChiHeroGuangChengzi": {
+		"class": "aomChiFuxiClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Guangchengzi",
+			"biography": "Immortal of Mount Kongtong, whom the Yellow Emperor once asked about the Way. In the war of the Investiture his Heaven-Overturning Seal left the Jie sect nowhere to hide.",
+			"specialty": {
+				"name": "Overturning Seal",
+				"tooltip": "Overturning Seal",
+				"description": "At battle start the Heaven-Overturning Seal crashes onto the strongest enemy stack: damage = hero level x20, stunned 1 round.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroGuangChengzi_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroGuangChengzi_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroGuangChengzi_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroGuangChengzi_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "earthMagic",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"spec": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiHeroSpec",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"mode": "guangchengzi"
+					}
+				},
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_FUXI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpPeach": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPeach",
+					"val": 25
+				},
+				"affinity_aomChiGpForest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpForest",
+					"val": 25
+				},
+				"affinity_aomChiGpFlood": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFlood",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiKinC1": {
+					"type": "AOM_CHI_KIN_C1",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C1",
+					"propagator": "PLAYER"
+				}
+			}
+		},
+		"spellbook": [
+			"stoneSkin"
+		]
+	},
+	"aomChiHeroLeiZhenzi": {
+		"class": "aomChiFuxiClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Leizhenzi",
+			"biography": "Adopted son of King Wen of Zhou. Eating two immortal apricots he grew wings of wind and thunder, with a face of indigo and hair like cinnabar.",
+			"specialty": {
+				"name": "Wind-Thunder Wings",
+				"tooltip": "Wind-Thunder Wings",
+				"description": "Air spell damage +15%.\nWings of Wind and Thunder: each time your hero casts an air damage or negative spell, a lightning bolt strikes a random enemy stack (hero level x5 damage).\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroLeiZhenzi_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroLeiZhenzi_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroLeiZhenzi_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroLeiZhenzi_small.png"
+		},
+		"skills": [
+			{
+				"skill": "airMagic",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"air": {
+					"type": "SPELL_DAMAGE",
+					"subtype": "air",
+					"val": 15,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_FUXI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpPeach": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPeach",
+					"val": 25
+				},
+				"affinity_aomChiGpForest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpForest",
+					"val": 25
+				},
+				"affinity_aomChiGpFlood": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFlood",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiUltimate",
+					"addInfo": {
+						"mode": "fenglei"
+					}
+				},
+				"aomChiKinC1": {
+					"type": "AOM_CHI_KIN_C1",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C1",
+					"propagator": "PLAYER"
+				}
+			}
+		},
+		"spellbook": [
+			"lightningBolt"
+		]
+	},
+	"aomChiHeroSuiren": {
+		"class": "aomChiFuxiClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Suiren",
+			"biography": "One of the Three Sovereigns. He made fire by drilling wood and taught people to cook, so they no longer ate their food raw.",
+			"specialty": {
+				"name": "Drilling Fire",
+				"tooltip": "Drilling Fire",
+				"description": "The first time each of your stacks attacks, the target catches fire and takes hero level x3 fire damage each round for 2 rounds.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroSuiren_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroSuiren_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroSuiren_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroSuiren_small.png"
+		},
+		"skills": [
+			{
+				"skill": "fireMagic",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"spec": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiHeroSpec",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"mode": "suiren"
+					}
+				},
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_FUXI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpPeach": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPeach",
+					"val": 25
+				},
+				"affinity_aomChiGpForest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpForest",
+					"val": 25
+				},
+				"affinity_aomChiGpFlood": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFlood",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiKinC1": {
+					"type": "AOM_CHI_KIN_C1",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C1",
+					"propagator": "PLAYER"
+				}
+			}
+		},
+		"spellbook": [
+			"fireWall"
+		]
+	},
+	"aomChiHeroChiSongzi": {
+		"class": "aomChiFuxiClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Chisongzi",
+			"biography": "Master of Rain in the time of Shennong, who rose and fell with wind and rain and often studied the Way in the stone chamber of the Queen Mother of the West on Kunlun.",
+			"specialty": {
+				"name": "Ice Bolt Master",
+				"tooltip": "Ice Bolt Master",
+				"description": "Ice Bolt grows with hero level, more so against lower-level creatures. Water spell damage +10%.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroChiSongzi_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroChiSongzi_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroChiSongzi_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroChiSongzi_small.png"
+		},
+		"skills": [
+			{
+				"skill": "waterMagic",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"spellScalingPercentage": "iceBolt",
+			"bonuses": {
+				"water": {
+					"type": "SPELL_DAMAGE",
+					"subtype": "water",
+					"val": 10,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_FUXI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpPeach": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPeach",
+					"val": 25
+				},
+				"affinity_aomChiGpForest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpForest",
+					"val": 25
+				},
+				"affinity_aomChiGpFlood": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFlood",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiKinC1": {
+					"type": "AOM_CHI_KIN_C1",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C1",
+					"propagator": "PLAYER"
+				}
+			}
+		},
+		"spellbook": [
+			"iceBolt"
+		]
+	},
+	"aomChiHeroTaiyiZhenren": {
+		"class": "aomChiFuxiClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Taiyi Zhenren",
+			"biography": "Immortal of the Golden Light Cave on Mount Qianyuan and master of Nezha. After Nezha gave back his bones to his father, Taiyi remade his body from lotus flowers and roots.",
+			"specialty": {
+				"name": "Qilin",
+				"tooltip": "Creature bonus: Qilin",
+				"description": "Qilin and their upgrades get +20% Attack and Defense every 5 levels, and +1 Speed. Spell damage to Qilin -20%.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroTaiyiZhenren_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroTaiyiZhenren_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroTaiyiZhenren_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroTaiyiZhenren_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "leadership",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"creature": "aomChiQilin",
+			"bonuses": {
+				"qilinRes": {
+					"type": "SPELL_DAMAGE_REDUCTION",
+					"subtype": "any",
+					"val": 20,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomChiQilin",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_FUXI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpPeach": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPeach",
+					"val": 25
+				},
+				"affinity_aomChiGpForest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpForest",
+					"val": 25
+				},
+				"affinity_aomChiGpFlood": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFlood",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiKinC1": {
+					"type": "AOM_CHI_KIN_C1",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C1",
+					"propagator": "PLAYER"
+				}
+			}
+		},
+		"spellbook": [
+			"dispel"
+		]
+	},
+	"aomChiHeroYunzhongzi": {
+		"class": "aomChiFuxiClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Yunzhongzi",
+			"biography": "Immortal of the Jade Pillar Cave on Mount Zhongnan. He carried Leizhenzi home from a thunderstorm and raised him, and gave King Zhou a wooden sword to ward off demons.",
+			"specialty": {
+				"name": "Mysticism",
+				"tooltip": "Skill bonus: Mysticism",
+				"description": "Receives a 5% per level bonus to Mysticism. Knowledge +2.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroYunzhongzi_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroYunzhongzi_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroYunzhongzi_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroYunzhongzi_small.png"
+		},
+		"skills": [
+			{
+				"skill": "mysticism",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"secondary": "mysticism",
+			"bonuses": {
+				"know": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "knowledge",
+					"val": 2,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_FUXI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpPeach": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPeach",
+					"val": 25
+				},
+				"affinity_aomChiGpForest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpForest",
+					"val": 25
+				},
+				"affinity_aomChiGpFlood": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFlood",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiKinC1": {
+					"type": "AOM_CHI_KIN_C1",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C1",
+					"propagator": "PLAYER"
+				}
+			}
+		},
+		"spellbook": [
+			"shield"
+		]
+	},
+	"aomChiHeroYouchao": {
+		"class": "aomChiFuxiClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Youchao",
+			"biography": "An ancient sage who taught people to build nests in the trees to escape beasts and floods, and so gave them houses.",
+			"specialty": {
+				"name": "+1 Gem",
+				"tooltip": "Resource: +1 gem per day",
+				"description": "Brings an extra 1 gem to the kingdom each day. Also +2 wood per day.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroYouchao_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroYouchao_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroYouchao_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroYouchao_small.png"
+		},
+		"skills": [
+			{
+				"skill": "estates",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"gems": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "gems",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"wood": {
+					"type": "GENERATE_RESOURCE",
+					"subtype": "wood",
+					"val": 2,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_FUXI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpPeach": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPeach",
+					"val": 25
+				},
+				"affinity_aomChiGpForest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpForest",
+					"val": 25
+				},
+				"affinity_aomChiGpFlood": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFlood",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiKinC1": {
+					"type": "AOM_CHI_KIN_C1",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C1",
+					"propagator": "PLAYER"
+				}
+			}
+		},
+		"spellbook": [
+			"protectEarth"
+		]
+	},
+	"aomChiHeroNuwa": {
+		"class": "aomChiNuwaClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Nuwa",
+			"biography": "The great mother goddess with a human head and a serpent's body. She shaped people from yellow earth, mended the sky with five-colored stones and cut the legs of the giant turtle to hold up the four corners.",
+			"specialty": {
+				"name": "Stars and Symbols",
+				"tooltip": "Mending the Sky",
+				"description": "{Mending the Sky}: once per battle, when your total health first drops below half of its starting value: your army heals and resurrects hero level x10 health and loses negative effects; afterwards each stack comes back with 1 when it is first wiped out.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroNuwa_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroNuwa_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroNuwa_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroNuwa_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "firstAid",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "firstAidTent",
+				"min": 1,
+				"max": 1
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_NUWA",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpClay": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpClay",
+					"val": 25
+				},
+				"affinity_aomChiGpFei": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFei",
+					"val": 25
+				},
+				"affinity_aomChiGpPrairie": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPrairie",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiUltimate",
+					"addInfo": {
+						"mode": "nuwa"
+					}
+				},
+				"aomChiKinC2": {
+					"type": "AOM_CHI_KIN_C2",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C2",
+					"propagator": "PLAYER"
+				}
+			}
+		},
+		"spellbook": [
+			"cure"
+		]
+	},
+	"aomChiHeroHoutu": {
+		"class": "aomChiNuwaClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Houtu",
+			"biography": "God of the earth and of the land altar. Later ages paired her with the Jade Emperor in heaven as Empress Houtu.",
+			"specialty": {
+				"name": "Earth Bears All",
+				"tooltip": "Earth Bears All",
+				"description": "{Earth Bears All}: once per battle, at the start of round 1: earth walls rise on the empty hexes around each of your stacks for a round; Defense +3.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroHoutu_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroHoutu_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroHoutu_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroHoutu_small.png"
+		},
+		"skills": [
+			{
+				"skill": "earthMagic",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_NUWA",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpClay": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpClay",
+					"val": 25
+				},
+				"affinity_aomChiGpFei": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFei",
+					"val": 25
+				},
+				"affinity_aomChiGpPrairie": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPrairie",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiUltimate",
+					"addInfo": {
+						"mode": "houtu"
+					}
+				},
+				"aomChiKinC2": {
+					"type": "AOM_CHI_KIN_C2",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C2",
+					"propagator": "PLAYER"
+				},
+				"aomChiKinLocal": {
+					"type": "AOM_CHI_KIN_HOUTU",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_HOUTU"
+				}
+			}
+		},
+		"spellbook": [
+			"stoneSkin"
+		]
+	},
+	"aomChiHeroRushou": {
+		"class": "aomChiNuwaClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Rushou",
+			"biography": "God of metal in the west, with a human face, tiger claws, white hair and an axe. He rules the autumn and carries out the punishments of heaven.",
+			"specialty": {
+				"name": "Autumn Execution",
+				"tooltip": "Autumn Execution",
+				"description": "{Autumn Execution}: once per battle, the first time an enemy stack drops below 20% of its starting size: every enemy stack below 20% is slain outright.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroRushou_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroRushou_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroRushou_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroRushou_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_NUWA",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpClay": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpClay",
+					"val": 25
+				},
+				"affinity_aomChiGpFei": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFei",
+					"val": 25
+				},
+				"affinity_aomChiGpPrairie": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPrairie",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiUltimate",
+					"addInfo": {
+						"mode": "rushou"
+					}
+				},
+				"aomChiKinC2": {
+					"type": "AOM_CHI_KIN_C2",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C2",
+					"propagator": "PLAYER"
+				}
+			}
+		},
+		"spellbook": [
+			"weakness"
+		]
+	},
+	"aomChiHeroZhurong": {
+		"class": "aomChiNuwaClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Zhurong",
+			"biography": "God of fire in the south, with a beast's body and a human face, riding two dragons. He fought Gonggong and drove the water god to the edge of the sky.",
+			"specialty": {
+				"name": "Wildfire",
+				"tooltip": "Southern Fire Rain",
+				"description": "{Southern Fire Rain}: once per battle, from round 3 for three rounds: fire sweeps column by column from the enemy back rows; enemies it reaches take hero level x10 damage.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroZhurong_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroZhurong_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroZhurong_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroZhurong_small.png"
+		},
+		"skills": [
+			{
+				"skill": "fireMagic",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_NUWA",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpClay": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpClay",
+					"val": 25
+				},
+				"affinity_aomChiGpFei": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFei",
+					"val": 25
+				},
+				"affinity_aomChiGpPrairie": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPrairie",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiUltimate",
+					"addInfo": {
+						"mode": "zhurong"
+					}
+				},
+				"aomChiKinC2": {
+					"type": "AOM_CHI_KIN_C2",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C2",
+					"propagator": "PLAYER"
+				}
+			}
+		},
+		"spellbook": [
+			"bloodlust"
+		]
+	},
+	"aomChiHeroJingwei": {
+		"class": "aomChiNuwaClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Jingwei",
+			"biography": "Nuwa, youngest daughter of the Flame Emperor, drowned in the Eastern Sea and became the Jingwei bird, forever carrying twigs and stones from the Western Hills to fill the sea.",
+			"specialty": {
+				"name": "Filling the Sea",
+				"tooltip": "Filling the Sea",
+				"description": "Movement at sea +20%.\nFilling the Sea: at battle start drops 3 stones in the enemy front row (they block, for the whole battle).\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroJingwei_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroJingwei_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroJingwei_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroJingwei_small.png"
+		},
+		"skills": [
+			{
+				"skill": "navigation",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"sea": {
+					"type": "MOVEMENT",
+					"subtype": "heroMovementSea",
+					"val": 20,
+					"valueType": "PERCENT_TO_ALL"
+				},
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_NUWA",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpClay": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpClay",
+					"val": 25
+				},
+				"affinity_aomChiGpFei": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFei",
+					"val": 25
+				},
+				"affinity_aomChiGpPrairie": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPrairie",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiUltimate",
+					"addInfo": {
+						"mode": "xianshi"
+					}
+				},
+				"aomChiKinC2": {
+					"type": "AOM_CHI_KIN_C2",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C2",
+					"propagator": "PLAYER"
+				}
+			}
+		},
+		"spellbook": [
+			"quicksand"
+		]
+	},
+	"aomChiHeroZhinu": {
+		"class": "aomChiNuwaClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Zhinu",
+			"biography": "Granddaughter of the Lord of Heaven, who weaves the cloud brocade of the sky. She is parted from the Cowherd by the Milky Way, and each Qixi magpies build a bridge for them to meet.",
+			"specialty": {
+				"name": "Magpie Bridge",
+				"tooltip": "Magpie Bridge",
+				"description": "Spell Power +1 every 4 hero levels.\nMagpie Bridge: at battle start your slowest stack crosses the magpie bridge: flying and Speed +3 in round 1.\nBoarding or leaving an airship does not use up movement points.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroZhinu_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroZhinu_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroZhinu_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroZhinu_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "airMagic",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"sp": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "spellpower",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": {
+						"type": "GROWS_WITH_LEVEL",
+						"valPer20": 5,
+						"stepSize": 4
+					}
+				},
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_NUWA",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpClay": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpClay",
+					"val": 25
+				},
+				"affinity_aomChiGpFei": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFei",
+					"val": 25
+				},
+				"affinity_aomChiGpPrairie": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPrairie",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiUltimate",
+					"addInfo": {
+						"mode": "queqiao"
+					}
+				},
+				"airBoarding": {
+					"type": "FREE_SHIP_BOARDING",
+					"subtype": "shipBoardingAviate",
+					"val": 0,
+					"valueType": "BASE_NUMBER"
+				},
+				"raftMark": {
+					"type": "AOM_CHI_ZHINU",
+					"val": 1,
+					"hidden": true
+				},
+				"aomChiKinC2": {
+					"type": "AOM_CHI_KIN_C2",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C2",
+					"propagator": "PLAYER"
+				}
+			}
+		},
+		"spellbook": [
+			"haste"
+		]
+	},
+	"aomChiHeroXihe": {
+		"class": "aomChiNuwaClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Xihe",
+			"biography": "Wife of Di Jun and mother of ten suns. Each day she drives the sun in her chariot from the Valley of Tang across the sky.",
+			"specialty": {
+				"name": "Driving the Sun",
+				"tooltip": "Driving the Sun",
+				"description": "Round 1: your army Speed +3; hero sight +2.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroXihe_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroXihe_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroXihe_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroXihe_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "fireMagic",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"spec": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiHeroSpec",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"mode": "xihe"
+					}
+				},
+				"sight": {
+					"type": "SIGHT_RADIUS",
+					"val": 2,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_NUWA",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpClay": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpClay",
+					"val": 25
+				},
+				"affinity_aomChiGpFei": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFei",
+					"val": 25
+				},
+				"affinity_aomChiGpPrairie": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPrairie",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiKinC2": {
+					"type": "AOM_CHI_KIN_C2",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C2",
+					"propagator": "PLAYER"
+				}
+			}
+		},
+		"spellbook": [
+			"protectFire"
+		]
+	},
+	"aomChiHeroTaibaiJinxing": {
+		"class": "aomChiNuwaClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Taibai Jinxing",
+			"biography": "God of the planet Venus and envoy of the Jade Emperor. He twice went down to offer Sun Wukong a post in heaven, the smoothest talker of the celestial court.",
+			"specialty": {
+				"name": "Diplomacy",
+				"tooltip": "Skill bonus: Diplomacy",
+				"description": "Receives a 5% per level bonus to Diplomacy. Army Morale +1.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroTaibaiJinxing_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroTaibaiJinxing_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroTaibaiJinxing_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroTaibaiJinxing_small.png"
+		},
+		"skills": [
+			{
+				"skill": "diplomacy",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"secondary": "diplomacy",
+			"bonuses": {
+				"morale": {
+					"type": "MORALE",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_NUWA",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpClay": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpClay",
+					"val": 25
+				},
+				"affinity_aomChiGpFei": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFei",
+					"val": 25
+				},
+				"affinity_aomChiGpPrairie": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPrairie",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiKinC2": {
+					"type": "AOM_CHI_KIN_C2",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C2",
+					"propagator": "PLAYER"
+				}
+			}
+		},
+		"spellbook": [
+			"bless"
+		]
+	},
+	"aomChiHeroChangxi": {
+		"class": "aomChiNuwaClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Changxi",
+			"biography": "Another wife of Di Jun, mother of twelve moons, who often bathed the moons at the water's edge in the wilds.",
+			"specialty": {
+				"name": "Chiwen",
+				"tooltip": "Creature bonus: Chiwen",
+				"description": "Chiwen and their upgrades get +20% Attack and Defense every 5 levels, and +1 Speed. Fire spell damage to Chiwen -50%.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroChangxi_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroChangxi_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroChangxi_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroChangxi_small.png"
+		},
+		"skills": [
+			{
+				"skill": "waterMagic",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"creature": "aomChiChiwen",
+			"bonuses": {
+				"chiwenFire": {
+					"type": "SPELL_DAMAGE_REDUCTION",
+					"subtype": "fire",
+					"val": 50,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomChiChiwen",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_NUWA",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpClay": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpClay",
+					"val": 25
+				},
+				"affinity_aomChiGpFei": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFei",
+					"val": 25
+				},
+				"affinity_aomChiGpPrairie": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPrairie",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiKinC2": {
+					"type": "AOM_CHI_KIN_C2",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C2",
+					"propagator": "PLAYER"
+				}
+			}
+		},
+		"spellbook": [
+			"iceBolt"
+		]
+	},
+	"aomChiHeroChange": {
+		"class": "aomChiNuwaClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Chang'e",
+			"biography": "Wife of Hou Yi. She took the elixir of immortality of the Queen Mother of the West and rose to the Moon Palace, with the Jade Rabbit and the osmanthus tree for company.",
+			"specialty": {
+				"name": "Frost Ring Master",
+				"tooltip": "Frost Ring Master",
+				"description": "Frost Ring grows with hero level, more so against lower-level creatures. Water spell damage +10%.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroChange_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroChange_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroChange_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroChange_small.png"
+		},
+		"skills": [
+			{
+				"skill": "waterMagic",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"spellScalingPercentage": "frostRing",
+			"bonuses": {
+				"water": {
+					"type": "SPELL_DAMAGE",
+					"subtype": "water",
+					"val": 10,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_NUWA",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpClay": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpClay",
+					"val": 25
+				},
+				"affinity_aomChiGpFei": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFei",
+					"val": 25
+				},
+				"affinity_aomChiGpPrairie": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPrairie",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiKinC2": {
+					"type": "AOM_CHI_KIN_C2",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C2",
+					"propagator": "PLAYER"
+				}
+			}
+		},
+		"spellbook": [
+			"frostRing"
+		]
+	},
+	"aomChiHeroXiwangmu": {
+		"class": "aomChiNuwaClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Queen Mother",
+			"biography": "Goddess of Mount Kunlun, keeper of the elixir of immortality and of heaven's plagues. Her peaches ripen once in three thousand years and give long life.",
+			"specialty": {
+				"name": "Peaches of Immortality",
+				"tooltip": "Army health +10%",
+				"description": "Army health +10%.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroXiwangmu_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroXiwangmu_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroXiwangmu_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroXiwangmu_small.png"
+		},
+		"skills": [
+			{
+				"skill": "estates",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"peach": {
+					"type": "STACK_HEALTH",
+					"val": 10,
+					"valueType": "PERCENT_TO_BASE"
+				},
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_NUWA",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpClay": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpClay",
+					"val": 25
+				},
+				"affinity_aomChiGpFei": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFei",
+					"val": 25
+				},
+				"affinity_aomChiGpPrairie": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPrairie",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiKinC2": {
+					"type": "AOM_CHI_KIN_C2",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C2",
+					"propagator": "PLAYER"
+				}
+			}
+		},
+		"spellbook": [
+			"cure"
+		]
+	},
+	"aomChiHeroShennong": {
+		"class": "aomChiShennongClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Shennong",
+			"biography": "The Flame Emperor, with a human body and an ox head. He taught people to farm and tasted every herb, meeting seventy poisons in one day, so that people learned the nature of medicines.",
+			"specialty": {
+				"name": "Tasting Herbs",
+				"tooltip": "Tasting the Herbs",
+				"description": "{Tasting the Herbs}: all battle, at each round start: poison on your units is tasted out and turns into Attack +2; poisoned enemy units take 5% of their total health as damage; your fallen stacks come back next round as plant puppets (25% of their size).\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroShennong_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroShennong_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroShennong_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroShennong_small.png"
+		},
+		"skills": [
+			{
+				"skill": "firstAid",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "firstAidTent",
+				"min": 1,
+				"max": 1
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_SHENNONG",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpField": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpField",
+					"val": 25
+				},
+				"affinity_aomChiGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpThunder",
+					"val": 25
+				},
+				"affinity_aomChiGpDrought": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpDrought",
+					"val": 25
+				},
+				"affinity_aomChiGpYinglong": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpYinglong",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiUltimate",
+					"addInfo": {
+						"mode": "shennong"
+					}
+				},
+				"aomChiKin": {
+					"type": "AOM_CHI_KIN_SHENNONG",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_SHENNONG",
+					"propagator": "PLAYER"
+				}
+			}
+		}
+	},
+	"aomChiHeroChiyou": {
+		"class": "aomChiShennongClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Chiyou",
+			"biography": "Lord of the Nine Li, with a bronze head and an iron brow, and eighty-one brothers. He forged weapons and fought the Yellow Emperor at Zhuolu; later ages worshipped him as the Lord of War.",
+			"specialty": {
+				"name": "Lord of War",
+				"tooltip": "Thunder of the Lord of War",
+				"description": "{Thunder of the Lord of War}: once per battle, at the start of round 1: for three rounds all your attacks carry lightning (hero level x3 damage, 20% chance to stun).\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroChiyou_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroChiyou_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroChiyou_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroChiyou_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "armorer",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_SHENNONG",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpField": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpField",
+					"val": 25
+				},
+				"affinity_aomChiGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpThunder",
+					"val": 25
+				},
+				"affinity_aomChiGpDrought": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpDrought",
+					"val": 25
+				},
+				"affinity_aomChiGpYinglong": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpYinglong",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiUltimate",
+					"addInfo": {
+						"mode": "chiyou"
+					}
+				},
+				"aomChiKinLocal": {
+					"type": "AOM_CHI_KIN_CHIYOU",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_CHIYOU"
+				}
+			}
+		}
+	},
+	"aomChiHeroNuba": {
+		"class": "aomChiShennongClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Nuba",
+			"biography": "Daughter of the Yellow Emperor, goddess of drought. At Zhuolu the Wind Lord and the Rain Master raised a storm for Chiyou; the Yellow Emperor called down Nuba and the rain stopped.",
+			"specialty": {
+				"name": "Scorched Land",
+				"tooltip": "Scorched Land",
+				"description": "{Scorched Land}: once per battle, at the start of round 1: for three rounds the whole enemy army has Defense -(hero level / 3 + 2) and Morale -1, and cannot heal or be resurrected.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroNuba_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroNuba_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroNuba_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroNuba_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "resistance",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_SHENNONG",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpField": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpField",
+					"val": 25
+				},
+				"affinity_aomChiGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpThunder",
+					"val": 25
+				},
+				"affinity_aomChiGpDrought": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpDrought",
+					"val": 25
+				},
+				"affinity_aomChiGpYinglong": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpYinglong",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiUltimate",
+					"addInfo": {
+						"mode": "nuba"
+					}
+				}
+			}
+		}
+	},
+	"aomChiHeroXuanyuan": {
+		"class": "aomChiShennongClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Xuanyuan",
+			"biography": "The Yellow Emperor of the Youxiong clan. He defeated the Flame Emperor at Banquan and captured and killed Chiyou at Zhuolu, and the lords made him Son of Heaven.",
+			"specialty": {
+				"name": "Zhuolu",
+				"tooltip": "Battle of Zhuolu",
+				"description": "{Battle of Zhuolu}: once per battle, the first time one of your stacks is wiped out: summons Yinglong (hero level / 10, at least 1) until the end of the battle; your army Morale +2.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroXuanyuan_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroXuanyuan_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroXuanyuan_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroXuanyuan_small.png"
+		},
+		"skills": [
+			{
+				"skill": "leadership",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_SHENNONG",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpField": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpField",
+					"val": 25
+				},
+				"affinity_aomChiGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpThunder",
+					"val": 25
+				},
+				"affinity_aomChiGpDrought": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpDrought",
+					"val": 25
+				},
+				"affinity_aomChiGpYinglong": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpYinglong",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiUltimate": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiUltimate",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiUltimate",
+					"addInfo": {
+						"mode": "xuanyuan"
+					}
+				},
+				"aomChiKin": {
+					"type": "AOM_CHI_KIN_XUANYUAN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_XUANYUAN",
+					"propagator": "PLAYER"
+				},
+				"aomChiZhuoluFoe": {
+					"type": "HATES_TRAIT",
+					"subtype": "AOM_CHI_KIN_CHIYOU",
+					"val": 20,
+					"hidden": true
+				}
+			}
+		}
+	},
+	"aomChiHeroKuafu": {
+		"class": "aomChiShennongClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Kuafu",
+			"biography": "A descendant of Houtu with two yellow snakes hanging from his ears. He chased the sun, drank the Yellow River and the Wei dry, and died on the road; his staff became the Deng Forest.",
+			"specialty": {
+				"name": "Chasing the Sun",
+				"tooltip": "Chasing the Sun",
+				"description": "Your fastest stack Speed +2; land movement +15%.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroKuafu_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroKuafu_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroKuafu_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroKuafu_small.png"
+		},
+		"skills": [
+			{
+				"skill": "logistics",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"spec": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiHeroSpec",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"mode": "kuafu"
+					}
+				},
+				"land": {
+					"type": "MOVEMENT",
+					"subtype": "heroMovementLand",
+					"val": 15,
+					"valueType": "PERCENT_TO_ALL"
+				},
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_SHENNONG",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpField": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpField",
+					"val": 25
+				},
+				"affinity_aomChiGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpThunder",
+					"val": 25
+				},
+				"affinity_aomChiGpDrought": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpDrought",
+					"val": 25
+				},
+				"affinity_aomChiGpYinglong": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpYinglong",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				}
+			}
+		}
+	},
+	"aomChiHeroDaYu": {
+		"class": "aomChiShennongClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Yu the Great",
+			"biography": "Son of Gun. He tamed the flood by channeling it, passed his own door three times without going in, and later founded the Xia dynasty.",
+			"specialty": {
+				"name": "Taming the Flood",
+				"tooltip": "Taming the Flood",
+				"description": "Water spell damage to your army -50%; no movement penalty in swamps.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroDaYu_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroDaYu_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroDaYu_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroDaYu_small.png"
+		},
+		"skills": [
+			{
+				"skill": "pathfinding",
+				"level": "basic"
+			},
+			{
+				"skill": "leadership",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"water": {
+					"type": "SPELL_DAMAGE_REDUCTION",
+					"subtype": "water",
+					"val": 50,
+					"valueType": "BASE_NUMBER"
+				},
+				"swamp": {
+					"type": "NO_TERRAIN_PENALTY",
+					"subtype": "swamp",
+					"val": 0,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_SHENNONG",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpField": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpField",
+					"val": 25
+				},
+				"affinity_aomChiGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpThunder",
+					"val": 25
+				},
+				"affinity_aomChiGpDrought": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpDrought",
+					"val": 25
+				},
+				"affinity_aomChiGpYinglong": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpYinglong",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				}
+			}
+		}
+	},
+	"aomChiHeroLuban": {
+		"class": "aomChiShennongClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Lu Ban",
+			"biography": "A master craftsman of Lu in the Spring and Autumn period, patron of carpenters. His wooden magpie flew for three days, and he built scaling ladders for Chu.",
+			"specialty": {
+				"name": "Master Craftsman",
+				"tooltip": "Master Craftsman",
+				"description": "War machines health +50%, damage +25%.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroLuban_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroLuban_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroLuban_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroLuban_small.png"
+		},
+		"skills": [
+			{
+				"skill": "artillery",
+				"level": "basic"
+			},
+			{
+				"skill": "ballistics",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiOxCaravan",
+				"min": 1,
+				"max": 1
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"hp": {
+					"type": "STACK_HEALTH",
+					"val": 50,
+					"valueType": "PERCENT_TO_BASE",
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"parameters": [
+								"SIEGE_WEAPON"
+							]
+						}
+					]
+				},
+				"dmg": {
+					"type": "GENERAL_DAMAGE_PREMY",
+					"val": 25,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"parameters": [
+								"SIEGE_WEAPON"
+							]
+						}
+					]
+				},
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_SHENNONG",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpField": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpField",
+					"val": 25
+				},
+				"affinity_aomChiGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpThunder",
+					"val": 25
+				},
+				"affinity_aomChiGpDrought": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpDrought",
+					"val": 25
+				},
+				"affinity_aomChiGpYinglong": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpYinglong",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				}
+			}
+		}
+	},
+	"aomChiHeroTushanNvjiao": {
+		"class": "aomChiShennongClass",
+		"female": true,
+		"special": false,
+		"texts": {
+			"name": "Nujiao of Tushan",
+			"biography": "Daughter of the Tushan clan and wife of Yu the Great. While Yu was long away taming the flood she sang \"Waiting for you, oh\" south of Mount Tu, the first song of the south.",
+			"specialty": {
+				"name": "Waiting Song",
+				"tooltip": "Waiting Song",
+				"description": "For 3 rounds after the battle starts your army Luck +2, Morale +1.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroTushanNvjiao_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroTushanNvjiao_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroTushanNvjiao_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroTushanNvjiao_small.png"
+		},
+		"skills": [
+			{
+				"skill": "leadership",
+				"level": "basic"
+			},
+			{
+				"skill": "luck",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"spec": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiHeroSpec",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"mode": "tushan"
+					}
+				},
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_SHENNONG",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpField": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpField",
+					"val": 25
+				},
+				"affinity_aomChiGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpThunder",
+					"val": 25
+				},
+				"affinity_aomChiGpDrought": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpDrought",
+					"val": 25
+				},
+				"affinity_aomChiGpYinglong": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpYinglong",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				}
+			}
+		}
+	},
+	"aomChiHeroHouji": {
+		"class": "aomChiShennongClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Houji",
+			"biography": "Ancestor of the Zhou people, named Qi. He taught people to grow the five grains; Yao and Shun both put him in charge of farming.",
+			"specialty": {
+				"name": "Bountiful Harvest",
+				"tooltip": "Creature growth in your towns +10%",
+				"description": "Creature growth in your towns +10%.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroHouji_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroHouji_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroHouji_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroHouji_small.png"
+		},
+		"skills": [
+			{
+				"skill": "estates",
+				"level": "basic"
+			},
+			{
+				"skill": "leadership",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"growth": {
+					"type": "CREATURE_GROWTH_PERCENT",
+					"val": 10,
+					"valueType": "BASE_NUMBER",
+					"propagator": "PLAYER"
+				},
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_SHENNONG",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpField": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpField",
+					"val": 25
+				},
+				"affinity_aomChiGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpThunder",
+					"val": 25
+				},
+				"affinity_aomChiGpDrought": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpDrought",
+					"val": 25
+				},
+				"affinity_aomChiGpYinglong": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpYinglong",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				}
+			}
+		}
+	},
+	"aomChiHeroFengbo": {
+		"class": "aomChiShennongClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Fengbo",
+			"biography": "Feilian, god of the wind, with a deer's body, a bird's head, horns and a leopard-spotted snake tail. At Zhuolu he raised the great wind for Chiyou.",
+			"specialty": {
+				"name": "Haste Master",
+				"tooltip": "Haste Master",
+				"description": "Haste grows with hero level, more so for lower-level creatures. Your flying units Speed +1.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroFengbo_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroFengbo_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroFengbo_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroFengbo_small.png"
+		},
+		"skills": [
+			{
+				"skill": "airMagic",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"spellScalingPercentage": "haste",
+			"bonuses": {
+				"fly": {
+					"type": "STACKS_SPEED",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"parameters": [
+								"FLYING"
+							]
+						}
+					]
+				},
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_SHENNONG",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpField": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpField",
+					"val": 25
+				},
+				"affinity_aomChiGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpThunder",
+					"val": 25
+				},
+				"affinity_aomChiGpDrought": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpDrought",
+					"val": 25
+				},
+				"affinity_aomChiGpYinglong": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpYinglong",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiKinLocal": {
+					"type": "AOM_CHI_KIN_CHIYOU",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_CHIYOU"
+				}
+			}
+		},
+		"spellbook": [
+			"haste"
+		]
+	},
+	"aomChiHeroBoyi": {
+		"class": "aomChiShennongClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Boyi",
+			"biography": "A wise minister who helped Yu tame the flood. He understood the speech of birds and beasts and tamed them for Shun.",
+			"specialty": {
+				"name": "Pixiu",
+				"tooltip": "Creature bonus: Pixiu",
+				"description": "Pixiu and their upgrades get +20% Attack and Defense every 4 levels, and +1 Speed. Pixiu Attack +1.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroBoyi_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroBoyi_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroBoyi_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroBoyi_small.png"
+		},
+		"skills": [
+			{
+				"skill": "offence",
+				"level": "basic"
+			},
+			{
+				"skill": "scouting",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"creature": "aomChiPixiu",
+			"bonuses": {
+				"pixiuAtk": {
+					"type": "PRIMARY_SKILL",
+					"subtype": "attack",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "aomChiPixiu",
+							"includeUpgrades": true
+						}
+					]
+				},
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_SHENNONG",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpField": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpField",
+					"val": 25
+				},
+				"affinity_aomChiGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpThunder",
+					"val": 25
+				},
+				"affinity_aomChiGpDrought": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpDrought",
+					"val": 25
+				},
+				"affinity_aomChiGpYinglong": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpYinglong",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				}
+			}
+		}
+	},
+	"aomChiHeroBianque": {
+		"class": "aomChiShennongClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Bian Que",
+			"biography": "A famous physician of the Warring States who could tell an illness from a face or a voice. He brought the \"dead\" crown prince of Guo back to life.",
+			"specialty": {
+				"name": "First Aid",
+				"tooltip": "Skill bonus: First Aid",
+				"description": "Receives a 5% per level bonus to First Aid. First Aid Tent health +50%.\n\n{God Affinity}: the god powers of Shennong are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroBianque_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroBianque_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroBianque_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroBianque_small.png"
+		},
+		"skills": [
+			{
+				"skill": "firstAid",
+				"level": "basic"
+			},
+			{
+				"skill": "offence",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "firstAidTent",
+				"min": 1,
+				"max": 1
+			}
+		],
+		"specialty": {
+			"secondary": "firstAid",
+			"bonuses": {
+				"tent": {
+					"type": "STACK_HEALTH",
+					"val": 50,
+					"valueType": "PERCENT_TO_BASE",
+					"limiters": [
+						{
+							"type": "CREATURE_TYPE_LIMITER",
+							"creature": "firstAidTent"
+						}
+					]
+				},
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_SHENNONG",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 3,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpField": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpField",
+					"val": 25
+				},
+				"affinity_aomChiGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpThunder",
+					"val": 25
+				},
+				"affinity_aomChiGpDrought": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpDrought",
+					"val": 25
+				},
+				"affinity_aomChiGpYinglong": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpYinglong",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				}
+			}
+		}
+	},
+	"aomChiHeroRongcheng": {
+		"class": "aomChiFuxiClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Rongcheng",
+			"biography": "Minister of the Yellow Emperor who watched the sun, moon and stars and made the first calendar; he later became an immortal, and Laozi asked him about the Way.",
+			"specialty": {
+				"name": "Making the Calendar",
+				"tooltip": "Making the Calendar",
+				"description": "Rounds 1, 4, 7... (every third round): your army Speed +1.\n\n{God Affinity}: the god powers of Fuxi are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroRongcheng_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroRongcheng_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroRongcheng_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroRongcheng_small.png"
+		},
+		"skills": [
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			},
+			{
+				"skill": "scholar",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_FUXI",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpPeach": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPeach",
+					"val": 25
+				},
+				"affinity_aomChiGpForest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpForest",
+					"val": 25
+				},
+				"affinity_aomChiGpFlood": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFlood",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiKinC1": {
+					"type": "AOM_CHI_KIN_C1",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C1",
+					"propagator": "PLAYER"
+				},
+				"spec": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiHeroSpec",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"mode": "rongcheng"
+					}
+				}
+			}
+		},
+		"spellbook": [
+			"magicArrow"
+		]
+	},
+	"aomChiHeroWugang": {
+		"class": "aomChiNuwaClass",
+		"female": false,
+		"special": false,
+		"texts": {
+			"name": "Wu Gang",
+			"biography": "For a fault in his study of immortality he was condemned to fell the osmanthus tree in the Moon Palace. The tree heals as fast as he cuts, and he has not stopped for a thousand years.",
+			"specialty": {
+				"name": "Felling the Osmanthus",
+				"tooltip": "Felling the Osmanthus",
+				"description": "Each round start, your most wounded stack heals (10 + 5 per 5 levels)% of its health, like the osmanthus that heals as it is cut.\n\n{God Affinity}: the god powers of Nuwa are stronger, see each spell."
+			}
+		},
+		"images": {
+			"large": "aom/chi/heroes/portrait/aomChiHeroWugang_large.png",
+			"small": "aom/chi/heroes/portrait/aomChiHeroWugang_small.png",
+			"specialtyLarge": "aom/chi/heroes/specialty/aomChiHeroWugang_large.png",
+			"specialtySmall": "aom/chi/heroes/specialty/aomChiHeroWugang_small.png"
+		},
+		"skills": [
+			{
+				"skill": "archery",
+				"level": "basic"
+			},
+			{
+				"skill": "wisdom",
+				"level": "basic"
+			}
+		],
+		"army": [
+			{
+				"creature": "aomChiSwordsman",
+				"min": 10,
+				"max": 20
+			},
+			{
+				"creature": "aomChiFireArcher",
+				"min": 4,
+				"max": 7
+			},
+			{
+				"creature": "aomChiFei",
+				"min": 2,
+				"max": 3
+			}
+		],
+		"specialty": {
+			"bonuses": {
+				"aomChiGod": {
+					"type": "AOM_CHI_GOD_NUWA",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"aomChiLv": {
+					"type": "AOM_CHI_HEROLV",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"updater": "TIMES_HERO_LEVEL"
+				},
+				"aomChiGodN": {
+					"type": "AOM_CHI_GODN",
+					"val": 2,
+					"valueType": "BASE_NUMBER",
+					"hidden": true
+				},
+				"affinity_aomChiGpClay": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpClay",
+					"val": 25
+				},
+				"affinity_aomChiGpFei": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFei",
+					"val": 25
+				},
+				"affinity_aomChiGpPrairie": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPrairie",
+					"val": 25
+				},
+				"aomChiSanhuang": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiSanhuang",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "aomChiSanhuang"
+				},
+				"aomChiKinC2": {
+					"type": "AOM_CHI_KIN_C2",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"hidden": true,
+					"stacking": "AOM_CHI_KIN_C2",
+					"propagator": "PLAYER"
+				},
+				"spec": {
+					"type": "BATTLE_EVENT_TRIGGER",
+					"subtype": "aomChiHeroSpec",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"addInfo": {
+						"mode": "wugang"
+					}
+				}
+			}
+		},
+		"spellbook": [
+			"precision"
+		]
+	}
+}

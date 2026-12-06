@@ -1,0 +1,275 @@
+// Shenzhou: the Aztec myth units also count as myth units (AOM_CHI_MYTH), so Shenzhou abilities against myth units work on them.
+{
+	"aom-aztec:aomAztAhuizDeep": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAhuizThorn": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAhuizotl": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAhuizotlBoss": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAsh": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAshBoss": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAvatarNight": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAvatarSun": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAvatarWind": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAvatarWindBoss": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztAyotochtli": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztButterfly": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztButterflyBlade": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztButterflyStar": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztChaneque": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztChanequeIdol": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztChanequeWild": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztGiant": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztGiantBoss": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztGiantBuilder": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztMaquiz": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztMaquizSmoke": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztMaquizSun": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztMictlan": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztOwl": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztRabbits": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztScorpion": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztSoulChain": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztSoulFire": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztSoulGuide": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztTitan": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztTitanEarth": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztTitanSun": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	},
+	"aom-aztec:aomAztTzitzimitl": {
+		"abilities": {
+			"aomChiMyth": {
+				"type": "aom-shenzhou:AOM_CHI_MYTH",
+				"hidden": true
+			}
+		}
+	}
+}

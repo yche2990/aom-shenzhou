@@ -1,0 +1,201 @@
+{
+	"basepath": "aom/chi/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "horde2Upgr_00.png"
+		},
+		{
+			"frame": 1,
+			"file": "horde2Upgr_01.png"
+		},
+		{
+			"frame": 2,
+			"file": "horde2Upgr_02.png"
+		},
+		{
+			"frame": 3,
+			"file": "horde2Upgr_03.png"
+		},
+		{
+			"frame": 4,
+			"file": "horde2Upgr_04.png"
+		},
+		{
+			"frame": 5,
+			"file": "horde2Upgr_05.png"
+		},
+		{
+			"frame": 6,
+			"file": "horde2Upgr_06.png"
+		},
+		{
+			"frame": 7,
+			"file": "horde2Upgr_07.png"
+		},
+		{
+			"frame": 8,
+			"file": "horde2Upgr_08.png"
+		},
+		{
+			"frame": 9,
+			"file": "horde2Upgr_09.png"
+		},
+		{
+			"frame": 10,
+			"file": "horde2Upgr_10.png"
+		},
+		{
+			"frame": 11,
+			"file": "horde2Upgr_11.png"
+		},
+		{
+			"frame": 12,
+			"file": "horde2Upgr_12.png"
+		},
+		{
+			"frame": 13,
+			"file": "horde2Upgr_13.png"
+		},
+		{
+			"frame": 14,
+			"file": "horde2Upgr_14.png"
+		},
+		{
+			"frame": 15,
+			"file": "horde2Upgr_15.png"
+		},
+		{
+			"frame": 16,
+			"file": "horde2Upgr_16.png"
+		},
+		{
+			"frame": 17,
+			"file": "horde2Upgr_17.png"
+		},
+		{
+			"frame": 18,
+			"file": "horde2Upgr_18.png"
+		},
+		{
+			"frame": 19,
+			"file": "horde2Upgr_19.png"
+		},
+		{
+			"frame": 20,
+			"file": "horde2Upgr_20.png"
+		},
+		{
+			"frame": 21,
+			"file": "horde2Upgr_21.png"
+		},
+		{
+			"frame": 22,
+			"file": "horde2Upgr_22.png"
+		},
+		{
+			"frame": 23,
+			"file": "horde2Upgr_23.png"
+		},
+		{
+			"frame": 24,
+			"file": "horde2Upgr_24.png"
+		},
+		{
+			"frame": 25,
+			"file": "horde2Upgr_25.png"
+		},
+		{
+			"frame": 26,
+			"file": "horde2Upgr_26.png"
+		},
+		{
+			"frame": 27,
+			"file": "horde2Upgr_27.png"
+		},
+		{
+			"frame": 28,
+			"file": "horde2Upgr_28.png"
+		},
+		{
+			"frame": 29,
+			"file": "horde2Upgr_29.png"
+		},
+		{
+			"frame": 30,
+			"file": "horde2Upgr_30.png"
+		},
+		{
+			"frame": 31,
+			"file": "horde2Upgr_31.png"
+		},
+		{
+			"frame": 32,
+			"file": "horde2Upgr_32.png"
+		},
+		{
+			"frame": 33,
+			"file": "horde2Upgr_33.png"
+		},
+		{
+			"frame": 34,
+			"file": "horde2Upgr_34.png"
+		},
+		{
+			"frame": 35,
+			"file": "horde2Upgr_35.png"
+		},
+		{
+			"frame": 36,
+			"file": "horde2Upgr_36.png"
+		},
+		{
+			"frame": 37,
+			"file": "horde2Upgr_37.png"
+		},
+		{
+			"frame": 38,
+			"file": "horde2Upgr_38.png"
+		},
+		{
+			"frame": 39,
+			"file": "horde2Upgr_39.png"
+		},
+		{
+			"frame": 40,
+			"file": "horde2Upgr_40.png"
+		},
+		{
+			"frame": 41,
+			"file": "horde2Upgr_41.png"
+		},
+		{
+			"frame": 42,
+			"file": "horde2Upgr_42.png"
+		},
+		{
+			"frame": 43,
+			"file": "horde2Upgr_43.png"
+		},
+		{
+			"frame": 44,
+			"file": "horde2Upgr_44.png"
+		},
+		{
+			"frame": 45,
+			"file": "horde2Upgr_45.png"
+		},
+		{
+			"frame": 46,
+			"file": "horde2Upgr_46.png"
+		},
+		{
+			"frame": 47,
+			"file": "horde2Upgr_47.png"
+		},
+		{
+			"frame": 48,
+			"file": "horde2Upgr_48.png"
+		}
+	]
+}

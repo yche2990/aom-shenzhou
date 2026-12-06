@@ -1,0 +1,197 @@
+{
+	"basepath": "aom/chi/town/frames/",
+	"images": [
+		{
+			"frame": 0,
+			"file": "animatedSea8_00.png"
+		},
+		{
+			"frame": 1,
+			"file": "animatedSea8_01.png"
+		},
+		{
+			"frame": 2,
+			"file": "animatedSea8_02.png"
+		},
+		{
+			"frame": 3,
+			"file": "animatedSea8_03.png"
+		},
+		{
+			"frame": 4,
+			"file": "animatedSea8_04.png"
+		},
+		{
+			"frame": 5,
+			"file": "animatedSea8_05.png"
+		},
+		{
+			"frame": 6,
+			"file": "animatedSea8_06.png"
+		},
+		{
+			"frame": 7,
+			"file": "animatedSea8_07.png"
+		},
+		{
+			"frame": 8,
+			"file": "animatedSea8_08.png"
+		},
+		{
+			"frame": 9,
+			"file": "animatedSea8_09.png"
+		},
+		{
+			"frame": 10,
+			"file": "animatedSea8_10.png"
+		},
+		{
+			"frame": 11,
+			"file": "animatedSea8_11.png"
+		},
+		{
+			"frame": 12,
+			"file": "animatedSea8_12.png"
+		},
+		{
+			"frame": 13,
+			"file": "animatedSea8_13.png"
+		},
+		{
+			"frame": 14,
+			"file": "animatedSea8_14.png"
+		},
+		{
+			"frame": 15,
+			"file": "animatedSea8_15.png"
+		},
+		{
+			"frame": 16,
+			"file": "animatedSea8_16.png"
+		},
+		{
+			"frame": 17,
+			"file": "animatedSea8_17.png"
+		},
+		{
+			"frame": 18,
+			"file": "animatedSea8_18.png"
+		},
+		{
+			"frame": 19,
+			"file": "animatedSea8_19.png"
+		},
+		{
+			"frame": 20,
+			"file": "animatedSea8_20.png"
+		},
+		{
+			"frame": 21,
+			"file": "animatedSea8_21.png"
+		},
+		{
+			"frame": 22,
+			"file": "animatedSea8_22.png"
+		},
+		{
+			"frame": 23,
+			"file": "animatedSea8_23.png"
+		},
+		{
+			"frame": 24,
+			"file": "animatedSea8_24.png"
+		},
+		{
+			"frame": 25,
+			"file": "animatedSea8_25.png"
+		},
+		{
+			"frame": 26,
+			"file": "animatedSea8_26.png"
+		},
+		{
+			"frame": 27,
+			"file": "animatedSea8_27.png"
+		},
+		{
+			"frame": 28,
+			"file": "animatedSea8_28.png"
+		},
+		{
+			"frame": 29,
+			"file": "animatedSea8_29.png"
+		},
+		{
+			"frame": 30,
+			"file": "animatedSea8_30.png"
+		},
+		{
+			"frame": 31,
+			"file": "animatedSea8_31.png"
+		},
+		{
+			"frame": 32,
+			"file": "animatedSea8_32.png"
+		},
+		{
+			"frame": 33,
+			"file": "animatedSea8_33.png"
+		},
+		{
+			"frame": 34,
+			"file": "animatedSea8_34.png"
+		},
+		{
+			"frame": 35,
+			"file": "animatedSea8_35.png"
+		},
+		{
+			"frame": 36,
+			"file": "animatedSea8_36.png"
+		},
+		{
+			"frame": 37,
+			"file": "animatedSea8_37.png"
+		},
+		{
+			"frame": 38,
+			"file": "animatedSea8_38.png"
+		},
+		{
+			"frame": 39,
+			"file": "animatedSea8_39.png"
+		},
+		{
+			"frame": 40,
+			"file": "animatedSea8_40.png"
+		},
+		{
+			"frame": 41,
+			"file": "animatedSea8_41.png"
+		},
+		{
+			"frame": 42,
+			"file": "animatedSea8_42.png"
+		},
+		{
+			"frame": 43,
+			"file": "animatedSea8_43.png"
+		},
+		{
+			"frame": 44,
+			"file": "animatedSea8_44.png"
+		},
+		{
+			"frame": 45,
+			"file": "animatedSea8_45.png"
+		},
+		{
+			"frame": 46,
+			"file": "animatedSea8_46.png"
+		},
+		{
+			"frame": 47,
+			"file": "animatedSea8_47.png"
+		}
+	]
+}

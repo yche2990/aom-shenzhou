@@ -1,0 +1,29 @@
+{
+	"aomChiFlashRage": {
+		"script": "aomChiFlashRageAction",
+		"trigger": {
+			"type": "AOM_CHI_FLASH_RAGE"
+		},
+		"priority": 20,
+		"turnStatus": "keep",
+		"usesUnitSpellcast": true,
+		"button": {
+			"order": 5,
+			"icon": "aom/chi/abicons/flash.png",
+			"tooltip": "@core.bonus.AOM_CHI_FLASH_RAGE.description"
+		}
+	},
+	"aomChiShootThenMove": {
+		"script": "aomChiShootThenMoveAction",
+		"trigger": {
+			"type": "AOM_CHI_SKIRMISH"
+		},
+		"priority": 3,
+		"turnStatus": "keep",
+		"button": {
+			"order": 6,
+			"icon": "aom/chi/abicons/btnShootMove.png",
+			"tooltip": "Shoot then move: shoot an enemy, then move once more this turn"
+		}
+	}
+}

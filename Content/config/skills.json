@@ -1,0 +1,604 @@
+{
+	"aomChiSanhuang": {
+		"name": "Three Sovereigns",
+		"gainChance": {
+			"might": 0,
+			"magic": 0
+		},
+		"tags": {
+			"wisdom": false,
+			"special": false,
+			"onlyOnWaterMap": false,
+			"spellSchool": true,
+			"bannedForUniversity": true,
+			"bannedForWitchHut": true,
+			"bannedForScholar": true
+		},
+		"specialty": [],
+		"base": {
+			"effects": {
+				"mark": {
+					"type": "STACKS_SPEED",
+					"val": 0
+				},
+				"comboWisdom": {
+					"type": "AOM_CHI_SH_WIS",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MAX_LEARNABLE_SPELL_LEVEL",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "wisdom"
+						}
+					]
+				},
+				"comboAid": {
+					"type": "AOM_CHI_SH_AID",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MANUAL_CONTROL",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "firstAid"
+						}
+					]
+				}
+			}
+		},
+		"basic": {
+			"description": "{Basic Way of the Three Sovereigns}\n\nWorks by the class of the hero:\nFuxi line (Bagua Diviner): changing line and hexagram once each per battle;\nNuwa line (Creation Shaman): lights 4 mansions per battle;\nShennong line (Yan-Huang Warrior): plants 2 herbs at battle start; fallen stacks\nleave a soul seed that brings back 15% next round.\n(Not learned: Fuxi only casts single trigrams, Nuwa lights 2 mansions a battle, Shennong plants 1 herb.)\n\n {#F800F8|Combos} \n {#D7D7D7|Wisdom}: one more hexagram per battle.\n {#D7D7D7|First Aid}: soul seeds bring back +50%.\n {#002366|Qilin}: a single trigram on a Qilin lasts a round longer.\n {#C5FFA5|Heaven and Man}: each god power moves this line one step on.\n {#C5FFA5|Fuxi and Nuwa}: with both lines in the kingdom, Fuxi's trigrams\nlight a mansion, and when Nuwa summons a Symbol Fuxi sends Qian.\n {#C5FFA5|Tools from Trigrams}: with a Fuxi hero in the kingdom, Shennong heroes\nalso count lines and trigrams; Zhen, Xun or Li plant one more herb.",
+			"images": {
+				"small": "aom/chi/skills/aomChiSanhuang_basic_32",
+				"medium": "aom/chi/skills/aomChiSanhuang_basic_44",
+				"large": "aom/chi/skills/aomChiSanhuang_basic_82",
+				"scenarioBonus": "aom/chi/skills/aomChiSanhuang_basic_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_CHI_SH_LV",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Way of the Three Sovereigns}\n\nWorks by the class of the hero:\nFuxi line (Bagua Diviner): changing line and hexagram twice each per battle;\nNuwa line (Creation Shaman): lights 6 mansions per battle, Symbols +25%;\nShennong line (Yan-Huang Warrior): plants 3 herbs at battle start, rescue from death;\npoison on units on herbs turns into Attack +2.\n(Not learned: Fuxi only casts single trigrams, Nuwa lights 2 mansions a battle, Shennong plants 1 herb.)\n\n {#F800F8|Combos} \n {#D7D7D7|Wisdom}: one more hexagram per battle.\n {#D7D7D7|First Aid}: soul seeds bring back +50%.\n {#002366|Qilin}: a single trigram on a Qilin lasts a round longer.\n {#C5FFA5|Heaven and Man}: each god power moves this line one step on.\n {#C5FFA5|Fuxi and Nuwa}: with both lines in the kingdom, Fuxi's trigrams\nlight a mansion, and when Nuwa summons a Symbol Fuxi sends Qian.\n {#C5FFA5|Tools from Trigrams}: with a Fuxi hero in the kingdom, Shennong heroes\nalso count lines and trigrams; Zhen, Xun or Li plant one more herb.",
+			"images": {
+				"small": "aom/chi/skills/aomChiSanhuang_advanced_32",
+				"medium": "aom/chi/skills/aomChiSanhuang_advanced_44",
+				"large": "aom/chi/skills/aomChiSanhuang_advanced_82",
+				"scenarioBonus": "aom/chi/skills/aomChiSanhuang_advanced_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_CHI_SH_LV",
+					"val": 2,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		},
+		"expert": {
+			"description": "{Expert Way of the Three Sovereigns}\n\nWorks by the class of the hero:\nFuxi line (Bagua Diviner): changing line and hexagram 3 times each per battle;\nNuwa line (Creation Shaman): lights 8 mansions per battle, Symbols +50%;\nShennong line (Yan-Huang Warrior): plants 4 herbs at battle start, rescue, tasting herbs;\nherbs heal +50%.\nAt the start of round 3 the Three Sovereigns descend: the last trigram is cast again (x2,\n3 rounds), a Symbol is summoned, the army heals and 3 herbs are planted.\n(Not learned: Fuxi only casts single trigrams, Nuwa lights 2 mansions a battle, Shennong plants 1 herb.)\n\n {#F800F8|Combos} \n {#D7D7D7|Wisdom}: one more hexagram per battle.\n {#D7D7D7|First Aid}: soul seeds bring back +50%.\n {#002366|Qilin}: a single trigram on a Qilin lasts a round longer.\n {#C5FFA5|Heaven and Man}: each god power moves this line one step on.\n {#C5FFA5|Fuxi and Nuwa}: with both lines in the kingdom, Fuxi's trigrams\nlight a mansion, and when Nuwa summons a Symbol Fuxi sends Qian.\n {#C5FFA5|Tools from Trigrams}: with a Fuxi hero in the kingdom, Shennong heroes\nalso count lines and trigrams; Zhen, Xun or Li plant one more herb.",
+			"images": {
+				"small": "aom/chi/skills/aomChiSanhuang_expert_32",
+				"medium": "aom/chi/skills/aomChiSanhuang_expert_44",
+				"large": "aom/chi/skills/aomChiSanhuang_expert_82",
+				"scenarioBonus": "aom/chi/skills/aomChiSanhuang_expert_82"
+			},
+			"effects": {
+				"main": {
+					"type": "AOM_CHI_SH_LV",
+					"val": 3,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		}
+	},
+	"aomChiTianren": {
+		"name": "Heaven and Man",
+		"gainChance": {
+			"might": 0,
+			"magic": 0
+		},
+		"tags": {
+			"wisdom": false,
+			"special": false,
+			"onlyOnWaterMap": false,
+			"spellSchool": true,
+			"bannedForUniversity": true,
+			"bannedForWitchHut": true,
+			"bannedForScholar": true
+		},
+		"specialty": [],
+		"base": {
+			"effects": {
+				"mark": {
+					"type": "STACKS_SPEED",
+					"val": 0
+				},
+				"comboAir": {
+					"type": "AOM_CHI_TR_AIR",
+					"val": 1,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MAGIC_SCHOOL_SKILL",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "airMagic"
+						}
+					]
+				},
+				"comboMyst_aomChiGpPeach": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPeach",
+					"val": 5,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MANA_REGENERATION",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "mysticism"
+						}
+					]
+				},
+				"comboMyst_aomChiGpClay": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpClay",
+					"val": 5,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MANA_REGENERATION",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "mysticism"
+						}
+					]
+				},
+				"comboMyst_aomChiGpField": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpField",
+					"val": 5,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MANA_REGENERATION",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "mysticism"
+						}
+					]
+				},
+				"comboMyst_aomChiGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpThunder",
+					"val": 5,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MANA_REGENERATION",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "mysticism"
+						}
+					]
+				},
+				"comboMyst_aomChiGpEarthWall": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpEarthWall",
+					"val": 5,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MANA_REGENERATION",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "mysticism"
+						}
+					]
+				},
+				"comboMyst_aomChiGpVanish": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpVanish",
+					"val": 5,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MANA_REGENERATION",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "mysticism"
+						}
+					]
+				},
+				"comboMyst_aomChiGpForest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpForest",
+					"val": 5,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MANA_REGENERATION",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "mysticism"
+						}
+					]
+				},
+				"comboMyst_aomChiGpDrought": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpDrought",
+					"val": 5,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MANA_REGENERATION",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "mysticism"
+						}
+					]
+				},
+				"comboMyst_aomChiGpFei": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFei",
+					"val": 5,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MANA_REGENERATION",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "mysticism"
+						}
+					]
+				},
+				"comboMyst_aomChiGpFlood": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFlood",
+					"val": 5,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MANA_REGENERATION",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "mysticism"
+						}
+					]
+				},
+				"comboMyst_aomChiGpPrairie": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPrairie",
+					"val": 5,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MANA_REGENERATION",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "mysticism"
+						}
+					]
+				},
+				"comboMyst_aomChiGpYinglong": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpYinglong",
+					"val": 5,
+					"valueType": "BASE_NUMBER",
+					"limiters": [
+						"allOf",
+						{
+							"type": "HAS_ANOTHER_BONUS_LIMITER",
+							"bonusType": "MANA_REGENERATION",
+							"bonusSourceType": "SECONDARY_SKILL",
+							"bonusSourceID": "mysticism"
+						}
+					]
+				}
+			}
+		},
+		"basic": {
+			"description": "{Basic Heaven and Man}\n\nThe twelve god powers are cast at Basic level (or at the elemental magic level\nif higher), mana cost -20%, effect +10%.\nEach god power moves the Way of the Three Sovereigns a step: Fuxi counts one more\nyang line, Nuwa one more Vermilion Bird deed, Shennong plants one more herb.\n\n {#F800F8|Combos} \n {#D7D7D7|Air Magic}: Yinglong's Wrath summons one more Yinglong.\n {#D7D7D7|Mysticism}: god powers +5% more.\n {#C5FFA5|Three Sovereigns}: each god power moves the line one step on.",
+			"images": {
+				"small": "aom/chi/skills/aomChiTianren_basic_32",
+				"medium": "aom/chi/skills/aomChiTianren_basic_44",
+				"large": "aom/chi/skills/aomChiTianren_basic_82",
+				"scenarioBonus": "aom/chi/skills/aomChiTianren_basic_82"
+			},
+			"effects": {
+				"school": {
+					"type": "MAGIC_SCHOOL_SKILL",
+					"subtype": "aomChiShenli",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"step": {
+					"type": "AOM_CHI_TR",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpPeach": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPeach",
+					"val": 10,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpClay": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpClay",
+					"val": 10,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpField": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpField",
+					"val": 10,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpThunder",
+					"val": 10,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpEarthWall": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpEarthWall",
+					"val": 10,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpVanish": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpVanish",
+					"val": 10,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpForest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpForest",
+					"val": 10,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpDrought": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpDrought",
+					"val": 10,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpFei": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFei",
+					"val": 10,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpFlood": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFlood",
+					"val": 10,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpPrairie": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPrairie",
+					"val": 10,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpYinglong": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpYinglong",
+					"val": 10,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		},
+		"advanced": {
+			"description": "{Advanced Heaven and Man}\n\nThe twelve god powers are cast at Advanced level (or at the elemental magic level\nif higher), mana cost -30%, effect +15%.\nEach god power moves the Way of the Three Sovereigns a step: Fuxi counts one more\nyang line, Nuwa one more Vermilion Bird deed, Shennong plants one more herb.\n\n {#F800F8|Combos} \n {#D7D7D7|Air Magic}: Yinglong's Wrath summons one more Yinglong.\n {#D7D7D7|Mysticism}: god powers +5% more.\n {#C5FFA5|Three Sovereigns}: each god power moves the line one step on.",
+			"images": {
+				"small": "aom/chi/skills/aomChiTianren_advanced_32",
+				"medium": "aom/chi/skills/aomChiTianren_advanced_44",
+				"large": "aom/chi/skills/aomChiTianren_advanced_82",
+				"scenarioBonus": "aom/chi/skills/aomChiTianren_advanced_82"
+			},
+			"effects": {
+				"school": {
+					"type": "MAGIC_SCHOOL_SKILL",
+					"subtype": "aomChiShenli",
+					"val": 2,
+					"valueType": "BASE_NUMBER"
+				},
+				"step": {
+					"type": "AOM_CHI_TR",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpPeach": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPeach",
+					"val": 15,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpClay": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpClay",
+					"val": 15,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpField": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpField",
+					"val": 15,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpThunder",
+					"val": 15,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpEarthWall": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpEarthWall",
+					"val": 15,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpVanish": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpVanish",
+					"val": 15,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpForest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpForest",
+					"val": 15,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpDrought": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpDrought",
+					"val": 15,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpFei": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFei",
+					"val": 15,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpFlood": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFlood",
+					"val": 15,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpPrairie": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPrairie",
+					"val": 15,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpYinglong": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpYinglong",
+					"val": 15,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		},
+		"expert": {
+			"description": "{Expert Heaven and Man}\n\nThe twelve god powers are cast at Expert level (or at the elemental magic level\nif higher), mana cost -40%, effect +20%.\nEach god power moves the Way of the Three Sovereigns a step: Fuxi counts one more\nyang line, Nuwa one more Vermilion Bird deed, Shennong plants one more herb.\n\n {#F800F8|Combos} \n {#D7D7D7|Air Magic}: Yinglong's Wrath summons one more Yinglong.\n {#D7D7D7|Mysticism}: god powers +5% more.\n {#C5FFA5|Three Sovereigns}: each god power moves the line one step on.",
+			"images": {
+				"small": "aom/chi/skills/aomChiTianren_expert_32",
+				"medium": "aom/chi/skills/aomChiTianren_expert_44",
+				"large": "aom/chi/skills/aomChiTianren_expert_82",
+				"scenarioBonus": "aom/chi/skills/aomChiTianren_expert_82"
+			},
+			"effects": {
+				"school": {
+					"type": "MAGIC_SCHOOL_SKILL",
+					"subtype": "aomChiShenli",
+					"val": 3,
+					"valueType": "BASE_NUMBER"
+				},
+				"step": {
+					"type": "AOM_CHI_TR",
+					"val": 1,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpPeach": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPeach",
+					"val": 20,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpClay": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpClay",
+					"val": 20,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpField": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpField",
+					"val": 20,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpThunder": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpThunder",
+					"val": 20,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpEarthWall": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpEarthWall",
+					"val": 20,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpVanish": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpVanish",
+					"val": 20,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpForest": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpForest",
+					"val": 20,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpDrought": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpDrought",
+					"val": 20,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpFei": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFei",
+					"val": 20,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpFlood": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpFlood",
+					"val": 20,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpPrairie": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpPrairie",
+					"val": 20,
+					"valueType": "BASE_NUMBER"
+				},
+				"dmg_aomChiGpYinglong": {
+					"type": "SPECIFIC_SPELL_DAMAGE",
+					"subtype": "aomChiGpYinglong",
+					"val": 20,
+					"valueType": "BASE_NUMBER"
+				}
+			}
+		}
+	}
+}

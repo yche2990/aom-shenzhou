@@ -1,0 +1,32 @@
+{
+	"aom-shenzhou:aomChiPixiu": {
+		"abilities": {
+			"b0_bixie_demon": {
+				"type": "HATES_TRAIT",
+				"subtype": "tears-of-ashan:DEMONIC",
+				"val": 20,
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiPixiuWealth": {
+		"abilities": {
+			"b0_bixie_demon": {
+				"type": "HATES_TRAIT",
+				"subtype": "tears-of-ashan:DEMONIC",
+				"val": 20,
+				"hidden": true
+			}
+		}
+	},
+	"aom-shenzhou:aomChiPixiuWing": {
+		"abilities": {
+			"b0_bixie_demon": {
+				"type": "HATES_TRAIT",
+				"subtype": "tears-of-ashan:DEMONIC",
+				"val": 20,
+				"hidden": true
+			}
+		}
+	}
+}

@@ -1,0 +1,22 @@
+{
+	"language": "english",
+	"name": "Shenzhou: skeleton transformer (Death Valley)",
+	"description": "Death Valley's Skeleton Transformer turns the Shenzhou bowmen and Hou Yi into Bone Hooks, and Julingshen, Xingtian and Chiyou into Bone Golems. Loads only when Death Valley is enabled.",
+	"version": "0.1.0",
+	"author": "yche2990",
+	"modType": "Compatibility",
+	"depends": [
+		"deathvalley",
+		"aom-shenzhou"
+	],
+	"creatures": [
+		"config/creatures.json"
+	],
+	"chinese": {
+		"name": "神州：骷髅转换（死亡谷）",
+		"description": "死亡谷的骷髅转换把神州的弓弩手和后羿变成骷髅钩手，巨灵神、刑天和蚩尤变成骨巨像。死亡谷启用时才加载。"
+	},
+	"compatibility": {
+		"min": "1.8.0"
+	}
+}
